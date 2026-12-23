@@ -231,15 +231,15 @@ function storyBlocks(scent, site) {
 
 function shopProducts() {
   const byScent = {
-    "white-tea": ["p-white-tea-oil", "p-travel-mist", "p-venue-service"],
-    lavender: ["p-lavender-oil", "p-venue-service", "p-signature-blend"],
-    jasmine: ["p-signature-blend", "p-residence-candle", "p-venue-service"],
-    bergamot: ["p-travel-mist", "p-white-tea-oil", "p-venue-service"],
-    cedar: ["p-signature-blend", "p-venue-service", "p-lavender-oil"],
-    "green-tea": ["p-white-tea-oil", "p-venue-service", "p-travel-mist"],
-    amber: ["p-residence-candle", "p-signature-blend", "p-venue-service"],
-    citrus: ["p-travel-mist", "p-venue-service", "p-white-tea-oil"],
-    vetiver: ["p-signature-blend", "p-residence-candle", "p-venue-service"],
+    "white-tea": ["p-portable-diffuser", "p-compact-diffuser", "p-venue-service"],
+    lavender: ["p-compact-diffuser", "p-room-diffuser", "p-venue-service"],
+    jasmine: ["p-portable-diffuser", "p-room-diffuser", "p-venue-service"],
+    bergamot: ["p-compact-diffuser", "p-portable-diffuser", "p-venue-service"],
+    cedar: ["p-room-diffuser", "p-compact-diffuser", "p-venue-service"],
+    "green-tea": ["p-portable-diffuser", "p-compact-diffuser", "p-venue-service"],
+    amber: ["p-room-diffuser", "p-portable-diffuser", "p-venue-service"],
+    citrus: ["p-compact-diffuser", "p-room-diffuser", "p-venue-service"],
+    vetiver: ["p-portable-diffuser", "p-room-diffuser", "p-venue-service"],
   };
   const preferred = byScent[state.scent && state.scent.id] || [];
   const ranked = preferred

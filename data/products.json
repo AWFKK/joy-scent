@@ -1,98 +1,60 @@
 [
   {
-    "id": "p-white-tea-oil",
+    "id": "p-portable-diffuser",
     "name": {
-      "tr": "Beyaz Çay koku yağı",
-      "en": "White Tea scent oil"
+      "tr": "Taşınabilir diffüzör",
+      "en": "Portable diffuser"
     },
     "type": {
-      "tr": "Butik yağ",
-      "en": "Boutique oil"
+      "tr": "Taşınabilir cihaz",
+      "en": "Portable device"
     },
     "description": {
-      "tr": "Lobi atmosferi için hazırlanmış butik şişe.",
-      "en": "A boutique bottle prepared for a lobby atmosphere."
+      "tr": "Küçük alanlar ve kişisel kullanım için taşınabilir JoyScent diffüzör.",
+      "en": "A portable JoyScent diffuser for small spaces and personal use."
     },
-    "image": "assets/images/products/white-tea-oil.jpg",
-    "price": 1850,
-    "showPrice": true,
-    "forSale": true
-  },
-  {
-    "id": "p-lavender-oil",
-    "name": {
-      "tr": "Lavanta koku yağı",
-      "en": "Lavender scent oil"
-    },
-    "type": {
-      "tr": "Butik yağ",
-      "en": "Boutique oil"
-    },
-    "description": {
-      "tr": "Spa ve dinlenme alanları için yumuşak bir yağ.",
-      "en": "A soft oil for spa and rest spaces."
-    },
-    "image": "assets/images/products/lavender-reed.jpg",
+    "image": "assets/images/products/devices/cards/portable.jpg",
     "price": null,
     "showPrice": false,
     "forSale": false
   },
   {
-    "id": "p-signature-blend",
+    "id": "p-compact-diffuser",
     "name": {
-      "tr": "Mekâna özel imza karışım",
-      "en": "Venue signature blend"
+      "tr": "Kompakt diffüzör",
+      "en": "Compact diffuser"
     },
     "type": {
-      "tr": "Özel üretim",
-      "en": "Custom composition"
+      "tr": "Kompakt cihaz",
+      "en": "Compact device"
     },
     "description": {
-      "tr": "Her işletme için ayrı tasarlanır. Fiyat teklifle belirlenir.",
-      "en": "Designed separately for each business. Price is set by quotation."
+      "tr": "Butik mekânlar için kompakt JoyScent diffüzör.",
+      "en": "A compact JoyScent diffuser for boutique spaces."
     },
-    "image": "assets/images/products/signature-blend.jpg",
+    "image": "assets/images/products/devices/cards/compact.jpg",
     "price": null,
     "showPrice": false,
     "forSale": false
   },
   {
-    "id": "p-travel-mist",
+    "id": "p-room-diffuser",
     "name": {
-      "tr": "Seyahat misti",
-      "en": "Travel mist"
+      "tr": "Mekân diffüzörü",
+      "en": "Room diffuser"
     },
     "type": {
-      "tr": "Kişisel ürün",
-      "en": "Personal product"
+      "tr": "Mekân cihazı",
+      "en": "Room device"
     },
     "description": {
-      "tr": "Küçük boy, yanında taşınabilir mist.",
-      "en": "A small mist that can be carried."
+      "tr": "Daha geniş iç mekânlar için JoyScent diffüzör.",
+      "en": "A JoyScent diffuser for larger interior spaces."
     },
-    "image": "assets/images/products/travel-mist.jpg",
-    "price": 650,
-    "showPrice": true,
-    "forSale": true
-  },
-  {
-    "id": "p-residence-candle",
-    "name": {
-      "tr": "Rezidans mumu",
-      "en": "Residence candle"
-    },
-    "type": {
-      "tr": "Mum",
-      "en": "Candle"
-    },
-    "description": {
-      "tr": "Yaşam alanları için amber karakterli mum.",
-      "en": "An amber-character candle for living spaces."
-    },
-    "image": "assets/images/products/residence-candle.jpg",
-    "price": 920,
-    "showPrice": true,
-    "forSale": true
+    "image": "assets/images/products/devices/cards/room.jpg",
+    "price": null,
+    "showPrice": false,
+    "forSale": false
   },
   {
     "id": "p-venue-service",
@@ -108,7 +70,7 @@
       "tr": "Tüm ortamlara uyumlu diffüzörlerle kurumsal kokulandırma. Başlangıç maliyeti ve sözleşme yok; ek ücret ödemeden koku güncellemesi ve ücretsiz dispenser değişimi.",
       "en": "Corporate scenting with diffusers suited to every setting. No starting cost and no contract; scent updates need no extra fee, and dispenser replacement is free."
     },
-    "image": "assets/images/products/venue-diffuser.jpg",
+    "image": "assets/images/products/devices/cards/tower.jpg",
     "price": null,
     "showPrice": false,
     "forSale": false
