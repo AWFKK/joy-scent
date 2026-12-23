@@ -1,0 +1,116 @@
+[
+  {
+    "id": "p-white-tea-oil",
+    "name": {
+      "tr": "Beyaz Çay koku yağı",
+      "en": "White Tea scent oil"
+    },
+    "type": {
+      "tr": "Butik yağ",
+      "en": "Boutique oil"
+    },
+    "description": {
+      "tr": "Lobi atmosferi için hazırlanmış butik şişe.",
+      "en": "A boutique bottle prepared for a lobby atmosphere."
+    },
+    "image": "assets/images/products/white-tea-oil.jpg",
+    "price": 1850,
+    "showPrice": true,
+    "forSale": true
+  },
+  {
+    "id": "p-lavender-oil",
+    "name": {
+      "tr": "Lavanta koku yağı",
+      "en": "Lavender scent oil"
+    },
+    "type": {
+      "tr": "Butik yağ",
+      "en": "Boutique oil"
+    },
+    "description": {
+      "tr": "Spa ve dinlenme alanları için yumuşak bir yağ.",
+      "en": "A soft oil for spa and rest spaces."
+    },
+    "image": "assets/images/products/lavender-reed.jpg",
+    "price": null,
+    "showPrice": false,
+    "forSale": false
+  },
+  {
+    "id": "p-signature-blend",
+    "name": {
+      "tr": "Mekâna özel imza karışım",
+      "en": "Venue signature blend"
+    },
+    "type": {
+      "tr": "Özel üretim",
+      "en": "Custom composition"
+    },
+    "description": {
+      "tr": "Her işletme için ayrı tasarlanır. Fiyat teklifle belirlenir.",
+      "en": "Designed separately for each business. Price is set by quotation."
+    },
+    "image": "assets/images/products/signature-blend.jpg",
+    "price": null,
+    "showPrice": false,
+    "forSale": false
+  },
+  {
+    "id": "p-travel-mist",
+    "name": {
+      "tr": "Seyahat misti",
+      "en": "Travel mist"
+    },
+    "type": {
+      "tr": "Kişisel ürün",
+      "en": "Personal product"
+    },
+    "description": {
+      "tr": "Küçük boy, yanında taşınabilir mist.",
+      "en": "A small mist that can be carried."
+    },
+    "image": "assets/images/products/travel-mist.jpg",
+    "price": 650,
+    "showPrice": true,
+    "forSale": true
+  },
+  {
+    "id": "p-residence-candle",
+    "name": {
+      "tr": "Rezidans mumu",
+      "en": "Residence candle"
+    },
+    "type": {
+      "tr": "Mum",
+      "en": "Candle"
+    },
+    "description": {
+      "tr": "Yaşam alanları için amber karakterli mum.",
+      "en": "An amber-character candle for living spaces."
+    },
+    "image": "assets/images/products/residence-candle.jpg",
+    "price": 920,
+    "showPrice": true,
+    "forSale": true
+  },
+  {
+    "id": "p-venue-service",
+    "name": {
+      "tr": "Mekân kokulandırma hizmeti",
+      "en": "Venue scenting service"
+    },
+    "type": {
+      "tr": "B2B hizmet",
+      "en": "B2B service"
+    },
+    "description": {
+      "tr": "Tüm ortamlara uyumlu diffüzörlerle kurumsal kokulandırma. Başlangıç maliyeti ve sözleşme yok; ek ücret ödemeden koku güncellemesi ve ücretsiz dispenser değişimi.",
+      "en": "Corporate scenting with diffusers suited to every setting. No starting cost and no contract; scent updates need no extra fee, and dispenser replacement is free."
+    },
+    "image": "assets/images/products/venue-diffuser.jpg",
+    "price": null,
+    "showPrice": false,
+    "forSale": false
+  }
+]

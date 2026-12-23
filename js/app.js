@@ -1,0 +1,140 @@
+const LANG_KEY = "joyscent-lang";
+
+const state = {
+  site: null,
+  lang: "tr",
+  activeScent: null,
+  visibleLayer: "a",
+};
+
+function t(value) {
+  if (value == null) return "";
+  if (typeof value === "string") return value;
+  return value[state.lang] || value.tr || value.en || "";
+}
+
+function ui(key) {
+  return (state.site.ui[state.lang] && state.site.ui[state.lang][key]) || "";
+}
+
+async function loadSite() {
+  const response = await fetch("/api/bootstrap");
+  if (!response.ok) throw new Error("Could not load site data");
+  const payload = await response.json();
+  state.site = payload.site;
+  state.lang = localStorage.getItem(LANG_KEY) || state.site.brand.defaultLanguage || "tr";
+  bindEvents();
+  render();
+}
+
+function bindEvents() {
+  bindSiteChrome();
+  document.getElementById("scent-list").addEventListener("mouseleave", restoreHero);
+  window.addEventListener("wheel", (event) => event.preventDefault(), { passive: false });
+  window.addEventListener("touchmove", (event) => event.preventDefault(), { passive: false });
+}
+
+function setLanguage(lang) {
+  state.lang = lang;
+  localStorage.setItem(LANG_KEY, lang);
+  render();
+}
+
+function render() {
+  const site = state.site;
+  document.documentElement.lang = state.lang;
+  document.title = t(site.meta).title;
+  document.querySelector('meta[name="description"]').setAttribute("content", t(site.meta).description);
+  document.getElementById("skip-link").textContent = ui("skip");
+  renderBrand(site);
+  document.getElementById("menu-toggle").setAttribute("aria-label", ui("menu"));
+  document.getElementById("banner-hint").innerHTML = `<span class="banner-quote">${ui("founderQuote")}</span><span class="banner-sign">${ui("founderSign")}</span>`;
+  document.getElementById("discover-brand").textContent = ui("discoverBrand");
+  renderLang();
+  renderNav();
+  renderHero();
+  renderScents();
+  renderMenuContact();
+}
+
+function renderLang() {
+  const wrap = document.getElementById("lang-switch");
+  wrap.innerHTML = "";
+  (state.site.brand.languages || ["tr", "en"]).forEach((lang) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = lang.toUpperCase();
+    button.classList.toggle("is-active", lang === state.lang);
+    button.addEventListener("click", () => setLanguage(lang));
+    wrap.appendChild(button);
+  });
+}
+
+function renderNav() {
+  renderSiteNav(state.site, state.lang, "scents");
+}
+
+function renderMenuContact() {
+  renderMenuContactPanel(state.site, state.lang);
+}
+
+function renderHero() {
+  if (!state.activeScent) setBannerImage(state.site.hero.image, false);
+}
+
+function renderScents() {
+  document.getElementById("scent-list").innerHTML = state.site.scents.map((scent) => `
+    <li>
+      <a href="/scent/${scent.id}" data-scent="${scent.id}" aria-label="${t(scent.name)}, ${t(scent.sector)}">
+        <span class="scent-index">.${scent.index}</span>
+        <span class="scent-name">${t(scent.name)}</span>
+        <span class="scent-place">${t(scent.sector)}</span>
+      </a>
+    </li>`).join("");
+  document.querySelectorAll("#scent-list a").forEach((link) => {
+    const scent = state.site.scents.find((item) => item.id === link.dataset.scent);
+    link.addEventListener("mouseenter", () => showScent(scent, true));
+    link.addEventListener("focus", () => showScent(scent, true));
+    link.addEventListener("click", (event) => openScent(event, link.href));
+  });
+}
+
+function showScent(scent, animate) {
+  state.activeScent = scent.id;
+  setBannerImage(scent.image, animate);
+  document.querySelectorAll("#scent-list a").forEach((link) => {
+    link.classList.toggle("is-active", link.dataset.scent === scent.id);
+  });
+}
+
+function restoreHero() {
+  if (window.matchMedia("(hover: none)").matches) return;
+  state.activeScent = null;
+  setBannerImage(state.site.hero.image, true);
+  document.querySelectorAll("#scent-list a").forEach((link) => link.classList.remove("is-active"));
+}
+
+function setBannerImage(src, animate) {
+  const layerA = document.getElementById("banner-layer-a");
+  const layerB = document.getElementById("banner-layer-b");
+  const incoming = state.visibleLayer === "a" ? layerB : layerA;
+  const outgoing = state.visibleLayer === "a" ? layerA : layerB;
+  incoming.style.backgroundImage = `url("${src}")`;
+  incoming.classList.add("is-visible");
+  outgoing.classList.remove("is-visible");
+  state.visibleLayer = state.visibleLayer === "a" ? "b" : "a";
+  if (!animate) outgoing.classList.remove("is-visible");
+}
+
+function openScent(event, href) {
+  if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  document.body.classList.add("is-leaving");
+  window.setTimeout(() => {
+    window.location.href = href;
+  }, 1000);
+}
+
+loadSite().catch((error) => {
+  document.body.insertAdjacentHTML("afterbegin", `<p style="padding:24px;">${error.message}</p>`);
+});

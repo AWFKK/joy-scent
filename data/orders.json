@@ -1,0 +1,28 @@
+[
+  {
+    "id": "o-794c8df5c7",
+    "createdAt": "2026-12-21T16:21:21.631123+00:00",
+    "status": "paid-local-test",
+    "paymentMode": "local-test",
+    "currency": "TRY",
+    "customer": {
+      "name": "Abdul Wahab",
+      "company": "Faiz",
+      "reach": "05338737406",
+      "address": "123"
+    },
+    "items": [
+      {
+        "id": "p-residence-candle",
+        "name": {
+          "tr": "Rezidans mumu",
+          "en": "Residence candle"
+        },
+        "quantity": 1,
+        "price": 920,
+        "lineTotal": 920.0
+      }
+    ],
+    "total": 920.0
+  }
+]

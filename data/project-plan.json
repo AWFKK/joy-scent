@@ -1,0 +1,23 @@
+{
+  "status": "local-build-in-progress",
+  "build": true,
+  "deploy": false,
+  "localOnly": true,
+  "updated": "2026-12-21",
+  "localUrls": {
+    "site": "http://127.0.0.1:8765/",
+    "admin": "http://127.0.0.1:8765/admin/",
+    "start": "python3 server.py"
+  },
+  "notes": [
+    "Site content is loaded from JSON through the local server.",
+    "Admin panel manages copy, products, optional prices, quotations, and local test orders.",
+    "Payment is a local test scaffold. No real bank or live hosting.",
+    "Nine banner scents are Joy Scent names: White Tea, Lavender, Jasmine, Bergamot, Cedar, Green Tea, Amber, Citrus, Vetiver.",
+    "OFB is a separate system. This site will not connect to OFB.",
+    "Real payment waits for the payment provider. Checkout stays a local test until then.",
+    "Gamze Hanım portrait and story will be added when those materials are provided.",
+    "Voice assistant will be added later.",
+    "Homepage is the nine-scent index with no scrolling. Clicking a scent slides the scent page in from the right, and scent slides move from right to left."
+  ]
+}

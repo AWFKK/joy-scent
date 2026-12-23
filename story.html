@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hikâye — Joy Scent</title>
+    <meta name="description" content="" />
+    <link rel="icon" href="/assets/images/logo-mark.png" />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body class="inner-page" data-page="story">
+    <a class="skip-link" href="#main" id="skip-link"></a>
+
+    <header class="site-header">
+      <a class="brand" href="/" id="brand-name"></a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul id="nav-list"></ul>
+      </nav>
+      <div class="header-tools">
+        <div class="lang-switch" role="group" id="lang-switch"></div>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" id="menu-toggle">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <ul id="mobile-nav-list"></ul>
+      <div class="menu-contact" id="menu-contact" hidden></div>
+    </div>
+
+    <main id="main" class="inner-main">
+      <p class="method-kicker" id="page-kicker"></p>
+      <h1 id="page-title"></h1>
+      <div class="story-layout">
+        <div class="story-portrait" id="story-portrait"></div>
+        <div>
+          <p class="method-intro" id="page-intro"></p>
+          <blockquote class="story-quote" id="story-quote"></blockquote>
+          <ol class="story-timeline" id="story-timeline"></ol>
+        </div>
+      </div>
+      <section class="story-why" id="story-why"></section>
+    </main>
+
+    <div class="cursor-container" aria-hidden="true">
+      <div class="cursor" id="site-cursor">
+        <div class="cursor-ring"></div>
+        <div class="cursor-dot"></div>
+      </div>
+    </div>
+
+    <script src="/js/cursor.js"></script>
+    <script src="/js/chrome.js"></script>
+    <script src="/js/page.js"></script>
+  </body>
+</html>

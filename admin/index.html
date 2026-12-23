@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Joy Scent Admin</title>
+    <link rel="stylesheet" href="../css/admin.css" />
+  </head>
+  <body>
+    <main class="admin-shell">
+      <section class="login-card" id="login-card">
+        <h1>Joy Scent Admin</h1>
+        <p>Yerel yönetim paneli</p>
+        <form id="login-form">
+          <label>Şifre <input type="password" name="password" required /></label>
+          <button type="submit">Giriş</button>
+        </form>
+        <p class="form-note" id="login-note"></p>
+      </section>
+
+      <section class="admin-app" id="admin-app" hidden>
+        <header class="admin-header">
+          <div>
+            <h1>Joy Scent Admin</h1>
+            <p>İçerik, ürün, fiyat, teklif ve siparişler</p>
+          </div>
+          <a href="../index.html">Siteyi aç</a>
+        </header>
+        <nav class="admin-tabs" id="admin-tabs">
+          <button type="button" data-tab="content" class="is-active">İçerik</button>
+          <button type="button" data-tab="products">Ürünler</button>
+          <button type="button" data-tab="quotations">Teklifler</button>
+          <button type="button" data-tab="orders">Siparişler</button>
+          <button type="button" data-tab="settings">Ayarlar</button>
+        </nav>
+
+        <section class="admin-panel" data-panel="content">
+          <form id="content-form" class="stack"></form>
+          <button type="button" id="save-content">İçeriği kaydet</button>
+          <p class="form-note" id="content-note"></p>
+        </section>
+
+        <section class="admin-panel" data-panel="products" hidden>
+          <form id="product-form" class="stack"></form>
+          <div id="product-list"></div>
+        </section>
+
+        <section class="admin-panel" data-panel="quotations" hidden>
+          <div id="quotation-list"></div>
+        </section>
+
+        <section class="admin-panel" data-panel="orders" hidden>
+          <div id="order-list"></div>
+        </section>
+
+        <section class="admin-panel" data-panel="settings" hidden>
+          <form id="settings-form" class="stack"></form>
+        </section>
+      </section>
+    </main>
+    <script src="../js/admin.js"></script>
+  </body>
+</html>

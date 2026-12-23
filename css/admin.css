@@ -1,0 +1,55 @@
+:root {
+  --coffee: #1a1a1a;
+  --pastel: #e4dfd6;
+  --gold: #d2b47c;
+  --line: rgba(210, 180, 124, 0.28);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #121212;
+  color: var(--pastel);
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+.admin-shell { max-width: 1080px; margin: 0 auto; padding: 40px 20px 80px; }
+.login-card, .admin-panel, .product-item, .quote-item, .order-item {
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.03);
+  padding: 22px;
+}
+.login-card { max-width: 420px; margin: 12vh auto 0; }
+h1, h2, h3 { color: var(--gold); font-weight: 500; }
+.admin-header, .admin-tabs, .row, .product-item, .quote-item, .order-item {
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.admin-tabs { margin: 24px 0; flex-wrap: wrap; }
+a { color: var(--gold); }
+button, input, select, textarea {
+  font: inherit;
+  color: inherit;
+}
+button {
+  background: none;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  padding: 10px 14px;
+  cursor: pointer;
+}
+.admin-tabs button.is-active { background: var(--gold); color: #121212; }
+.stack, .admin-panel form { display: grid; gap: 12px; }
+label { display: grid; gap: 6px; font-size: 13px; }
+input, select, textarea {
+  width: 100%;
+  background: transparent;
+  border: 1px solid var(--line);
+  padding: 10px;
+}
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.form-note { color: rgba(255, 255, 255, 0.7); }
+.product-item, .quote-item, .order-item { margin-top: 12px; }
+@media (max-width: 760px) {
+  .grid-2, .admin-header, .product-item, .quote-item, .order-item { grid-template-columns: 1fr; display: grid; }
+}

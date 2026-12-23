@@ -1,0 +1,2624 @@
+{
+  "brand": {
+    "name": "Joy Scent",
+    "legalName": "JoyScent®",
+    "founder": "Gamze Hanım",
+    "defaultLanguage": "tr",
+    "languages": [
+      "tr",
+      "en"
+    ]
+  },
+  "meta": {
+    "tr": {
+      "title": "Joy Scent — Kokusuyla kalıcı mekânlar.",
+      "description": "Lüks ve premium mekânlar için özel koku tasarımları ve kurumsal kokulandırma."
+    },
+    "en": {
+      "title": "Joy Scent — Places remembered by their scent.",
+      "description": "Custom scent design and corporate scenting for luxury and premium spaces."
+    }
+  },
+  "ui": {
+    "tr": {
+      "skip": "İçeriğe geç",
+      "menu": "Menü",
+      "close": "Kapat",
+      "language": "Dil",
+      "discover": "Kokuları keşfedin",
+      "founderQuote": "Her mekânın bir ruhu vardır. Ben onu kokusuyla hatırlatırım.",
+      "founderSign": "Gamze",
+      "discoverBrand": "Joy Scent'i keşfedin",
+      "discoverMore": "Daha fazla keşfedin",
+      "discoverMoreLines": [
+        "Daha fazla",
+        "keşfedin"
+      ],
+      "scroll": "Kaydırın ve keşfedin",
+      "infoLabel": "Bilgi",
+      "backHome": "Kokulara dön",
+      "next": "Sonraki",
+      "indexLabel": "Kokular",
+      "menuIndex": "İndeks",
+      "aboutLabel": "Hakkında",
+      "notesTitle": "Koku notaları",
+      "venueLabel": "Mekân",
+      "characterLabel": "Karakter",
+      "serviceLabel": "Hizmet",
+      "fragranceLabel": "Koku",
+      "inspirationLabel": "İlham",
+      "designLabel": "Tasarım",
+      "comingSoon": "Yakında",
+      "chatLabel": "Sesli asistan",
+      "orderCta": "Sipariş için iletişime geçin",
+      "ofbPlaceholder": "OFB altyapısından bağlanacak",
+      "contactCta": "Danışmanla konuşun",
+      "formSubmit": "Gönder",
+      "formNote": "Bilgileriniz alındı. Ekibimiz sizinle iletişime geçecek.",
+      "addressLabel": "Adres",
+      "confirmOrder": "Siparişi onayla",
+      "service": "Oteller, spa, restoran, mağaza ve ofisler için mekâna özel koku tasarımı ve yerinde kokulandırma.",
+      "shop": "Butik",
+      "cart": "Sepet",
+      "buy": "Satın al",
+      "quote": "Teklif iste",
+      "addToCart": "Sepete ekle",
+      "checkout": "Ödemeye geç",
+      "emptyCart": "Sepet boş.",
+      "priceOnRequest": "Fiyat teklifle",
+      "quoteTitle": "Teklif talebi",
+      "quoteLookup": "Teklif yanıtını sorgula",
+      "quoteId": "Teklif numarası",
+      "reply": "Yanıt",
+      "noReply": "Henüz yanıt yok.",
+      "topNotes": "Üst notalar",
+      "heartNotes": "Kalp notalar",
+      "baseNotes": "Dip notalar",
+      "admin": "Yönetim",
+      "payLocal": "Siparişi onayla",
+      "orderThanks": "Siparişiniz alındı.",
+      "quoteThanks": "Teklif talebiniz alındı.",
+      "lookup": "Sorgula",
+      "quantity": "Adet",
+      "total": "Toplam",
+      "remove": "Kaldır",
+      "discoverHomeLines": [
+        "Joy Scent'i",
+        "keşfedin"
+      ],
+      "pyramidsLabel": "Koku Piramitleri",
+      "sectorsLabel": "Sektörler",
+      "storyLabel": "Hikâye",
+      "goalLabel": "Amaç",
+      "pyramidBaseNotes": "Dip notalar"
+    },
+    "en": {
+      "skip": "Skip to content",
+      "menu": "Menu",
+      "close": "Close",
+      "language": "Language",
+      "discover": "Discover the scents",
+      "founderQuote": "Every space has a soul. I help it be remembered by its scent.",
+      "founderSign": "Gamze",
+      "discoverBrand": "Discover Joy Scent",
+      "discoverMore": "Discover More",
+      "discoverMoreLines": [
+        "Discover",
+        "More"
+      ],
+      "scroll": "Scroll and discover",
+      "infoLabel": "Info",
+      "backHome": "Back to scents",
+      "next": "Next",
+      "indexLabel": "Scents",
+      "menuIndex": "Index",
+      "aboutLabel": "About",
+      "notesTitle": "The Notes",
+      "venueLabel": "Venue",
+      "characterLabel": "Character",
+      "serviceLabel": "Service",
+      "fragranceLabel": "Fragrance",
+      "inspirationLabel": "Inspiration",
+      "designLabel": "Design",
+      "comingSoon": "Coming soon",
+      "chatLabel": "Voice assistant",
+      "orderCta": "Contact us to order",
+      "ofbPlaceholder": "To be connected from the OFB platform",
+      "contactCta": "Talk to a consultant",
+      "formSubmit": "Send",
+      "formNote": "Your details have been received. Our team will be in touch.",
+      "addressLabel": "Address",
+      "confirmOrder": "Confirm order",
+      "service": "Custom scent design and on-site scenting for hotels, spas, restaurants, stores, and offices.",
+      "shop": "Boutique",
+      "cart": "Cart",
+      "buy": "Buy",
+      "quote": "Request a quote",
+      "addToCart": "Add to cart",
+      "checkout": "Checkout",
+      "emptyCart": "Your cart is empty.",
+      "priceOnRequest": "Price on request",
+      "quoteTitle": "Quotation request",
+      "quoteLookup": "Check a quotation reply",
+      "quoteId": "Quotation number",
+      "reply": "Reply",
+      "noReply": "No reply yet.",
+      "topNotes": "Head Notes",
+      "heartNotes": "Heart Notes",
+      "baseNotes": "Body Notes",
+      "admin": "Admin",
+      "payLocal": "Confirm order",
+      "orderThanks": "Your order has been received.",
+      "quoteThanks": "Your quotation request was received.",
+      "lookup": "Look up",
+      "quantity": "Qty",
+      "total": "Total",
+      "remove": "Remove",
+      "discoverHomeLines": [
+        "Discover",
+        "Joy Scent"
+      ],
+      "pyramidsLabel": "Scent Pyramids",
+      "sectorsLabel": "Sectors",
+      "storyLabel": "Story",
+      "goalLabel": "Goal",
+      "pyramidBaseNotes": "Base Notes"
+    }
+  },
+  "headerNav": [
+    {
+      "id": "scents",
+      "href": "#top",
+      "tr": "Kokular",
+      "en": "Scents"
+    },
+    {
+      "id": "pyramids",
+      "href": "#pyramids",
+      "tr": "Piramitler",
+      "en": "Pyramids"
+    },
+    {
+      "id": "boutique",
+      "href": "#boutique",
+      "tr": "Butik",
+      "en": "Boutique"
+    }
+  ],
+  "nav": [
+    {
+      "id": "scents",
+      "href": "#top",
+      "tr": "Kokular",
+      "en": "Scents"
+    },
+    {
+      "id": "method",
+      "href": "#method",
+      "tr": "Joy Scent Method",
+      "en": "Joy Scent Method"
+    },
+    {
+      "id": "sectors",
+      "href": "#sectors",
+      "tr": "Sektörler",
+      "en": "Sectors"
+    },
+    {
+      "id": "pyramids",
+      "href": "#pyramids",
+      "tr": "Piramitler",
+      "en": "Pyramids"
+    },
+    {
+      "id": "boutique",
+      "href": "#boutique",
+      "tr": "Butik",
+      "en": "Boutique"
+    },
+    {
+      "id": "story",
+      "href": "#story",
+      "tr": "Hikâye",
+      "en": "Story"
+    },
+    {
+      "id": "quote",
+      "href": "#quote",
+      "tr": "Teklif",
+      "en": "Quote"
+    },
+    {
+      "id": "contact",
+      "href": "#contact",
+      "tr": "İletişim",
+      "en": "Contact"
+    }
+  ],
+  "hero": {
+    "image": "assets/images/hero-default.jpg",
+    "eyebrow": {
+      "tr": "Kokuların evrenine keşif yolculuğu",
+      "en": "A journey into the world of scent"
+    },
+    "title": {
+      "tr": "Kokusuyla kalıcı mekânlar.",
+      "en": "Places remembered by their scent."
+    },
+    "mission": {
+      "tr": "İnsan gördüğünün %5’ini, dokunduğunun %1’ini, duyduğunun %2’sini, kokladığının ise %35’ini hatırlar.",
+      "en": "People remember 5% of what they see, 1% of what they touch, 2% of what they hear, and 35% of what they smell."
+    },
+    "service": {
+      "tr": "Joy Scent, lüks ve premium mekânlar için özel koku tasarımları ve kurumsal kokulandırma sunar. Koku, markayla özdeşleşerek müşteriyle güçlü bir bağ kurar.",
+      "en": "Joy Scent creates custom scents and corporate scenting for luxury and premium spaces. A scent joins the brand and builds a lasting bond with the customer."
+    }
+  },
+  "scents": [
+    {
+      "id": "white-tea",
+      "index": "01",
+      "image": "assets/images/flow/white-tea-hero.jpg",
+      "name": {
+        "tr": "Beyaz Çay",
+        "en": "White Tea"
+      },
+      "sector": {
+        "tr": "Otel lobisi",
+        "en": "Hotel lobby"
+      },
+      "line": {
+        "tr": "Karşılama alanında sakin, temiz ve kalıcı bir ilk izlenim. Ferah karakter, misafirin mekânda kalma süresini ve marka hafızasını destekler.",
+        "en": "A calm, clean, lasting first impression in the arrival space. The fresh character supports time spent in the venue and the memory of the brand."
+      },
+      "family": {
+        "tr": "Ferah",
+        "en": "Fresh"
+      },
+      "familyText": {
+        "tr": "Ferah veya çiçeksi kokular rahatlatıcı bir atmosfer yaratmaya ve stresi azaltmaya yardımcı olur.",
+        "en": "Fresh or floral scents help create a calming atmosphere and ease stress."
+      },
+      "notes": {
+        "head": {
+          "tr": "Bergamot, yeşil çay",
+          "en": "Bergamot, green tea"
+        },
+        "heart": {
+          "tr": "Beyaz çay, beyaz çiçekler",
+          "en": "White tea, white flowers"
+        },
+        "body": {
+          "tr": "Sedir, misk",
+          "en": "Cedar, musk"
+        }
+      },
+      "images": {
+        "hero": "assets/images/flow/white-tea-hero.jpg",
+        "detail": "assets/images/flow/white-tea-detail.jpg",
+        "space": "assets/images/flow/white-tea-space.jpg",
+        "design": "assets/images/flow/white-tea-design.jpg",
+        "character": "assets/images/flow/white-tea-character.jpg",
+        "finale": "assets/images/flow/white-tea-finale.jpg",
+        "notes": "assets/images/flow/white-tea-notes.jpg"
+      }
+    },
+    {
+      "id": "lavender",
+      "index": "02",
+      "image": "assets/images/flow/lavender-hero.jpg",
+      "name": {
+        "tr": "Lavanta",
+        "en": "Lavender"
+      },
+      "sector": {
+        "tr": "Spa",
+        "en": "Spa"
+      },
+      "line": {
+        "tr": "Spa ritmini yavaşlatan yumuşak bir atmosfer. Ferah ve çiçeksi yapı rahatlamayı ve stresi azaltmayı destekler.",
+        "en": "A soft atmosphere that slows the spa rhythm. The fresh, floral character supports calm and ease."
+      },
+      "family": {
+        "tr": "Ferah",
+        "en": "Fresh"
+      },
+      "familyText": {
+        "tr": "Ferah veya çiçeksi kokular rahatlatıcı bir atmosfer yaratmaya ve stresi azaltmaya yardımcı olur.",
+        "en": "Fresh or floral scents help create a calming atmosphere and ease stress."
+      },
+      "notes": {
+        "head": {
+          "tr": "Lavanta, bergamot",
+          "en": "Lavender, bergamot"
+        },
+        "heart": {
+          "tr": "Lavanta, aromatik otlar",
+          "en": "Lavender, aromatic herbs"
+        },
+        "body": {
+          "tr": "Misk, açık odunlar",
+          "en": "Musk, light woods"
+        }
+      },
+      "images": {
+        "hero": "assets/images/flow/lavender-hero.jpg",
+        "detail": "assets/images/flow/lavender-detail.jpg",
+        "space": "assets/images/flow/lavender-space.jpg",
+        "design": "assets/images/flow/lavender-design.jpg",
+        "character": "assets/images/flow/lavender-character.jpg",
+        "finale": "assets/images/flow/lavender-finale.jpg",
+        "notes": "assets/images/flow/lavender-notes.jpg"
+      }
+    },
+    {
+      "id": "jasmine",
+      "index": "03",
+      "image": "assets/images/flow/jasmine-hero.jpg",
+      "name": {
+        "tr": "Yasemin",
+        "en": "Jasmine"
+      },
+      "sector": {
+        "tr": "Süit",
+        "en": "Suite"
+      },
+      "line": {
+        "tr": "Süitlerde zarif ve kişisel bir iz. Lüks karakter, doğal ve etkileyici bir kalıcılıkla markayı güçlendirir.",
+        "en": "An elegant, personal trail for suites. The luxury character leaves a natural, lasting impression of the brand."
+      },
+      "family": {
+        "tr": "Lüks",
+        "en": "Luxury"
+      },
+      "familyText": {
+        "tr": "Doğal ve etkileyici kokular, zihinde üst düzey kalıcılık ve marka bağlılığı bırakır.",
+        "en": "Natural, striking scents leave a lasting impression and strengthen brand loyalty."
+      },
+      "notes": {
+        "head": {
+          "tr": "Mandalina, yeşil notalar",
+          "en": "Mandarin, green notes"
+        },
+        "heart": {
+          "tr": "Yasemin, beyaz çiçekler",
+          "en": "Jasmine, white flowers"
+        },
+        "body": {
+          "tr": "Sandalağacı, misk",
+          "en": "Sandalwood, musk"
+        }
+      },
+      "images": {
+        "hero": "assets/images/flow/jasmine-hero.jpg",
+        "detail": "assets/images/flow/jasmine-detail.jpg",
+        "space": "assets/images/flow/jasmine-space.jpg",
+        "design": "assets/images/flow/jasmine-design.jpg",
+        "character": "assets/images/flow/jasmine-character.jpg",
+        "finale": "assets/images/flow/jasmine-finale.jpg",
+        "notes": "assets/images/flow/jasmine-notes.jpg"
+      }
+    },
+    {
+      "id": "bergamot",
+      "index": "04",
+      "image": "assets/images/flow/bergamot-hero.jpg",
+      "name": {
+        "tr": "Bergamot",
+        "en": "Bergamot"
+      },
+      "sector": {
+        "tr": "Restoran",
+        "en": "Restaurant"
+      },
+      "line": {
+        "tr": "Restoranda yemeği bastırmadan ferah bir karakter. Narenciye, zihni arındırır ve mekâna pozitif enerji katar.",
+        "en": "A fresh restaurant character that does not cover the meal. Citrus clears the mind and adds a lighter energy."
+      },
+      "family": {
+        "tr": "Narenciye",
+        "en": "Citrus"
+      },
+      "familyText": {
+        "tr": "Narenciye kokusunun zihni ve ruhu arındırıcı etkisi pozitif enerjiyi ortaya çıkarır.",
+        "en": "Citrus clears the mind and brings a lighter, more positive energy to the space."
+      },
+      "notes": {
+        "head": {
+          "tr": "Bergamot, limon",
+          "en": "Bergamot, lemon"
+        },
+        "heart": {
+          "tr": "Neroli, yeşil yaprak",
+          "en": "Neroli, green leaf"
+        },
+        "body": {
+          "tr": "Açık odunlar, misk",
+          "en": "Light woods, musk"
+        }
+      },
+      "images": {
+        "hero": "assets/images/flow/bergamot-hero.jpg",
+        "detail": "assets/images/flow/bergamot-detail.jpg",
+        "space": "assets/images/flow/bergamot-space.jpg",
+        "design": "assets/images/flow/bergamot-design.jpg",
+        "character": "assets/images/flow/bergamot-character.jpg",
+        "finale": "assets/images/flow/bergamot-finale.jpg",
+        "notes": "assets/images/flow/bergamot-notes.jpg"
+      }
+    },
+    {
+      "id": "cedar",
+      "index": "05",
+      "image": "assets/images/flow/cedar-hero.jpg",
+      "name": {
+        "tr": "Sedir",
+        "en": "Cedar"
+      },
+      "sector": {
+        "tr": "Mağaza",
+        "en": "Retail"
+      },
+      "line": {
+        "tr": "Mağazada markanın kimliğini taşıyan kuru ve net bir iz. Odunsu yapı huzurlu ve akılda kalan bir ortam kurar.",
+        "en": "A dry, clear retail trail that carries the brand. Woody notes keep the space calm and memorable."
+      },
+      "family": {
+        "tr": "Odunsu",
+        "en": "Woody"
+      },
+      "familyText": {
+        "tr": "Ormanın sıcak kokuları huzurlu, sıcak ve büyüleyici bir ortam yaratır.",
+        "en": "Warm forest notes create a calm, welcoming, memorable atmosphere."
+      },
+      "notes": {
+        "head": {
+          "tr": "Pembe biber, bergamot",
+          "en": "Pink pepper, bergamot"
+        },
+        "heart": {
+          "tr": "Sedir, kuru odun",
+          "en": "Cedar, dry woods"
+        },
+        "body": {
+          "tr": "Vetiver, amber",
+          "en": "Vetiver, amber"
+        }
+      },
+      "images": {
+        "hero": "assets/images/flow/cedar-hero.jpg",
+        "detail": "assets/images/flow/cedar-detail.jpg",
+        "space": "assets/images/flow/cedar-space.jpg",
+        "design": "assets/images/flow/cedar-design.jpg",
+        "character": "assets/images/flow/cedar-character.jpg",
+        "finale": "assets/images/flow/cedar-finale.jpg",
+        "notes": "assets/images/flow/cedar-notes.jpg"
+      }
+    },
+    {
+      "id": "green-tea",
+      "index": "06",
+      "image": "assets/images/flow/green-tea-hero.jpg",
+      "name": {
+        "tr": "Yeşil Çay",
+        "en": "Green Tea"
+      },
+      "sector": {
+        "tr": "Ofis",
+        "en": "Office"
+      },
+      "line": {
+        "tr": "Ofiste ferahlık ve odak için hafif bir denge. Ferah karakter çalışma alanını daha açık ve sakin tutar.",
+        "en": "A light balance of freshness and focus for the office. The fresh character keeps the workplace open and calm."
+      },
+      "family": {
+        "tr": "Ferah",
+        "en": "Fresh"
+      },
+      "familyText": {
+        "tr": "Ferah veya çiçeksi kokular rahatlatıcı bir atmosfer yaratmaya ve stresi azaltmaya yardımcı olur.",
+        "en": "Fresh or floral scents help create a calming atmosphere and ease stress."
+      },
+      "notes": {
+        "head": {
+          "tr": "Bergamot, yeşil yaprak",
+          "en": "Bergamot, green leaf"
+        },
+        "heart": {
+          "tr": "Yeşil çay, beyaz çiçek",
+          "en": "Green tea, white flowers"
+        },
+        "body": {
+          "tr": "Misk, açık odun",
+          "en": "Musk, light woods"
+        }
+      },
+      "images": {
+        "hero": "assets/images/flow/green-tea-hero.jpg",
+        "detail": "assets/images/flow/green-tea-detail.jpg",
+        "space": "assets/images/flow/green-tea-space.jpg",
+        "design": "assets/images/flow/green-tea-design.jpg",
+        "character": "assets/images/flow/green-tea-character.jpg",
+        "finale": "assets/images/flow/green-tea-finale.jpg",
+        "notes": "assets/images/flow/green-tea-notes.jpg"
+      }
+    },
+    {
+      "id": "amber",
+      "index": "07",
+      "image": "assets/images/flow/amber-hero.jpg",
+      "name": {
+        "tr": "Amber",
+        "en": "Amber"
+      },
+      "sector": {
+        "tr": "Rezidans",
+        "en": "Residence"
+      },
+      "line": {
+        "tr": "Yaşam alanlarında sıcak ve güven veren bir süreklilik. Lüks karakter mekânı daha çekici ve akılda kalıcı kılar.",
+        "en": "A warm, reassuring continuity for living spaces. The luxury character makes the place more inviting and memorable."
+      },
+      "family": {
+        "tr": "Lüks",
+        "en": "Luxury"
+      },
+      "familyText": {
+        "tr": "Doğal ve etkileyici kokular, zihinde üst düzey kalıcılık ve marka bağlılığı bırakır.",
+        "en": "Natural, striking scents leave a lasting impression and strengthen brand loyalty."
+      },
+      "notes": {
+        "head": {
+          "tr": "Bergamot, safran",
+          "en": "Bergamot, saffron"
+        },
+        "heart": {
+          "tr": "Amber, reçineler",
+          "en": "Amber, resins"
+        },
+        "body": {
+          "tr": "Vanilya, sıcak odunlar",
+          "en": "Vanilla, warm woods"
+        }
+      },
+      "images": {
+        "hero": "assets/images/flow/amber-hero.jpg",
+        "detail": "assets/images/flow/amber-detail.jpg",
+        "space": "assets/images/flow/amber-space.jpg",
+        "design": "assets/images/flow/amber-design.jpg",
+        "character": "assets/images/flow/amber-character.jpg",
+        "finale": "assets/images/flow/amber-finale.jpg",
+        "notes": "assets/images/flow/amber-notes.jpg"
+      }
+    },
+    {
+      "id": "citrus",
+      "index": "08",
+      "image": "assets/images/flow/citrus-hero.jpg",
+      "name": {
+        "tr": "Narenciye",
+        "en": "Citrus"
+      },
+      "sector": {
+        "tr": "Fitness",
+        "en": "Fitness"
+      },
+      "line": {
+        "tr": "Fitness alanında canlı ve temiz bir hava. Narenciye pozitif enerjiyi ve hareketi destekler.",
+        "en": "A lively, clean air for fitness spaces. Citrus supports energy and movement."
+      },
+      "family": {
+        "tr": "Narenciye",
+        "en": "Citrus"
+      },
+      "familyText": {
+        "tr": "Narenciye kokusunun zihni ve ruhu arındırıcı etkisi pozitif enerjiyi ortaya çıkarır.",
+        "en": "Citrus clears the mind and brings a lighter, more positive energy to the space."
+      },
+      "notes": {
+        "head": {
+          "tr": "Limon, portakal, greyfurt",
+          "en": "Lemon, orange, grapefruit"
+        },
+        "heart": {
+          "tr": "Neroli, yeşil notalar",
+          "en": "Neroli, green notes"
+        },
+        "body": {
+          "tr": "Misk, açık odun",
+          "en": "Musk, light woods"
+        }
+      },
+      "images": {
+        "hero": "assets/images/flow/citrus-hero.jpg",
+        "detail": "assets/images/flow/citrus-detail.jpg",
+        "space": "assets/images/flow/citrus-space.jpg",
+        "design": "assets/images/flow/citrus-design.jpg",
+        "character": "assets/images/flow/citrus-character.jpg",
+        "finale": "assets/images/flow/citrus-finale.jpg",
+        "notes": "assets/images/flow/citrus-notes.jpg"
+      }
+    },
+    {
+      "id": "vetiver",
+      "index": "09",
+      "image": "assets/images/flow/vetiver-hero.jpg",
+      "name": {
+        "tr": "Vetiver",
+        "en": "Vetiver"
+      },
+      "sector": {
+        "tr": "Lobi bar",
+        "en": "Lobby bar"
+      },
+      "line": {
+        "tr": "Lobi barda akşam için derin ve sofistike bir kapanış. Odunsu yapı sıcak ve büyüleyici bir ortam bırakır.",
+        "en": "A deep, sophisticated evening close for the lobby bar. Woody notes leave the space warm and memorable."
+      },
+      "family": {
+        "tr": "Odunsu",
+        "en": "Woody"
+      },
+      "familyText": {
+        "tr": "Ormanın sıcak kokuları huzurlu, sıcak ve büyüleyici bir ortam yaratır.",
+        "en": "Warm forest notes create a calm, welcoming, memorable atmosphere."
+      },
+      "notes": {
+        "head": {
+          "tr": "Greyfurt, baharat",
+          "en": "Grapefruit, spice"
+        },
+        "heart": {
+          "tr": "Vetiver, toprak",
+          "en": "Vetiver, earth"
+        },
+        "body": {
+          "tr": "Tütsü, koyu odunlar",
+          "en": "Incense, dark woods"
+        }
+      },
+      "images": {
+        "hero": "assets/images/flow/vetiver-hero.jpg",
+        "detail": "assets/images/flow/vetiver-detail.jpg",
+        "space": "assets/images/flow/vetiver-space.jpg",
+        "design": "assets/images/flow/vetiver-design.jpg",
+        "character": "assets/images/flow/vetiver-character.jpg",
+        "finale": "assets/images/flow/vetiver-finale.jpg",
+        "notes": "assets/images/flow/vetiver-notes.jpg"
+      }
+    }
+  ],
+  "method": {
+    "title": "Joy Scent Method™",
+    "intro": {
+      "tr": "Joy Scent, mekânın karakterini ve marka kimliğini okuyarak kokuyu seçer. İtalyan ve Fransız parfümörlerin notaları bir araya getirilir; ortaya mekâna ve markaya uygun bir koku profili çıkar.",
+      "en": "Joy Scent selects a scent by reading the character of the space and the identity of the brand. Notes from Italian and French perfumers are composed into a profile that fits the venue."
+    },
+    "steps": [
+      {
+        "index": "01",
+        "id": "analyze",
+        "code": "ANALYZE",
+        "image": "assets/images/method/01-analyze.jpg",
+        "title": {
+          "tr": "Mekân Analizi",
+          "en": "Space Analysis"
+        },
+        "blurb": {
+          "tr": "Mimari yapı, alan büyüklüğü, hava akışı, kullanıcı profili ve marka kimliği incelenir.",
+          "en": "Architecture, area size, air flow, user profile, and brand identity are studied."
+        },
+        "goal": {
+          "tr": "Mekânın karakterini anlamak.",
+          "en": "Understand the character of the space."
+        },
+        "points": {
+          "tr": [
+            "Mekânın mimarisi",
+            "Her alanın ölçüsü",
+            "Hava akışı",
+            "Misafir ve ziyaretçi profili",
+            "Marka kimliği"
+          ],
+          "en": [
+            "Architecture of the space",
+            "Size of each area",
+            "Air flow",
+            "Guest and visitor profile",
+            "Brand identity"
+          ]
+        }
+      },
+      {
+        "index": "02",
+        "id": "design",
+        "code": "DESIGN",
+        "image": "assets/images/method/02-design.jpg",
+        "title": {
+          "tr": "Olfaktif Tasarım",
+          "en": "Olfactory Design"
+        },
+        "blurb": {
+          "tr": "Koku karakteri ve koku aileleri belirlenir, her alana ayrı bir koku planlanır. Lobi: Beyaz Çay · Spa: Lavanta · Fitness: Narenciye.",
+          "en": "Scent character and families are set, with a separate scent planned for each area. Lobby: White Tea · Spa: Lavender · Fitness: Citrus."
+        },
+        "goal": {
+          "tr": "Mekânın koku mimarisini oluşturmak.",
+          "en": "Create the scent architecture of the space."
+        },
+        "points": {
+          "tr": [
+            "Kokunun karakteri",
+            "Koku aileleri",
+            "Alana göre koku: Lobi Beyaz Çay, Spa Lavanta, Fitness Narenciye"
+          ],
+          "en": [
+            "Scent character",
+            "Scent families",
+            "Zoning: Lobby White Tea, Spa Lavender, Fitness Citrus"
+          ]
+        }
+      },
+      {
+        "index": "03",
+        "id": "diffuse",
+        "code": "DIFFUSE",
+        "image": "assets/images/method/03-diffuse.jpg",
+        "title": {
+          "tr": "Teknoloji ve Difüzyon",
+          "en": "Technology and Diffusion"
+        },
+        "blurb": {
+          "tr": "Doğru difüzyon sistemi seçilir, makine yerleşim planı hazırlanır ve koku mekânın her köşesine eşit yayılır.",
+          "en": "The right diffusion system is chosen, a machine placement plan is prepared, and the scent spreads evenly through the space."
+        },
+        "goal": {
+          "tr": "Kokunun dengeli yayılması.",
+          "en": "Balanced diffusion of the scent."
+        },
+        "points": {
+          "tr": [
+            "Mekâna uygun difüzyon sistemi",
+            "Makine yerleşim planı",
+            "Kokunun alana eşit yayılması"
+          ],
+          "en": [
+            "The right diffusion system",
+            "Machine placement plan",
+            "Even spread across the area"
+          ]
+        }
+      },
+      {
+        "index": "04",
+        "id": "calibrate",
+        "code": "CALIBRATE",
+        "image": "assets/images/method/04-calibrate.jpg",
+        "title": {
+          "tr": "Koku Kalibrasyonu",
+          "en": "Scent Calibration"
+        },
+        "blurb": {
+          "tr": "Yoğunluk, zamanlama ve alan ayarları yapılır. Koku ne az ne fazla, tam olması gerektiği kadar.",
+          "en": "Intensity, timing, and area settings are tuned. The scent is neither too light nor too strong."
+        },
+        "goal": {
+          "tr": "Kokunun doğru yoğunlukta algılanması.",
+          "en": "The scent is perceived at the right intensity."
+        },
+        "points": {
+          "tr": [
+            "Yoğunluk",
+            "Zamanlama",
+            "Alana göre optimizasyon"
+          ],
+          "en": [
+            "Intensity",
+            "Timing and schedules",
+            "Optimization per area"
+          ]
+        }
+      },
+      {
+        "index": "05",
+        "id": "maintain",
+        "code": "MAINTAIN",
+        "image": "assets/images/method/05-maintain.jpg",
+        "title": {
+          "tr": "Süreklilik",
+          "en": "Continuity"
+        },
+        "blurb": {
+          "tr": "Kartuş değişimi, periyodik kontrol ve performans takibiyle deneyim her gün aynı kalır.",
+          "en": "Cartridge changes, periodic checks, and performance tracking keep the experience the same every day."
+        },
+        "goal": {
+          "tr": "Deneyimin sürekliliğini sağlamak.",
+          "en": "Keep the experience consistent."
+        },
+        "points": {
+          "tr": [
+            "Kartuş değişimi",
+            "Periyodik kontroller",
+            "Performans optimizasyonu"
+          ],
+          "en": [
+            "Cartridge replacement",
+            "Periodic checks",
+            "Performance optimization"
+          ]
+        }
+      }
+    ],
+    "selection": {
+      "tr": "Seçim; mimari, alan ölçüsü, hava akışı, misafir profili ve marka kimliğiyle başlar. Ardından koku ailesi, karakter ve alana göre kullanım belirlenir. IFRA ve IFF standartlarına uygun süreçlerle profil netleştirilir, diffüzör yerleşimi ve yoğunluk ayarlanır.",
+      "en": "Selection begins with architecture, room size, air flow, guest profile, and brand identity. The scent family, character, and use by area are then set. The profile is refined through IFRA and IFF aligned processes, then diffusion and intensity are calibrated."
+    }
+  },
+  "sectors": {
+    "title": {
+      "tr": "Sektörler",
+      "en": "Sectors"
+    },
+    "intro": {
+      "tr": "Koku, benzersiz bir deneyimle bütünleşince markaya bağlılık yaratır. Joy Scent; otel, spa, restoran, mağaza, ofis ve rezidanslar için mekâna özel kokulandırma kurar.",
+      "en": "When scent joins a distinct experience, it builds lasting brand loyalty. Joy Scent builds venue-specific scenting for hotels, spas, restaurants, stores, offices, and residences."
+    },
+    "items": [
+      {
+        "id": "hotel",
+        "tr": "Oteller",
+        "en": "Hotels",
+        "image": "assets/images/flow/white-tea-hero.jpg",
+        "example": {
+          "tr": "Misafirlerinizin bir sonraki tatili iple çekmesi için zihinlerinde yer edinin.",
+          "en": "Take a place in guests’ minds so they look forward to the next stay."
+        }
+      },
+      {
+        "id": "spa",
+        "tr": "Spa",
+        "en": "Spa",
+        "image": "assets/images/flow/lavender-hero.jpg",
+        "example": {
+          "tr": "Spa ritmini yavaşlatan yumuşak bir atmosfer kurun; ferah ve çiçeksi yapı rahatlamayı destekler.",
+          "en": "Build a soft atmosphere that slows the spa rhythm; a fresh floral character supports rest."
+        }
+      },
+      {
+        "id": "restaurant",
+        "tr": "Restoran ve kafeler",
+        "en": "Restaurants and cafes",
+        "image": "assets/images/flow/bergamot-hero.jpg",
+        "example": {
+          "tr": "Şık ve ferah mekânlarınıza özgün kokunuzla bağlılık yaratın.",
+          "en": "Create loyalty in elegant, welcoming spaces with a scent of your own."
+        }
+      },
+      {
+        "id": "store",
+        "tr": "Mağazalar",
+        "en": "Stores",
+        "image": "assets/images/flow/cedar-hero.jpg",
+        "example": {
+          "tr": "Mağazanıza özel bir kokuyla müşteri sadakati oluşturun.",
+          "en": "Build customer loyalty with a scent made for your store."
+        }
+      },
+      {
+        "id": "office",
+        "tr": "Ofisler",
+        "en": "Offices",
+        "image": "assets/images/flow/green-tea-hero.jpg",
+        "example": {
+          "tr": "Ofiste ferahlık ve odak için hafif, dengeli bir karakter kullanın.",
+          "en": "Use a light, balanced character for freshness and focus in the office."
+        }
+      },
+      {
+        "id": "residence",
+        "tr": "Rezidanslar",
+        "en": "Residences",
+        "image": "assets/images/flow/amber-finale.jpg",
+        "example": {
+          "tr": "Hissedilen ve özlenen yaşam alanları yaratın.",
+          "en": "Create living spaces that are felt and remembered."
+        }
+      }
+    ]
+  },
+  "pyramids": {
+    "title": {
+      "tr": "Koku Piramitleri",
+      "en": "Scent Pyramids"
+    },
+    "intro": {
+      "tr": "OFB koku kütüphanesinden Regular, VIP ve Premium serileri. Her kokunun üst, kalp ve dip notaları piramit üzerinde yer alır.",
+      "en": "Regular, VIP, and Premium series from the OFB scent library. Each scent shows its head, heart, and base notes on the pyramid."
+    },
+    "series": [
+      {
+        "id": "premium",
+        "name": "Premium",
+        "scents": [
+          {
+            "id": "co-so",
+            "name": "CO-SO",
+            "family": {
+              "tr": "Odunsu, Baharatlı",
+              "en": "Woody, Spicy"
+            },
+            "topFamily": {
+              "tr": "Narenciye, Baharatlı",
+              "en": "Citrus, Spicy"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "baseFamily": {
+              "tr": "Amber, Odunsu",
+              "en": "Amber, Woody"
+            },
+            "top": {
+              "tr": "Portakal, Kimyon",
+              "en": "Orange, Cumin"
+            },
+            "heart": {
+              "tr": "Yasemin, Gül, Karanfil",
+              "en": "Jasmine, Rose, Carnation"
+            },
+            "base": {
+              "tr": "Sandal Ağacı, Paçuli, Misk, Amber, Vanilya",
+              "en": "Sandalwood, Patchouli, Musk, Amber, Vanilla"
+            },
+            "character": {
+              "tr": "İç ısıtan, sakinleştirici",
+              "en": "Warming and calming"
+            }
+          },
+          {
+            "id": "krc-frc",
+            "name": "KRC-FRC",
+            "family": {
+              "tr": "Çiçeksi, Narenciye",
+              "en": "Floral, Citrus"
+            },
+            "topFamily": {
+              "tr": "Narenciye",
+              "en": "Citrus"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi, Pudralı",
+              "en": "Floral, Powdery"
+            },
+            "baseFamily": {
+              "tr": "Odunsu, Misk",
+              "en": "Woody, Musk"
+            },
+            "top": {
+              "tr": "Limon, Greyfurt",
+              "en": "Lemon, Grapefruit"
+            },
+            "heart": {
+              "tr": "Gül, Beyaz Çiçek, Yasemin, Zambak, Pudralı Notalar",
+              "en": "Rose, White Flower, Jasmine, Lily, Powdery Notes"
+            },
+            "base": {
+              "tr": "Sedir Ağacı, Beyaz Misk",
+              "en": "Cedar, White Musk"
+            },
+            "character": {
+              "tr": "Büyüleyici, ışıltılı narenciye",
+              "en": "Enchanting, luminous citrus"
+            }
+          },
+          {
+            "id": "gummy",
+            "name": "Gummy",
+            "family": {
+              "tr": "Meyveli",
+              "en": "Fruity"
+            },
+            "topFamily": {
+              "tr": "Narenciye, Meyveli",
+              "en": "Citrus, Fruity"
+            },
+            "heartFamily": {
+              "tr": "Meyveli",
+              "en": "Fruity"
+            },
+            "baseFamily": {
+              "tr": "Tatlı, Misk",
+              "en": "Sweet, Musk"
+            },
+            "top": {
+              "tr": "Limon, Portakal, Kırmızı Meyveler",
+              "en": "Lemon, Orange, Red Fruits"
+            },
+            "heart": {
+              "tr": "Çilek, Muz, Meyve Karışımı",
+              "en": "Strawberry, Banana, Fruit Blend"
+            },
+            "base": {
+              "tr": "Tatlı Notalar, Meyvemsi Misk",
+              "en": "Sweet Notes, Fruity Musk"
+            },
+            "character": {
+              "tr": "Çok tatlı, dikkat çekici",
+              "en": "Very sweet, attention-catching"
+            }
+          },
+          {
+            "id": "crisia",
+            "name": "Crisia",
+            "family": {
+              "tr": "Odunsu, Çiçeksi",
+              "en": "Woody, Floral"
+            },
+            "topFamily": {
+              "tr": "Narenciye, Meyveli",
+              "en": "Citrus, Fruity"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "baseFamily": {
+              "tr": "Odunsu, Misk",
+              "en": "Woody, Musk"
+            },
+            "top": {
+              "tr": "Greyfurt, Elma",
+              "en": "Grapefruit, Apple"
+            },
+            "heart": {
+              "tr": "Yasemin, Gül, Müge",
+              "en": "Jasmine, Rose, Lily of the Valley"
+            },
+            "base": {
+              "tr": "Amber, Sandal Ağacı, Paçuli, Misk",
+              "en": "Amber, Sandalwood, Patchouli, Musk"
+            },
+            "character": {
+              "tr": "Zarif, karşılayıcı",
+              "en": "Elegant and welcoming"
+            }
+          },
+          {
+            "id": "fig-breeze",
+            "name": "Fig Breeze",
+            "family": {
+              "tr": "Meyveli, Çiçeksi",
+              "en": "Fruity, Floral"
+            },
+            "topFamily": {
+              "tr": "Meyveli, Yeşil",
+              "en": "Fruity, Green"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "baseFamily": {
+              "tr": "Misk, Odunsu",
+              "en": "Musk, Woody"
+            },
+            "top": {
+              "tr": "Elma, İncir, Şeftali, Çilek, Yeşil Notalar",
+              "en": "Apple, Fig, Peach, Strawberry, Green Notes"
+            },
+            "heart": {
+              "tr": "Yasemin, Müge, Gül",
+              "en": "Jasmine, Lily of the Valley, Rose"
+            },
+            "base": {
+              "tr": "Beyaz Misk, Sandal Ağacı",
+              "en": "White Musk, Sandalwood"
+            },
+            "character": {
+              "tr": "Canlı yeşil incir, sütlü sandal bitiş",
+              "en": "Bright green fig, milky sandalwood finish"
+            }
+          },
+          {
+            "id": "forest-edge",
+            "name": "Forest Edge",
+            "family": {
+              "tr": "Odunsu, Meyveli",
+              "en": "Woody, Fruity"
+            },
+            "topFamily": {
+              "tr": "Yeşil",
+              "en": "Green"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi, Bitkisel",
+              "en": "Floral, Herbal"
+            },
+            "baseFamily": {
+              "tr": "Odunsu, Tatlı",
+              "en": "Woody, Sweet"
+            },
+            "top": {
+              "tr": "Yeşil Yapraklar",
+              "en": "Green Leaves"
+            },
+            "heart": {
+              "tr": "Müge, Gül, Çam",
+              "en": "Lily of the Valley, Rose, Pine"
+            },
+            "base": {
+              "tr": "Sandal Ağacı, Sedir Ağacı, Paçuli, Vanilya",
+              "en": "Sandalwood, Cedar, Patchouli, Vanilla"
+            },
+            "character": {
+              "tr": "Uyumlu, rahatlatıcı yeşil; odalar için önerilir",
+              "en": "Harmonious, calming green; suggested for rooms"
+            }
+          },
+          {
+            "id": "frz-wtr",
+            "name": "FRZ WTR",
+            "family": {
+              "tr": "Narenciye, Aromatik",
+              "en": "Citrus, Aromatic"
+            },
+            "topFamily": {
+              "tr": "Narenciye, Deniz",
+              "en": "Citrus, Marine"
+            },
+            "heartFamily": {
+              "tr": "Bitkisel, Çiçeksi",
+              "en": "Herbal, Floral"
+            },
+            "baseFamily": {
+              "tr": "Misk, Odunsu",
+              "en": "Musk, Woody"
+            },
+            "top": {
+              "tr": "Bergamot, Portakal, Greyfurt, Deniz Notaları",
+              "en": "Bergamot, Orange, Grapefruit, Marine Notes"
+            },
+            "heart": {
+              "tr": "Pelin Otu, Nane, Gül, Yasemin",
+              "en": "Wormwood, Mint, Rose, Jasmine"
+            },
+            "base": {
+              "tr": "Misk, Paçuli, Sandal Ağacı, Tonka Fasulyesi",
+              "en": "Musk, Patchouli, Sandalwood, Tonka Bean"
+            },
+            "character": {
+              "tr": "Tazelik ve dinamizm",
+              "en": "Freshness and dynamism"
+            }
+          },
+          {
+            "id": "hb-pass",
+            "name": "HB-PASS",
+            "family": {
+              "tr": "Narenciye, Çiçeksi",
+              "en": "Citrus, Floral"
+            },
+            "topFamily": {
+              "tr": "Narenciye",
+              "en": "Citrus"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "baseFamily": {
+              "tr": "Amber, Misk",
+              "en": "Amber, Musk"
+            },
+            "top": {
+              "tr": "Bergamot, Limon, Greyfurt",
+              "en": "Bergamot, Lemon, Grapefruit"
+            },
+            "heart": {
+              "tr": "Portakal Çiçeği, Hibiskus Çiçeği, Yasemin, Frezya, Müge",
+              "en": "Orange Blossom, Hibiscus, Jasmine, Freesia, Lily of the Valley"
+            },
+            "base": {
+              "tr": "Amber, Misk",
+              "en": "Amber, Musk"
+            },
+            "character": {
+              "tr": "Çarpıcı, zengin çiçek buketi",
+              "en": "Striking, rich floral bouquet"
+            }
+          },
+          {
+            "id": "swiss",
+            "name": "Swiss",
+            "family": {
+              "tr": "Meyveli, Çiçeksi",
+              "en": "Fruity, Floral"
+            },
+            "topFamily": {
+              "tr": "Meyveli, Narenciye",
+              "en": "Fruity, Citrus"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "baseFamily": {
+              "tr": "Odunsu, Misk",
+              "en": "Woody, Musk"
+            },
+            "top": {
+              "tr": "Armut, Elma, Limon",
+              "en": "Pear, Apple, Lemon"
+            },
+            "heart": {
+              "tr": "Gül, Yasemin, Müge",
+              "en": "Rose, Jasmine, Lily of the Valley"
+            },
+            "base": {
+              "tr": "Paçuli, Misk Notaları",
+              "en": "Patchouli, Musk Notes"
+            },
+            "character": {
+              "tr": "Masum çiçekler, derin misk bitiş",
+              "en": "Innocent flowers, deep musk finish"
+            }
+          },
+          {
+            "id": "rich-man",
+            "name": "Rich Man",
+            "family": {
+              "tr": "Fujer, Aromatik",
+              "en": "Fougere, Aromatic"
+            },
+            "topFamily": {
+              "tr": "Narenciye, Meyveli",
+              "en": "Citrus, Fruity"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi, Bitkisel",
+              "en": "Floral, Herbal"
+            },
+            "baseFamily": {
+              "tr": "Odunsu, Amber",
+              "en": "Woody, Amber"
+            },
+            "top": {
+              "tr": "Bergamot, Mandalina, Elma",
+              "en": "Bergamot, Mandarin, Apple"
+            },
+            "heart": {
+              "tr": "Yasemin, Biberiye, Lavanta",
+              "en": "Jasmine, Rosemary, Lavender"
+            },
+            "base": {
+              "tr": "Sandal Ağacı, Yosun Notaları, Tonka Fasulyesi, Amber",
+              "en": "Sandalwood, Moss Notes, Tonka Bean, Amber"
+            },
+            "character": {
+              "tr": "Buzlu elma ferahlığı, derin amber iz",
+              "en": "Iced-apple freshness, deep amber trail"
+            }
+          },
+          {
+            "id": "hola-ca",
+            "name": "HOLA-CA",
+            "family": {
+              "tr": "Meyveli",
+              "en": "Fruity"
+            },
+            "topFamily": {
+              "tr": "Narenciye, Meyveli",
+              "en": "Citrus, Fruity"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "baseFamily": {
+              "tr": "Odunsu, Amber",
+              "en": "Woody, Amber"
+            },
+            "top": {
+              "tr": "Limon, Greyfurt, Frenk Üzümü, Ahududu, Ananas",
+              "en": "Lemon, Grapefruit, Blackcurrant, Raspberry, Pineapple"
+            },
+            "heart": {
+              "tr": "Gül, Yasemin",
+              "en": "Rose, Jasmine"
+            },
+            "base": {
+              "tr": "Sedir Ağacı, Amber, Misk",
+              "en": "Cedar, Amber, Musk"
+            },
+            "character": {
+              "tr": "Hem canlı hem dingin",
+              "en": "Both lively and calm"
+            }
+          },
+          {
+            "id": "lcst",
+            "name": "LCST",
+            "family": {
+              "tr": "Gurme",
+              "en": "Gourmand"
+            },
+            "topFamily": {
+              "tr": "Narenciye, Deniz",
+              "en": "Citrus, Marine"
+            },
+            "heartFamily": {
+              "tr": "Meyveli, Çiçeksi",
+              "en": "Fruity, Floral"
+            },
+            "baseFamily": {
+              "tr": "Odunsu, Tatlı",
+              "en": "Woody, Sweet"
+            },
+            "top": {
+              "tr": "Bergamot, Deniz Notaları",
+              "en": "Bergamot, Marine Notes"
+            },
+            "heart": {
+              "tr": "Şeftali, Gül, Yasemin, İris",
+              "en": "Peach, Rose, Jasmine, Iris"
+            },
+            "base": {
+              "tr": "Paçuli, Vanilya",
+              "en": "Patchouli, Vanilla"
+            },
+            "character": {
+              "tr": "Baş döndüren vanilya",
+              "en": "Head-turning vanilla"
+            }
+          },
+          {
+            "id": "route-66",
+            "name": "Route 66",
+            "family": {
+              "tr": "Aromatik",
+              "en": "Aromatic"
+            },
+            "topFamily": {
+              "tr": "Narenciye",
+              "en": "Citrus"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi, Bitkisel",
+              "en": "Floral, Herbal"
+            },
+            "baseFamily": {
+              "tr": "Odunsu, Misk",
+              "en": "Woody, Musk"
+            },
+            "top": {
+              "tr": "Limon, Portakal, Bergamot",
+              "en": "Lemon, Orange, Bergamot"
+            },
+            "heart": {
+              "tr": "Müge, Yasemin, Gül, Bitkisel Notalar",
+              "en": "Lily of the Valley, Jasmine, Rose, Herbal Notes"
+            },
+            "base": {
+              "tr": "Paçuli, Vetiver, Sedir Ağacı, Misk, Vanilya",
+              "en": "Patchouli, Vetiver, Cedar, Musk, Vanilla"
+            },
+            "character": {
+              "tr": "Rahatlatıcı ve tazeleyici",
+              "en": "Relaxing and refreshing"
+            }
+          },
+          {
+            "id": "hdm-wly",
+            "name": "HDM-WLY",
+            "family": {
+              "tr": "Odunsu, Misk",
+              "en": "Woody, Musk"
+            },
+            "topFamily": {
+              "tr": "Narenciye",
+              "en": "Citrus"
+            },
+            "heartFamily": {
+              "tr": "Odunsu, Çiçeksi",
+              "en": "Woody, Floral"
+            },
+            "baseFamily": {
+              "tr": "Misk",
+              "en": "Musk"
+            },
+            "top": {
+              "tr": "Bergamot",
+              "en": "Bergamot"
+            },
+            "heart": {
+              "tr": "Sandal Ağacı, Sedir Ağacı, Paçuli, Leylak, Gül",
+              "en": "Sandalwood, Cedar, Patchouli, Lilac, Rose"
+            },
+            "base": {
+              "tr": "Beyaz Misk, Vanilya, Dumanlı Notalar, Laktonik Notalar",
+              "en": "White Musk, Vanilla, Smoky Notes, Lactonic Notes"
+            },
+            "character": {
+              "tr": "Dumanlı odunsu, ortamı belirgin değiştirir",
+              "en": "Smoky woods that clearly change a room"
+            }
+          }
+        ]
+      },
+      {
+        "id": "vip",
+        "name": "VIP",
+        "scents": [
+          {
+            "id": "vip-1",
+            "name": "VIP 1",
+            "family": {
+              "tr": "Pudralı, Çiçeksi",
+              "en": "Powdery, Floral"
+            },
+            "topFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "baseFamily": {
+              "tr": "Odunsu, Tatlı, Misk",
+              "en": "Woody, Sweet, Musk"
+            },
+            "top": {
+              "tr": "Gül, Frezya",
+              "en": "Rose, Freesia"
+            },
+            "heart": {
+              "tr": "Gül, Yasemin, İris",
+              "en": "Rose, Jasmine, Iris"
+            },
+            "base": {
+              "tr": "Sedir Ağacı, Vanilya, Misk, Pudralı Notalar",
+              "en": "Cedar, Vanilla, Musk, Powdery Notes"
+            },
+            "character": {
+              "tr": "Rahatlatıcı",
+              "en": "Relaxing"
+            }
+          },
+          {
+            "id": "vip-2",
+            "name": "VIP 2",
+            "family": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "topFamily": {
+              "tr": "Narenciye, Yeşil",
+              "en": "Citrus, Green"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "baseFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "top": {
+              "tr": "Bergamot, Çimen",
+              "en": "Bergamot, Grass"
+            },
+            "heart": {
+              "tr": "İris, Müge, Gül",
+              "en": "Iris, Lily of the Valley, Rose"
+            },
+            "base": {
+              "tr": "Yasemin, Heliotrop Çiçeği",
+              "en": "Jasmine, Heliotrope"
+            },
+            "character": {
+              "tr": "Ruh halini değiştiren ferah çiçek",
+              "en": "A fresh floral that shifts the mood"
+            }
+          },
+          {
+            "id": "vip-3",
+            "name": "VIP 3",
+            "family": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "topFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "baseFamily": {
+              "tr": "Odunsu, Misk, Tatlı",
+              "en": "Woody, Musk, Sweet"
+            },
+            "top": {
+              "tr": "Papatya, Şakayık",
+              "en": "Daisy, Peony"
+            },
+            "heart": {
+              "tr": "Beyaz Çiçekler, Lavanta, Balsamik",
+              "en": "White Flowers, Lavender, Balsamic"
+            },
+            "base": {
+              "tr": "Amber, Misk",
+              "en": "Amber, Musk"
+            },
+            "character": {
+              "tr": "Çiçek bahçesi, kendini şımartma hissi",
+              "en": "A flower garden, a feeling of being pampered"
+            }
+          },
+          {
+            "id": "vip-4",
+            "name": "VIP 4",
+            "family": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "topFamily": {
+              "tr": "Narenciye",
+              "en": "Citrus"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "baseFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "top": {
+              "tr": "Portakal, Mandalina, Limon",
+              "en": "Orange, Mandarin, Lemon"
+            },
+            "heart": {
+              "tr": "Müge, Karanfil, Biberiye, Lavanta, Kakule, Yasemin",
+              "en": "Lily of the Valley, Carnation, Rosemary, Lavender, Cardamom, Jasmine"
+            },
+            "base": {
+              "tr": "Paçuli, Vetiver, Styraks",
+              "en": "Patchouli, Vetiver, Styrax"
+            },
+            "character": {
+              "tr": "Turunçgil uyumu, zengin çiçek kalbi",
+              "en": "Citrus harmony, a rich floral heart"
+            }
+          },
+          {
+            "id": "vip-5",
+            "name": "VIP 5",
+            "family": {
+              "tr": "Odunsu, Çiçeksi",
+              "en": "Woody, Floral"
+            },
+            "topFamily": {
+              "tr": "Narenciye, Çiçeksi",
+              "en": "Citrus, Floral"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "baseFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "top": {
+              "tr": "Leylak, Petitgrain",
+              "en": "Lilac, Petitgrain"
+            },
+            "heart": {
+              "tr": "Şeftali Çiçeği, Çay Yaprağı, Şakayık",
+              "en": "Peach Blossom, Tea Leaf, Peony"
+            },
+            "base": {
+              "tr": "Sedir Ağacı, Amber, Misk",
+              "en": "Cedar, Amber, Musk"
+            },
+            "character": {
+              "tr": "Çiçek kokan turunçgil tarlası",
+              "en": "A citrus grove that smells of flowers"
+            }
+          },
+          {
+            "id": "vip-6",
+            "name": "VIP 6",
+            "family": {
+              "tr": "Pudralı, Çiçeksi",
+              "en": "Powdery, Floral"
+            },
+            "topFamily": {
+              "tr": "Çiçeksi, Tatlı",
+              "en": "Floral, Sweet"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "baseFamily": {
+              "tr": "Odunsu, Tatlı, Misk",
+              "en": "Woody, Sweet, Musk"
+            },
+            "top": {
+              "tr": "Gül, Ahududu",
+              "en": "Rose, Raspberry"
+            },
+            "heart": {
+              "tr": "Yasemin, Şakayık, Frenk Üzümü, Pembe Biber",
+              "en": "Jasmine, Peony, Blackcurrant, Pink Pepper"
+            },
+            "base": {
+              "tr": "Virginia Sediri, Vanilya, Misk",
+              "en": "Virginia Cedar, Vanilla, Musk"
+            },
+            "character": {
+              "tr": "Ekşi notalardan tatlıya geçiş",
+              "en": "From tart notes into sweetness"
+            }
+          },
+          {
+            "id": "vip-7",
+            "name": "VIP 7",
+            "family": {
+              "tr": "Meyveli",
+              "en": "Fruity"
+            },
+            "topFamily": {
+              "tr": "Narenciye, Meyveli",
+              "en": "Citrus, Fruity"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "baseFamily": {
+              "tr": "Tatlı, Misk",
+              "en": "Sweet, Musk"
+            },
+            "top": {
+              "tr": "Bergamot, Kırmızı Elma, Şeftali, Ananas",
+              "en": "Bergamot, Red Apple, Peach, Pineapple"
+            },
+            "heart": {
+              "tr": "İris, Müge, Gül, Yasemin",
+              "en": "Iris, Lily of the Valley, Rose, Jasmine"
+            },
+            "base": {
+              "tr": "Vanilya, Misk",
+              "en": "Vanilla, Musk"
+            },
+            "character": {
+              "tr": "Enerji ve tazelik",
+              "en": "Energy and freshness"
+            }
+          },
+          {
+            "id": "vip-8",
+            "name": "VIP 8",
+            "family": {
+              "tr": "Narenciye, Çiçeksi",
+              "en": "Citrus, Floral"
+            },
+            "topFamily": {
+              "tr": "Narenciye, Yeşil",
+              "en": "Citrus, Green"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi, Deniz",
+              "en": "Floral, Marine"
+            },
+            "baseFamily": {
+              "tr": "Amber, Misk",
+              "en": "Amber, Musk"
+            },
+            "top": {
+              "tr": "Bergamot, Çimen",
+              "en": "Bergamot, Grass"
+            },
+            "heart": {
+              "tr": "Yasemin, Gül, Su Notaları",
+              "en": "Jasmine, Rose, Water Notes"
+            },
+            "base": {
+              "tr": "Amber, Misk",
+              "en": "Amber, Musk"
+            },
+            "character": {
+              "tr": "Sakinleştirici ve dinlendirici",
+              "en": "Calming and restful"
+            }
+          },
+          {
+            "id": "vip-9",
+            "name": "VIP 9",
+            "family": {
+              "tr": "Çiçeksi, Deniz",
+              "en": "Floral, Marine"
+            },
+            "topFamily": {
+              "tr": "Aldehit, Deniz",
+              "en": "Aldehydic, Marine"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "baseFamily": {
+              "tr": "Odunsu, Misk",
+              "en": "Woody, Musk"
+            },
+            "top": {
+              "tr": "Aldehit, Su Notaları",
+              "en": "Aldehydes, Water Notes"
+            },
+            "heart": {
+              "tr": "Yasemin, Gül, Müge",
+              "en": "Jasmine, Rose, Lily of the Valley"
+            },
+            "base": {
+              "tr": "Misk, Vetiver",
+              "en": "Musk, Vetiver"
+            },
+            "character": {
+              "tr": "Beyaz çiçek buketi, deniz tazeliği",
+              "en": "White-flower bouquet, sea freshness"
+            }
+          },
+          {
+            "id": "vip-10",
+            "name": "VIP 10",
+            "family": {
+              "tr": "Yeşil",
+              "en": "Green"
+            },
+            "topFamily": {
+              "tr": "Yeşil",
+              "en": "Green"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi, Yeşil",
+              "en": "Floral, Green"
+            },
+            "baseFamily": {
+              "tr": "Misk",
+              "en": "Musk"
+            },
+            "top": {
+              "tr": "Yeşil Notalar, Çimen",
+              "en": "Green Notes, Grass"
+            },
+            "heart": {
+              "tr": "Bambu, Yasemin, Menekşe",
+              "en": "Bamboo, Jasmine, Violet"
+            },
+            "base": {
+              "tr": "Beyaz Çiçekler, Misk",
+              "en": "White Flowers, Musk"
+            },
+            "character": {
+              "tr": "Yeşil bambu, orman hissi",
+              "en": "Green bamboo, a forest feeling"
+            }
+          },
+          {
+            "id": "vip-11",
+            "name": "VIP 11",
+            "family": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "topFamily": {
+              "tr": "Meyveli",
+              "en": "Fruity"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "baseFamily": {
+              "tr": "Misk",
+              "en": "Musk"
+            },
+            "top": {
+              "tr": "Şeftali, Hindistan Cevizi",
+              "en": "Peach, Coconut"
+            },
+            "heart": {
+              "tr": "Pamuk, Yasemin, Beyaz Çiçek",
+              "en": "Cotton, Jasmine, White Flower"
+            },
+            "base": {
+              "tr": "Beyaz Misk, Amber",
+              "en": "White Musk, Amber"
+            },
+            "character": {
+              "tr": "Temiz çarşaf ve nevresim kokusu",
+              "en": "Clean sheets and linen"
+            }
+          },
+          {
+            "id": "vip-12",
+            "name": "VIP 12",
+            "family": {
+              "tr": "Narenciye",
+              "en": "Citrus"
+            },
+            "topFamily": {
+              "tr": "Narenciye, Yeşil",
+              "en": "Citrus, Green"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "baseFamily": {
+              "tr": "Amber, Misk",
+              "en": "Amber, Musk"
+            },
+            "top": {
+              "tr": "Limon Otu, Bergamot, Portakal",
+              "en": "Lemongrass, Bergamot, Orange"
+            },
+            "heart": {
+              "tr": "İris, Gül",
+              "en": "Iris, Rose"
+            },
+            "base": {
+              "tr": "Amber, Misk",
+              "en": "Amber, Musk"
+            },
+            "character": {
+              "tr": "Sabahtan akşama ferahlık",
+              "en": "Freshness from morning to evening"
+            }
+          },
+          {
+            "id": "vip-13",
+            "name": "VIP 13",
+            "family": {
+              "tr": "Çiçeksi, Misk",
+              "en": "Floral, Musk"
+            },
+            "topFamily": {
+              "tr": "Meyveli",
+              "en": "Fruity"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "baseFamily": {
+              "tr": "Misk",
+              "en": "Musk"
+            },
+            "top": {
+              "tr": "Ahududu",
+              "en": "Raspberry"
+            },
+            "heart": {
+              "tr": "Gül, Yasemin",
+              "en": "Rose, Jasmine"
+            },
+            "base": {
+              "tr": "Misk, Vanilya",
+              "en": "Musk, Vanilla"
+            },
+            "character": {
+              "tr": "Meyve ve vanilya buluşması",
+              "en": "Fruit meeting vanilla"
+            }
+          },
+          {
+            "id": "vip-14",
+            "name": "VIP 14",
+            "family": {
+              "tr": "Narenciye, Meyveli",
+              "en": "Citrus, Fruity"
+            },
+            "topFamily": {
+              "tr": "Narenciye, Meyveli",
+              "en": "Citrus, Fruity"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "baseFamily": {
+              "tr": "Amber, Misk",
+              "en": "Amber, Musk"
+            },
+            "top": {
+              "tr": "Mandalina, Portakal, Şeftali",
+              "en": "Mandarin, Orange, Peach"
+            },
+            "heart": {
+              "tr": "Menekşe, Müge, Gül",
+              "en": "Violet, Lily of the Valley, Rose"
+            },
+            "base": {
+              "tr": "Amber, Misk",
+              "en": "Amber, Musk"
+            },
+            "character": {
+              "tr": "Narenciye bahçesinde serin esinti",
+              "en": "A cool breeze in a citrus garden"
+            }
+          }
+        ]
+      },
+      {
+        "id": "regular",
+        "name": "Regular",
+        "scents": [
+          {
+            "id": "relax-intense",
+            "name": "Relax Intense",
+            "family": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "topFamily": {
+              "tr": "Narenciye",
+              "en": "Citrus"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "baseFamily": {
+              "tr": "Tatlı, Misk",
+              "en": "Sweet, Musk"
+            },
+            "top": {
+              "tr": "Çam, Limon, Portakal, Bergamot",
+              "en": "Pine, Lemon, Orange, Bergamot"
+            },
+            "heart": {
+              "tr": "Yeşil Çay, Müge, Yasemin",
+              "en": "Green Tea, Lily of the Valley, Jasmine"
+            },
+            "base": {
+              "tr": "Misk, Hurma Yaprakları",
+              "en": "Musk, Date Leaves"
+            },
+            "character": {
+              "tr": "Çiçek buketi gibi, ferahlatıcı",
+              "en": "Like a bouquet, fresh"
+            }
+          },
+          {
+            "id": "like-a-dream",
+            "name": "Like a Dream",
+            "family": {
+              "tr": "Narenciye, Aromatik",
+              "en": "Citrus, Aromatic"
+            },
+            "topFamily": {
+              "tr": "Narenciye, Yeşil",
+              "en": "Citrus, Green"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "baseFamily": {
+              "tr": "Odunsu, Yosunlu",
+              "en": "Woody, Mossy"
+            },
+            "top": {
+              "tr": "Bergamot, Limon, Mandalin, Yeşil Çay",
+              "en": "Bergamot, Lemon, Mandarin, Green Tea"
+            },
+            "heart": {
+              "tr": "Yasemin, Zambak, Gül, Ananas",
+              "en": "Jasmine, Lily, Rose, Pineapple"
+            },
+            "base": {
+              "tr": "Sedirağacı, Sandalağacı, Amber, Misk",
+              "en": "Cedar, Sandalwood, Amber, Musk"
+            },
+            "character": {
+              "tr": "Yeşil çay ağırlıklı, şeffaf çiçekli",
+              "en": "Green-tea led, sheer floral"
+            }
+          },
+          {
+            "id": "fall-in-love",
+            "name": "Fall in Love",
+            "family": {
+              "tr": "Narenciye, Şipr",
+              "en": "Citrus, Chypre"
+            },
+            "topFamily": {
+              "tr": "Narenciye",
+              "en": "Citrus"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi, Baharatlı",
+              "en": "Floral, Spicy"
+            },
+            "baseFamily": {
+              "tr": "Odunsu, Amber",
+              "en": "Woody, Amber"
+            },
+            "top": {
+              "tr": "Limon, Misket Limonu, Mandalin, Bergamot",
+              "en": "Lemon, Lime, Mandarin, Bergamot"
+            },
+            "heart": {
+              "tr": "Yasemin, Zambak, Kakule",
+              "en": "Jasmine, Lily, Cardamom"
+            },
+            "base": {
+              "tr": "Meşe Yosunu, Sandal Ağacı, Kasnı, Misk, Amber",
+              "en": "Oakmoss, Sandalwood, Galbanum, Musk, Amber"
+            },
+            "character": {
+              "tr": "Turunçgil açılışlı, baharatlı çiçek",
+              "en": "Citrus opening, spicy floral"
+            }
+          },
+          {
+            "id": "penny",
+            "name": "Penny",
+            "family": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "topFamily": {
+              "tr": "Meyveli",
+              "en": "Fruity"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "baseFamily": {
+              "tr": "Misk",
+              "en": "Musk"
+            },
+            "top": {
+              "tr": "Şeftali, Hindistan Cevizi",
+              "en": "Peach, Coconut"
+            },
+            "heart": {
+              "tr": "Pamuk, Yasemin, Beyaz Çiçekler",
+              "en": "Cotton, Jasmine, White Flowers"
+            },
+            "base": {
+              "tr": "Beyaz Misk, Amber",
+              "en": "White Musk, Amber"
+            },
+            "character": {
+              "tr": "Temizlik ve hijyen hissi",
+              "en": "A clean, fresh-linen feeling"
+            }
+          },
+          {
+            "id": "floramis",
+            "name": "Floramis",
+            "family": {
+              "tr": "Tatlı, Misk",
+              "en": "Sweet, Musk"
+            },
+            "topFamily": {
+              "tr": "Tatlı, Çiçeksi",
+              "en": "Sweet, Floral"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "baseFamily": {
+              "tr": "Misk, Tatlı",
+              "en": "Musk, Sweet"
+            },
+            "top": {
+              "tr": "Uganda Vanilyası, Büyük Yapraklı Çiçekler, Lotus, Bulgar Gülü",
+              "en": "Ugandan Vanilla, Large-Petal Flowers, Lotus, Bulgarian Rose"
+            },
+            "heart": {
+              "tr": "Exotic Çiçekler, Yasemin, Frezya Çiçeği, Orkide",
+              "en": "Exotic Flowers, Jasmine, Freesia, Orchid"
+            },
+            "base": {
+              "tr": "Beyaz Misk, Amber, Sandalağacı, Vanilya",
+              "en": "White Musk, Amber, Sandalwood, Vanilla"
+            },
+            "character": {
+              "tr": "Vanilya odaklı, egzotik çiçekli",
+              "en": "Vanilla-led, exotic floral"
+            }
+          },
+          {
+            "id": "magic",
+            "name": "Magic",
+            "family": {
+              "tr": "Tatlı, Su",
+              "en": "Sweet, Aquatic"
+            },
+            "topFamily": {
+              "tr": "Su",
+              "en": "Aquatic"
+            },
+            "heartFamily": {
+              "tr": "Tatlı",
+              "en": "Sweet"
+            },
+            "baseFamily": {
+              "tr": "Odunsu",
+              "en": "Woody"
+            },
+            "top": {
+              "tr": "Okyanus Esintisi",
+              "en": "Ocean Breeze"
+            },
+            "heart": {
+              "tr": "Vanilya, Hindistan Cevizi",
+              "en": "Vanilla, Coconut"
+            },
+            "base": {
+              "tr": "Paçuli",
+              "en": "Patchouli"
+            },
+            "character": {
+              "tr": "Tatlı ve egzotik, şekerli koku sevenlere",
+              "en": "Sweet and exotic, for those who like sugared scents"
+            }
+          },
+          {
+            "id": "angel",
+            "name": "Angel",
+            "family": {
+              "tr": "Odunsu",
+              "en": "Woody"
+            },
+            "topFamily": {
+              "tr": "Narenciye",
+              "en": "Citrus"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "baseFamily": {
+              "tr": "Tatlı",
+              "en": "Sweet"
+            },
+            "top": {
+              "tr": "Narenciye",
+              "en": "Citrus"
+            },
+            "heart": {
+              "tr": "Gül, Müge, Çam Yaprağı, Kuru Ot",
+              "en": "Rose, Lily of the Valley, Pine Leaf, Dry Grass"
+            },
+            "base": {
+              "tr": "Odunsu Notalar, Paçuli, Vanilya",
+              "en": "Woody Notes, Patchouli, Vanilla"
+            },
+            "character": {
+              "tr": "Huzur verici; spa ve mağazaya önerilir",
+              "en": "Calming; suggested for spa and retail"
+            }
+          },
+          {
+            "id": "foxy",
+            "name": "Foxy",
+            "family": {
+              "tr": "Aromatik",
+              "en": "Aromatic"
+            },
+            "topFamily": {
+              "tr": "Narenciye, Bitkisel",
+              "en": "Citrus, Herbal"
+            },
+            "heartFamily": {
+              "tr": "Bitkisel",
+              "en": "Herbal"
+            },
+            "baseFamily": {
+              "tr": "Amber, Odunsu",
+              "en": "Amber, Woody"
+            },
+            "top": {
+              "tr": "Narenciye, Çam",
+              "en": "Citrus, Pine"
+            },
+            "heart": {
+              "tr": "Nane, Biberiye, Fesleğen",
+              "en": "Mint, Rosemary, Basil"
+            },
+            "base": {
+              "tr": "Amber, Odunsu Notalar",
+              "en": "Amber, Woody Notes"
+            },
+            "character": {
+              "tr": "Bitkisel çam, nane ve fesleğen",
+              "en": "Herbal pine, mint, and basil"
+            }
+          },
+          {
+            "id": "pink-of-fashion",
+            "name": "Pink of Fashion",
+            "family": {
+              "tr": "Meyveli",
+              "en": "Fruity"
+            },
+            "topFamily": {
+              "tr": "Meyveli",
+              "en": "Fruity"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "baseFamily": {
+              "tr": "Odunsu, Misk",
+              "en": "Woody, Musk"
+            },
+            "top": {
+              "tr": "Çilek, Elma, Şeftali, Yeşil Meyveler",
+              "en": "Strawberry, Apple, Peach, Green Fruits"
+            },
+            "heart": {
+              "tr": "Menekşe, Yasemin, Müge",
+              "en": "Violet, Jasmine, Lily of the Valley"
+            },
+            "base": {
+              "tr": "Ağaç, Misk",
+              "en": "Wood, Musk"
+            },
+            "character": {
+              "tr": "Meyve aromalı, güçlü odunsu bitiş",
+              "en": "Fruity, with a strong woody finish"
+            }
+          },
+          {
+            "id": "lotus-season",
+            "name": "Lotus Season",
+            "family": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "topFamily": {
+              "tr": "Meyveli, Çiçeksi",
+              "en": "Fruity, Floral"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "baseFamily": {
+              "tr": "Odunsu, Misk",
+              "en": "Woody, Musk"
+            },
+            "top": {
+              "tr": "Limon, Şeftali, Elma, Yeşil Yapraklar",
+              "en": "Lemon, Peach, Apple, Green Leaves"
+            },
+            "heart": {
+              "tr": "Beyaz Çiçekler, Müge, Yasemin, Menekşe",
+              "en": "White Flowers, Lily of the Valley, Jasmine, Violet"
+            },
+            "base": {
+              "tr": "Misk, Balzamik, Sandalağacı, Odunumsu",
+              "en": "Musk, Balsamic, Sandalwood, Woody"
+            },
+            "character": {
+              "tr": "Meyve ve yeşil yaprak; kuru ortamlarda iyi",
+              "en": "Fruit and green leaf; strong in dry spaces"
+            }
+          },
+          {
+            "id": "ocean-breeze",
+            "name": "Ocean Breeze",
+            "family": {
+              "tr": "Misk",
+              "en": "Musk"
+            },
+            "topFamily": {
+              "tr": "Su",
+              "en": "Aquatic"
+            },
+            "heartFamily": {
+              "tr": "Meyveli, Çiçeksi",
+              "en": "Fruity, Floral"
+            },
+            "baseFamily": {
+              "tr": "Misk",
+              "en": "Musk"
+            },
+            "top": {
+              "tr": "Deniz Esintisi, Yeşil Yapraklar",
+              "en": "Sea Breeze, Green Leaves"
+            },
+            "heart": {
+              "tr": "Şeftali, Elma, Müge",
+              "en": "Peach, Apple, Lily of the Valley"
+            },
+            "base": {
+              "tr": "Misk, Ağaç",
+              "en": "Musk, Wood"
+            },
+            "character": {
+              "tr": "Ferahlatıcı deniz esintisi",
+              "en": "A fresh sea breeze"
+            }
+          },
+          {
+            "id": "siesta-time",
+            "name": "Siesta Time",
+            "family": {
+              "tr": "Narenciye",
+              "en": "Citrus"
+            },
+            "topFamily": {
+              "tr": "Narenciye",
+              "en": "Citrus"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "baseFamily": {
+              "tr": "Tatlı, Misk",
+              "en": "Sweet, Musk"
+            },
+            "top": {
+              "tr": "Portakal, Limon, Bergamot, Seylan ve Yeşil Çayları",
+              "en": "Orange, Lemon, Bergamot, Ceylon and Green Teas"
+            },
+            "heart": {
+              "tr": "Gül, Menekşe",
+              "en": "Rose, Violet"
+            },
+            "base": {
+              "tr": "Misk, Vanilya, Hurma",
+              "en": "Musk, Vanilla, Date"
+            },
+            "character": {
+              "tr": "Turunçgilli soğuk çay esintisi",
+              "en": "A citrus iced-tea breeze"
+            }
+          },
+          {
+            "id": "cool-reed",
+            "name": "Cool Reed",
+            "family": {
+              "tr": "Misk",
+              "en": "Musk"
+            },
+            "topFamily": {
+              "tr": "Meyveli, Yeşil",
+              "en": "Fruity, Green"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi, Su",
+              "en": "Floral, Aquatic"
+            },
+            "baseFamily": {
+              "tr": "Amber",
+              "en": "Amber"
+            },
+            "top": {
+              "tr": "Kasnı, Ananas",
+              "en": "Galbanum, Pineapple"
+            },
+            "heart": {
+              "tr": "Müge, Leylak, Menekşe, Deniz",
+              "en": "Lily of the Valley, Lilac, Violet, Sea"
+            },
+            "base": {
+              "tr": "Amber, Balsamik",
+              "en": "Amber, Balsamic"
+            },
+            "character": {
+              "tr": "Meyveyle açılır, amberle biter",
+              "en": "Opens with fruit, closes with amber"
+            }
+          },
+          {
+            "id": "odoriferous",
+            "name": "Odoriferous",
+            "family": {
+              "tr": "Oryantal, Odunsu",
+              "en": "Oriental, Woody"
+            },
+            "topFamily": {
+              "tr": "Bitkisel",
+              "en": "Herbal"
+            },
+            "heartFamily": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "baseFamily": {
+              "tr": "Odunsu, Amber",
+              "en": "Woody, Amber"
+            },
+            "top": {
+              "tr": "Lavanta, Yeşil Yapraklar, Bergamot, Pelin Otu",
+              "en": "Lavender, Green Leaves, Bergamot, Wormwood"
+            },
+            "heart": {
+              "tr": "Yasemin, Zambak, Orris, Süt",
+              "en": "Jasmine, Lily, Orris, Milk"
+            },
+            "base": {
+              "tr": "Vanilya, Kahve, Amber, Sandalağacı",
+              "en": "Vanilla, Coffee, Amber, Sandalwood"
+            },
+            "character": {
+              "tr": "Asi ve kararlı; lavanta ile kahve zıtlığı",
+              "en": "Bold and steady; lavender against coffee"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "boutique": {
+    "title": {
+      "tr": "Butik",
+      "en": "Boutique"
+    },
+    "intro": {
+      "tr": "Ticari kokulandırmada her ölçekteki işletme için markaya özel koku çözümleri. Fiyatı olan ürünler yerelde alınabilir; diğerleri teklifle ilerler.",
+      "en": "Brand scent solutions for businesses of every scale. Priced products can be bought locally; the rest move forward by quotation."
+    }
+  },
+  "story": {
+    "title": {
+      "tr": "Hikâye",
+      "en": "Story"
+    },
+    "intro": {
+      "tr": "Joy Scent, lüks ve premium mekânlar için özel koku tasarımları ve kurumsal kokulandırma hizmetleri sunar. İç mimari, estetik ve duyularla bütünleşen kokularla mekânın atmosferini yeniden tanımlar. İş ortaklarından aldığı güçle, 2002’den bu yana oluşan koku ekosistemi içinde IFRA ve IFF tarafından sertifikalandırılmış süreçler ve ürün kalitesi belgelerine sahiptir. Dünyaca bilinen İtalyan ve Fransız parfümörlerin notaları, markanın talebine uygun bir koku profilinde bir araya getirilir.",
+      "en": "Joy Scent creates custom scents and corporate scenting for luxury and premium spaces. The work joins interior architecture, aesthetics, and the senses to redefine a place. With its partners, it has worked in the scent ecosystem since 2002, with IFRA and IFF certified processes and product quality documents. Notes from Italian and French perfumers are composed into a scent profile that fits the brand."
+    },
+    "quote": {
+      "tr": "Mekânlarınızı unutulmaz kılmak ve markanızı güçlendirmek için yanınızdayız.",
+      "en": "We are here to make your spaces unforgettable and to strengthen your brand."
+    },
+    "portrait": "",
+    "timeline": [
+      {
+        "year": "2002",
+        "tr": "İş ortaklarıyla oluşan koku ekosistemi; IFRA ve IFF sertifikalı süreçler.",
+        "en": "A scent ecosystem built with partners, with IFRA and IFF certified processes."
+      },
+      {
+        "year": {
+          "tr": "Nota",
+          "en": "Notes"
+        },
+        "tr": "İtalyan ve Fransız parfümörlerin notalarıyla mekâna özel koku profili.",
+        "en": "A scent profile for each space, composed from Italian and French perfumer notes."
+      },
+      {
+        "year": {
+          "tr": "Marka",
+          "en": "Brand"
+        },
+        "tr": "Lüks ve premium mekânlar için özel koku tasarımı ve kurumsal kokulandırma.",
+        "en": "Custom scent design and corporate scenting for luxury and premium spaces."
+      }
+    ]
+  },
+  "why": {
+    "title": {
+      "tr": "Neden Joy Scent",
+      "en": "Why Joy Scent"
+    },
+    "body": {
+      "tr": "Koku pazarlaması yeni müşteri çeker, mekânda kalma süresini uzatır ve markaya bağlılığı artırır. Koku, markayı diğerlerinden ayırır ve müşteriyle duygusal bir bağ kurar. İnsan gördüğünün %5’ini, dokunduğunun %1’ini, duyduğunun %2’sini, kokladığının ise %35’ini hatırlar.",
+      "en": "Scent marketing attracts new customers, lengthens time spent in a space, and strengthens brand loyalty. Scent sets a brand apart and builds an emotional bond with the customer. People remember 5% of what they see, 1% of what they touch, 2% of what they hear, and 35% of what they smell."
+    },
+    "points": {
+      "tr": [
+        "Marka bilinirliğine katkı",
+        "Daha iyi müşteri deneyimi",
+        "Mekânda daha uzun süre",
+        "Tekrar ziyaret ve sadakat",
+        "Başlangıç maliyeti ve sözleşme yok",
+        "Ek ücret ödemeden koku güncellemesi",
+        "Geniş koku yelpazesi ve özel koku seçeneği",
+        "Ücretsiz dispenser değişimi"
+      ],
+      "en": [
+        "Support for brand recognition",
+        "A better customer experience",
+        "More time spent in the space",
+        "Return visits and loyalty",
+        "No starting cost and no contract",
+        "Scent updates without an extra fee",
+        "A wide scent range and custom scent options",
+        "Free dispenser replacement"
+      ]
+    }
+  },
+  "contact": {
+    "title": {
+      "tr": "İletişim",
+      "en": "Contact"
+    },
+    "intro": {
+      "tr": "İşinizi geliştirmeye hazır mısınız? Koku uzmanlarımız 24 saat içerisinde size geri dönüş yapar. Yaşam alanınıza en uygun kokuyu danışmanlarımıza bırakın.",
+      "en": "Ready to grow your business? Our scent specialists reply within 24 hours. Leave the scent of your space to our consultants."
+    },
+    "phone": "+90 532 170 57 97",
+    "whatsapp": "+90 532 170 57 97",
+    "email": "info@joyscent.com.tr",
+    "address": "Muratpaşa Mh. 563 Sk. Öz Tutulmaz Apt. No: 38, Muratpaşa / Antalya",
+    "instagram": "@joyscent",
+    "fields": {
+      "name": {
+        "tr": "Ad soyad",
+        "en": "Full name"
+      },
+      "company": {
+        "tr": "Firma",
+        "en": "Company"
+      },
+      "sector": {
+        "tr": "Sektör",
+        "en": "Sector"
+      },
+      "area": {
+        "tr": "Alan m²",
+        "en": "Area m²"
+      },
+      "reach": {
+        "tr": "Telefon veya e-posta",
+        "en": "Phone or email"
+      },
+      "message": {
+        "tr": "Mesaj",
+        "en": "Message"
+      }
+    }
+  },
+  "footer": {
+    "tr": "© 2026 JoyScent®. Tüm hakları saklıdır.",
+    "en": "© 2026 JoyScent®. All rights reserved."
+  },
+  "theme": {
+    "black": "#121212",
+    "white": "#e4dfd6",
+    "gold": "#d2b47c",
+    "goldDeep": "#8d7040",
+    "ink": "#24211c"
+  },
+  "quote": {
+    "title": {
+      "tr": "Teklif",
+      "en": "Quotation"
+    },
+    "intro": {
+      "tr": "Bilgilerinizi bırakın, sizi arayalım. Koku uzmanlarımız 24 saat içerisinde dönüş yapar.",
+      "en": "Leave your details and we will call you. Our scent specialists reply within 24 hours."
+    }
+  },
+  "checkout": {
+    "title": {
+      "tr": "Ödeme",
+      "en": "Checkout"
+    },
+    "intro": {
+      "tr": "Siparişinizi tamamlamak için bilgilerinizi bırakın. Ekibimiz sizinle iletişime geçer.",
+      "en": "Leave your details to complete the order. Our team will contact you."
+    }
+  }
+}

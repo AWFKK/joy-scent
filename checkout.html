@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ödeme — Joy Scent</title>
+    <link rel="icon" href="/assets/images/logo-mark.png" />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body class="checkout-page inner-page">
+    <a class="skip-link" href="#main" id="skip-link">İçeriğe geç</a>
+
+    <header class="site-header">
+      <a class="brand" href="/" id="brand-name"></a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul id="nav-list"></ul>
+      </nav>
+      <div class="header-tools">
+        <div class="lang-switch" role="group" id="lang-switch"></div>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" id="menu-toggle">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <ul id="mobile-nav-list"></ul>
+      <div class="menu-contact" id="menu-contact" hidden></div>
+    </div>
+
+    <main class="checkout-main" id="main">
+      <h1 id="checkout-title"></h1>
+      <p class="section-intro" id="checkout-intro"></p>
+      <div id="cart-list"></div>
+      <p class="cart-total" id="cart-total"></p>
+      <form class="contact-form" id="checkout-form"></form>
+      <p class="form-note" id="checkout-note"></p>
+    </main>
+    <div class="cursor-container" aria-hidden="true">
+      <div class="cursor" id="site-cursor">
+        <div class="cursor-ring"></div>
+        <div class="cursor-dot"></div>
+      </div>
+    </div>
+    <script src="/js/cursor.js"></script>
+    <script src="/js/chrome.js"></script>
+    <script src="/js/checkout.js"></script>
+  </body>
+</html>

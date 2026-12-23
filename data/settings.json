@@ -1,0 +1,7 @@
+{
+  "adminPasswordSalt": "b3954d391cc02f5e58a23f68a5825c53",
+  "adminPasswordHash": "0a9fc1515aac7cec555a722cda497d5a52a85f3d5176910a99a2c6185b4cefa2",
+  "currency": "TRY",
+  "paymentMode": "local-test",
+  "onlineSales": true
+}

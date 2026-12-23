@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Joy Scent Method</title>
+    <meta name="description" content="" />
+    <link rel="icon" href="/assets/images/logo-mark.png" />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body class="method-page">
+    <a class="skip-link" href="#main" id="skip-link"></a>
+
+    <header class="site-header">
+      <a class="brand" href="/" id="brand-name"></a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul id="nav-list"></ul>
+      </nav>
+      <div class="header-tools">
+        <div class="lang-switch" role="group" id="lang-switch"></div>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" id="menu-toggle">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <ul id="mobile-nav-list"></ul>
+      <div class="menu-contact" id="menu-contact" hidden></div>
+    </div>
+
+    <main id="main" class="method-stage">
+      <div class="method-cards" id="method-cards"></div>
+      <p class="method-progress" id="method-progress"></p>
+    </main>
+
+    <div class="cursor-container" aria-hidden="true">
+      <div class="cursor" id="site-cursor">
+        <div class="cursor-ring"></div>
+        <div class="cursor-dot"></div>
+      </div>
+    </div>
+
+    <script src="/js/cursor.js"></script>
+    <script src="/js/chrome.js"></script>
+    <script src="/js/method.js"></script>
+  </body>
+</html>
