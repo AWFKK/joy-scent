@@ -109,6 +109,7 @@ async function setSoundPlaying(playing) {
 }
 
 function mountSoundControl() {
+  if (!document.body.classList.contains("index-page")) return;
   if (document.getElementById("sound-toggle") || document.body.classList.contains("admin-page")) return;
   const audio = document.createElement("audio");
   audio.id = "site-audio";

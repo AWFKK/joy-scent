@@ -41,7 +41,7 @@ function clamp(value, min, max) {
 }
 
 function viewport() {
-  return window.innerWidth;
+  return document.documentElement.clientWidth || window.innerWidth;
 }
 
 async function loadScent() {
@@ -114,8 +114,10 @@ function onKey(event) {
 }
 
 function measure() {
+  const width = viewport();
+  document.documentElement.style.setProperty("--scent-vw", `${width}px`);
   const sections = document.querySelectorAll(".scent-flow-section").length;
-  state.max = viewport() * (sections + HANDOFF_START);
+  state.max = width * (sections + HANDOFF_START);
   state.target = clamp(state.target, 0, state.max);
   state.current = clamp(state.current, 0, state.max);
 }
