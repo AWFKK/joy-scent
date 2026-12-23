@@ -236,6 +236,9 @@
     }
   ],
   "hero": {
+    "backgroundMode": "video",
+    "video": "assets/video/index-loop.mp4",
+    "poster": "assets/video/index-loop-poster.jpg",
     "image": "assets/images/hero-default.jpg",
     "eyebrow": {
       "tr": "Kokuların evrenine keşif yolculuğu",

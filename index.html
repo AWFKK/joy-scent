@@ -5,14 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Joy Scent</title>
     <meta name="description" content="" />
-    <link rel="icon" href="/assets/images/logo-mark.png" />
+    <script>
+      (function () {
+        var path = location.pathname;
+        var scent = path.match(/^(.*)\/scent(?:\/|$)/);
+        var root = scent ? scent[1] : path.replace(/\/[^/]*$/, "");
+        document.write('<base href="' + (root || "") + '/">');
+      })();
+    </script>
+    <link rel="icon" href="assets/images/logo-mark.png" />
     <link rel="stylesheet" href="css/styles.css" />
   </head>
-  <body class="index-page">
+  <body class="index-page is-banner-video">
     <a class="skip-link" href="#main" id="skip-link"></a>
 
     <header class="site-header">
-      <a class="brand" href="/" id="brand-name"></a>
+      <a class="brand" href="./" id="brand-name"></a>
       <nav class="site-nav" aria-label="Primary">
         <ul id="nav-list"></ul>
       </nav>
@@ -33,13 +41,21 @@
     <main id="main">
       <section class="banner" id="top">
         <div class="banner-media" aria-hidden="true">
+          <video class="banner-video" id="banner-video" autoplay muted loop playsinline preload="auto" poster="assets/video/index-loop-poster.jpg">
+            <source src="assets/video/index-loop.mp4" type="video/mp4" />
+          </video>
+          <!-- Image banner stays in place. Set hero.backgroundMode to "images" in data/site.json to show it again. -->
           <div class="banner-layer is-visible" id="banner-layer-a"></div>
           <div class="banner-layer" id="banner-layer-b"></div>
           <div class="banner-veil"></div>
         </div>
         <ul class="scent-list" id="scent-list"></ul>
-        <p class="banner-hint" id="banner-hint"></p>
-        <a class="discover-brand" id="discover-brand" href="/method.html"></a>
+        <footer class="index-footer">
+          <p class="banner-hint" id="banner-hint"></p>
+          <span class="index-footer-line" aria-hidden="true"></span>
+          <a class="discover-brand" id="discover-brand" href="method.html"></a>
+          <div class="index-footer-sound" id="index-footer-sound"></div>
+        </footer>
       </section>
     </main>
 
@@ -50,6 +66,7 @@
       </div>
     </div>
 
+    <script src="js/paths.js"></script>
     <script src="js/cursor.js"></script>
     <script src="js/chrome.js"></script>
     <script src="js/app.js"></script>

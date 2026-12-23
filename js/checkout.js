@@ -16,8 +16,7 @@ function cart() {
 }
 
 async function loadCheckout() {
-  const response = await fetch("/api/bootstrap");
-  const payload = await response.json();
+  const payload = await loadBootstrap();
   state.site = payload.site;
   state.products = payload.products;
   state.settings = payload.settings;
@@ -98,18 +97,28 @@ function renderForm() {
 async function submitOrder(event) {
   event.preventDefault();
   const form = new FormData(event.target);
-  const response = await fetch("/api/checkout", {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      items: cart(),
-      customer: Object.fromEntries(form.entries()),
-    }),
-  });
-  const payload = await response.json();
   const note = document.getElementById("checkout-note");
+  let response;
+  try {
+    response = await fetch(siteUrl("api/checkout"), {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        items: cart(),
+        customer: Object.fromEntries(form.entries()),
+      }),
+    });
+  } catch (error) {
+    note.textContent = state.lang === "en"
+      ? "This demo cannot take orders. Please contact Joy Scent."
+      : "Bu demo sipariş alamaz. Lütfen Joy Scent ile iletişime geçin.";
+    return;
+  }
+  const payload = await response.json().catch(() => ({}));
   if (!response.ok) {
-    note.textContent = payload.error;
+    note.textContent = payload.error || (state.lang === "en"
+      ? "This demo cannot take orders. Please contact Joy Scent."
+      : "Bu demo sipariş alamaz. Lütfen Joy Scent ile iletişime geçin.");
     return;
   }
   localStorage.setItem(CART_KEY, "[]");

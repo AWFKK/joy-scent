@@ -12,15 +12,15 @@ function renderBrand(site) {
   const brand = document.getElementById("brand-name");
   if (!brand) return;
   brand.setAttribute("aria-label", site.brand.name);
-  brand.innerHTML = `<img src="/assets/images/logo-horizontal.png" alt="${site.brand.name}" />`;
+  brand.innerHTML = `<img src="${assetUrl("assets/images/logo-horizontal.png")}" alt="${site.brand.name}" />`;
 }
 
 function siteNavItems(site, lang) {
   return [
-    { id: "scents", href: "/", label: chromeUi(site, lang, "indexLabel") },
-    { id: "pyramids", href: "/pyramids.html", label: chromeUi(site, lang, "pyramidsLabel") },
-    { id: "sectors", href: "/sectors.html", label: chromeUi(site, lang, "sectorsLabel") },
-    { id: "story", href: "/story.html", label: chromeUi(site, lang, "storyLabel") },
+    { id: "scents", href: siteUrl("/"), label: chromeUi(site, lang, "indexLabel") },
+    { id: "pyramids", href: siteUrl("pyramids.html"), label: chromeUi(site, lang, "pyramidsLabel") },
+    { id: "sectors", href: siteUrl("sectors.html"), label: chromeUi(site, lang, "sectorsLabel") },
+    { id: "story", href: siteUrl("story.html"), label: chromeUi(site, lang, "storyLabel") },
   ];
 }
 
@@ -36,7 +36,7 @@ function renderSiteNav(site, lang, activeId) {
   if (mobile) {
     mobile.innerHTML = `
       ${items.map((item) => `<li><a href="${item.href}" class="${item.id === activeId ? "is-active" : ""}">${item.label}</a></li>`).join("")}
-      <li><a href="/method.html" class="${activeId === "method" ? "is-active" : ""}">${chromeUi(site, lang, "aboutLabel")}</a></li>
+      <li><a href="${siteUrl("method.html")}" class="${activeId === "method" ? "is-active" : ""}">${chromeUi(site, lang, "aboutLabel")}</a></li>
       <li><a href="#menu-contact" data-menu-contact>${chromeT(site.contact.title, lang)}</a></li>
     `;
     const contactLink = mobile.querySelector("[data-menu-contact]");
@@ -50,7 +50,112 @@ function renderSiteNav(site, lang, activeId) {
   }
 }
 
+const SOUND_KEY = "joyscent-music";
+const SOUND_VOLUME = 0.42;
+
+function soundCopy() {
+  const lang = localStorage.getItem("joyscent-lang") || document.documentElement.lang || "tr";
+  return lang === "en"
+    ? { play: "Play music", pause: "Pause music" }
+    : { play: "Müziği aç", pause: "Müziği kapat" };
+}
+
+function updateSoundLabel() {
+  const button = document.getElementById("sound-toggle");
+  if (!button) return;
+  const playing = button.classList.contains("is-playing");
+  const copy = soundCopy();
+  button.setAttribute("aria-label", playing ? copy.pause : copy.play);
+  button.setAttribute("aria-pressed", playing ? "true" : "false");
+}
+
+function fadeAudio(audio, target, done) {
+  const start = audio.volume;
+  const started = performance.now();
+  const duration = 700;
+  const step = (now) => {
+    const progress = Math.min(1, (now - started) / duration);
+    audio.volume = start + (target - start) * progress;
+    if (progress < 1) {
+      window.requestAnimationFrame(step);
+      return;
+    }
+    if (done) done();
+  };
+  window.requestAnimationFrame(step);
+}
+
+async function setSoundPlaying(playing) {
+  const audio = document.getElementById("site-audio");
+  const button = document.getElementById("sound-toggle");
+  if (!audio || !button) return;
+  if (playing) {
+    try {
+      audio.volume = 0;
+      await audio.play();
+      fadeAudio(audio, SOUND_VOLUME);
+      button.classList.add("is-playing");
+      sessionStorage.setItem(SOUND_KEY, "on");
+    } catch (error) {
+      button.classList.remove("is-playing");
+      sessionStorage.setItem(SOUND_KEY, "off");
+    }
+  } else {
+    fadeAudio(audio, 0, () => audio.pause());
+    button.classList.remove("is-playing");
+    sessionStorage.setItem(SOUND_KEY, "off");
+  }
+  updateSoundLabel();
+}
+
+function mountSoundControl() {
+  if (document.getElementById("sound-toggle") || document.body.classList.contains("admin-page")) return;
+  const audio = document.createElement("audio");
+  audio.id = "site-audio";
+  audio.src = assetUrl("assets/audio/calm-loop.mp3");
+  audio.loop = true;
+  audio.preload = "none";
+  audio.volume = SOUND_VOLUME;
+  const button = document.createElement("button");
+  button.id = "sound-toggle";
+  button.className = "sound-toggle";
+  button.type = "button";
+  button.innerHTML = `
+    <svg viewBox="0 0 25 38" aria-hidden="true">
+      <path class="line line-1" d="M0.91,15L0.78,15A1,1,0,0,0,0,16v6a1,1,0,1,0,2,0s0,0,0,0V16a1,1,0,0,0-1-1H0.91Z"></path>
+      <path class="line line-2" d="M6.91,9L6.78,9A1,1,0,0,0,6,10V28a1,1,0,1,0,2,0s0,0,0,0V10A1,1,0,0,0,7,9H6.91Z"></path>
+      <path class="line line-3" d="M12.91,0L12.78,0A1,1,0,0,0,12,1V37a1,1,0,1,0,2,0s0,0,0,0V1a1,1,0,0,0-1-1H12.91Z"></path>
+      <path class="line line-4" d="M18.91,10l-0.12,0A1,1,0,0,0,18,11V27a1,1,0,1,0,2,0s0,0,0,0V11a1,1,0,0,0-1-1H18.91Z"></path>
+      <path class="line line-5" d="M24.91,15l-0.12,0A1,1,0,0,0,24,16v6a1,1,0,0,0,2,0s0,0,0,0V16a1,1,0,0,0-1-1H24.91Z"></path>
+    </svg>
+  `;
+  document.body.appendChild(audio);
+  const soundSlot = document.getElementById("index-footer-sound");
+  (soundSlot || document.body).appendChild(button);
+  updateSoundLabel();
+  button.addEventListener("click", () => {
+    setSoundPlaying(!button.classList.contains("is-playing"));
+  });
+  document.getElementById("lang-switch")?.addEventListener("click", () => {
+    window.setTimeout(updateSoundLabel, 0);
+  });
+  if (sessionStorage.getItem(SOUND_KEY) === "on") {
+    setSoundPlaying(true).then(() => {
+      if (!button.classList.contains("is-playing")) {
+        const resume = () => {
+          setSoundPlaying(true);
+          window.removeEventListener("pointerdown", resume);
+          window.removeEventListener("keydown", resume);
+        };
+        window.addEventListener("pointerdown", resume);
+        window.addEventListener("keydown", resume);
+      }
+    });
+  }
+}
+
 function bindSiteChrome() {
+  mountSoundControl();
   const toggle = document.getElementById("menu-toggle");
   const menu = document.getElementById("mobile-menu");
   if (!toggle || !menu || toggle.dataset.bound === "1") return;

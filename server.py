@@ -487,13 +487,50 @@ class Handler(BaseHTTPRequestHandler):
             self.send_error(404)
             return
         content_type = mimetypes.guess_type(str(target))[0] or "application/octet-stream"
-        data = target.read_bytes()
-        self.send_response(200)
+        file_size = target.stat().st_size
+        start = 0
+        end = file_size - 1 if file_size else 0
+        status = 200
+        range_header = self.headers.get("Range", "")
+        if range_header.startswith("bytes=") and file_size:
+            spec = range_header.split("=", 1)[1].split(",", 1)[0].strip()
+            left, _, right = spec.partition("-")
+            try:
+                if left:
+                    start = int(left)
+                    end = int(right) if right else file_size - 1
+                elif right:
+                    start = max(file_size - int(right), 0)
+                    end = file_size - 1
+                if start < 0 or end < start or start >= file_size:
+                    self.send_response(416)
+                    self.send_header("Content-Range", f"bytes */{file_size}")
+                    self.end_headers()
+                    return
+                end = min(end, file_size - 1)
+                status = 206
+            except ValueError:
+                start = 0
+                end = file_size - 1
+                status = 200
+        length = 0 if file_size == 0 else end - start + 1
+        self.send_response(status)
         self.send_header("Content-Type", content_type)
-        self.send_header("Content-Length", str(len(data)))
+        self.send_header("Content-Length", str(length))
+        self.send_header("Accept-Ranges", "bytes")
+        if status == 206:
+            self.send_header("Content-Range", f"bytes {start}-{end}/{file_size}")
         self.send_header("Cache-Control", "no-store")
         self.end_headers()
-        self.wfile.write(data)
+        with target.open("rb") as handle:
+            handle.seek(start)
+            remaining = length
+            while remaining:
+                chunk = handle.read(min(65536, remaining))
+                if not chunk:
+                    break
+                self.wfile.write(chunk)
+                remaining -= len(chunk)
 
     def read_json_body(self) -> dict:
         length = int(self.headers.get("Content-Length", "0"))

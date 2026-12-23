@@ -72,6 +72,7 @@ function renderContent() {
     <div class="grid-2">
       ${field("Marka", "brand.name", site.brand.name)}
       ${field("Hero görseli", "hero.image", site.hero.image)}
+      ${field("Arka plan (video veya images)", "hero.backgroundMode", site.hero.backgroundMode || "video")}
     </div>
     <div class="grid-2">
       ${field("Hero başlık TR", "hero.title.tr", site.hero.title.tr)}

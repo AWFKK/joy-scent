@@ -22,9 +22,7 @@ function ui(key) {
 }
 
 async function loadMethod() {
-  const response = await fetch("/api/bootstrap");
-  if (!response.ok) throw new Error("Could not load site data");
-  const payload = await response.json();
+  const payload = await loadBootstrap();
   state.site = payload.site;
   state.lang = localStorage.getItem(LANG_KEY) || state.site.brand.defaultLanguage || "tr";
   bindEvents();
@@ -148,7 +146,7 @@ function renderCards() {
   const steps = state.site.method.steps;
   document.getElementById("method-cards").innerHTML = steps.map((step, index) => `
     <article class="method-card ${index % 2 ? "is-right" : "is-left"}" data-index="${index}">
-      <div class="method-card-media" style="background-image:url('/${step.image}')"></div>
+      <div class="method-card-media" style="background-image:url('${assetUrl(step.image)}')"></div>
       <div class="method-card-veil"></div>
       <div class="method-card-copy">
         <p class="method-card-kicker">${step.index} — ${step.code}</p>

@@ -18,9 +18,7 @@ function ui(key) {
 }
 
 async function loadSite() {
-  const response = await fetch("/api/bootstrap");
-  if (!response.ok) throw new Error("Could not load site data");
-  const payload = await response.json();
+  const payload = await loadBootstrap();
   state.site = payload.site;
   state.lang = localStorage.getItem(LANG_KEY) || state.site.brand.defaultLanguage || "tr";
   bindEvents();
@@ -78,14 +76,40 @@ function renderMenuContact() {
   renderMenuContactPanel(state.site, state.lang);
 }
 
+function bannerMode() {
+  return state.site.hero.backgroundMode === "images" ? "images" : "video";
+}
+
 function renderHero() {
-  if (!state.activeScent) setBannerImage(state.site.hero.image, false);
+  const videoMode = bannerMode() === "video";
+  document.body.classList.toggle("is-banner-video", videoMode);
+  document.body.classList.toggle("is-banner-images", !videoMode);
+  const video = document.getElementById("banner-video");
+  if (video) {
+    const source = video.querySelector("source");
+    const videoSrc = assetUrl(state.site.hero.video || "assets/video/index-loop.mp4");
+    const posterSrc = assetUrl(state.site.hero.poster || "assets/video/index-loop-poster.jpg");
+    if (source && source.getAttribute("src") !== videoSrc) {
+      source.setAttribute("src", videoSrc);
+      video.load();
+    }
+    video.poster = posterSrc;
+    video.muted = true;
+    video.defaultMuted = true;
+    video.playsInline = true;
+    if (videoMode && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      video.play().catch(() => {});
+    } else {
+      video.pause();
+    }
+  }
+  if (!videoMode && !state.activeScent) setBannerImage(state.site.hero.image, false);
 }
 
 function renderScents() {
   document.getElementById("scent-list").innerHTML = state.site.scents.map((scent) => `
     <li>
-      <a href="/scent/${scent.id}" data-scent="${scent.id}" aria-label="${t(scent.name)}, ${t(scent.sector)}">
+      <a href="${siteUrl("scent/" + scent.id)}" data-scent="${scent.id}" aria-label="${t(scent.name)}, ${t(scent.sector)}">
         <span class="scent-index">.${scent.index}</span>
         <span class="scent-name">${t(scent.name)}</span>
         <span class="scent-place">${t(scent.sector)}</span>
@@ -101,7 +125,7 @@ function renderScents() {
 
 function showScent(scent, animate) {
   state.activeScent = scent.id;
-  setBannerImage(scent.image, animate);
+  if (bannerMode() === "images") setBannerImage(scent.image, animate);
   document.querySelectorAll("#scent-list a").forEach((link) => {
     link.classList.toggle("is-active", link.dataset.scent === scent.id);
   });
@@ -110,7 +134,7 @@ function showScent(scent, animate) {
 function restoreHero() {
   if (window.matchMedia("(hover: none)").matches) return;
   state.activeScent = null;
-  setBannerImage(state.site.hero.image, true);
+  if (bannerMode() === "images") setBannerImage(state.site.hero.image, true);
   document.querySelectorAll("#scent-list a").forEach((link) => link.classList.remove("is-active"));
 }
 
@@ -119,7 +143,7 @@ function setBannerImage(src, animate) {
   const layerB = document.getElementById("banner-layer-b");
   const incoming = state.visibleLayer === "a" ? layerB : layerA;
   const outgoing = state.visibleLayer === "a" ? layerA : layerB;
-  incoming.style.backgroundImage = `url("${src}")`;
+  incoming.style.backgroundImage = `url("${assetUrl(src)}")`;
   incoming.classList.add("is-visible");
   outgoing.classList.remove("is-visible");
   state.visibleLayer = state.visibleLayer === "a" ? "b" : "a";

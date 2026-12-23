@@ -16,9 +16,7 @@ function ui(key) {
 }
 
 async function loadPage() {
-  const response = await fetch("/api/bootstrap");
-  if (!response.ok) throw new Error("Could not load site data");
-  const payload = await response.json();
+  const payload = await loadBootstrap();
   state.site = payload.site;
   state.lang = localStorage.getItem(LANG_KEY) || state.site.brand.defaultLanguage || "tr";
   bindEvents();
@@ -143,7 +141,7 @@ function renderSectors() {
   document.getElementById("page-intro").textContent = t(data.intro);
   document.getElementById("sector-stack").innerHTML = data.items.map((item, index) => `
     <article class="sector-panel">
-      <div class="sector-media" style="background-image:url('/${item.image}')"></div>
+      <div class="sector-media" style="background-image:url('${assetUrl(item.image)}')"></div>
       <div class="sector-copy">
         <p class="scent-index">.${String(index + 1).padStart(2, "0")}</p>
         <h2>${t(item)}</h2>
@@ -162,8 +160,8 @@ function renderStory() {
   document.getElementById("page-intro").textContent = t(data.intro);
   document.getElementById("story-quote").innerHTML = `${t(data.quote)}<cite>${state.site.brand.founder}</cite>`;
   document.getElementById("story-portrait").innerHTML = data.portrait
-    ? `<img src="/${data.portrait}" alt="${state.site.brand.founder}" />`
-    : `<img src="/assets/images/logo-stacked.png" alt="${state.site.brand.name}" />`;
+    ? `<img src="${assetUrl(data.portrait)}" alt="${state.site.brand.founder}" />`
+    : `<img src="${assetUrl("assets/images/logo-stacked.png")}" alt="${state.site.brand.name}" />`;
   document.getElementById("story-timeline").innerHTML = data.timeline.map((item) => `
     <li><strong>${typeof item.year === "string" ? item.year : t(item.year)}</strong><span>${t(item)}</span></li>
   `).join("");

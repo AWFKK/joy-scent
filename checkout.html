@@ -4,14 +4,22 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Ödeme — Joy Scent</title>
-    <link rel="icon" href="/assets/images/logo-mark.png" />
-    <link rel="stylesheet" href="/css/styles.css" />
+    <script>
+      (function () {
+        var path = location.pathname;
+        var scent = path.match(/^(.*)\/scent(?:\/|$)/);
+        var root = scent ? scent[1] : path.replace(/\/[^/]*$/, "");
+        document.write('<base href="' + (root || "") + '/">');
+      })();
+    </script>
+    <link rel="icon" href="assets/images/logo-mark.png" />
+    <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body class="checkout-page inner-page">
     <a class="skip-link" href="#main" id="skip-link">İçeriğe geç</a>
 
     <header class="site-header">
-      <a class="brand" href="/" id="brand-name"></a>
+      <a class="brand" href="./" id="brand-name"></a>
       <nav class="site-nav" aria-label="Primary">
         <ul id="nav-list"></ul>
       </nav>
@@ -43,8 +51,9 @@
         <div class="cursor-dot"></div>
       </div>
     </div>
-    <script src="/js/cursor.js"></script>
-    <script src="/js/chrome.js"></script>
-    <script src="/js/checkout.js"></script>
+    <script src="js/paths.js"></script>
+    <script src="js/cursor.js"></script>
+    <script src="js/chrome.js"></script>
+    <script src="js/checkout.js"></script>
   </body>
 </html>

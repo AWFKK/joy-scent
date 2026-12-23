@@ -29,7 +29,10 @@ function ui(key) {
 
 function scentIdFromPath() {
   const parts = window.location.pathname.split("/").filter(Boolean);
-  if (parts[0] === "scent" && parts[1]) return parts[1];
+  const scentIndex = parts.lastIndexOf("scent");
+  if (scentIndex !== -1 && parts[scentIndex + 1] && parts[scentIndex + 1] !== "scent.html") {
+    return parts[scentIndex + 1];
+  }
   return new URLSearchParams(window.location.search).get("id");
 }
 
@@ -42,9 +45,7 @@ function viewport() {
 }
 
 async function loadScent() {
-  const response = await fetch("/api/bootstrap");
-  if (!response.ok) throw new Error("Could not load site data");
-  const payload = await response.json();
+  const payload = await loadBootstrap();
   state.site = payload.site;
   state.products = payload.products || [];
   state.settings = payload.settings || {};
@@ -270,7 +271,7 @@ function render() {
     <p>${site.contact.email}</p>
     <p>${site.contact.address}</p>
   `;
-  document.getElementById("hero-video").style.backgroundImage = `url('/${scentImage(scent, "hero")}')`;
+  document.getElementById("hero-video").style.backgroundImage = `url('${assetUrl(scentImage(scent, "hero"))}')`;
   document.getElementById("hero-copy").innerHTML = `
     <h1><span class="hero-line">${t(scent.name)} <small>.${scent.index}</small></span></h1>
     <p><span class="hero-line">${t(scent.sector)} · ${t(scent.line)}</span></p>
@@ -287,7 +288,7 @@ function render() {
           <p class="story-sub">${block.subheading}</p>
           <p class="story-detail">${block.detail}</p>
         </div>
-        <figure class="story-image" style="background-image:url('/${block.image}')"></figure>
+        <figure class="story-image" style="background-image:url('${assetUrl(block.image)}')"></figure>
         <p class="story-count">00${index + 1} — 004</p>
       </section>
     `).join("")}
@@ -302,7 +303,7 @@ function render() {
         <p class="story-sub">${t(scent.name)}</p>
         <p class="story-detail">${t(site.hero.service)}</p>
       </div>
-      <figure class="story-image finale-image" style="background-image:url('/${scentImage(scent, "finale")}')"></figure>
+      <figure class="story-image finale-image" style="background-image:url('${assetUrl(scentImage(scent, "finale"))}')"></figure>
     </section>
     <section class="scent-flow-section scent-notes-section">
       <div class="notes-copy">
@@ -313,8 +314,8 @@ function render() {
       </div>
       <div class="notes-visual">
         <p class="notes-next">${ui("next")}</p>
-        <figure class="story-image notes-image" style="background-image:url('/${scentImage(scent, "notes")}')"></figure>
-        <a class="discover-more" href="/" aria-label="${ui("discoverBrand")}">
+        <figure class="story-image notes-image" style="background-image:url('${assetUrl(scentImage(scent, "notes"))}')"></figure>
+        <a class="discover-more" href="${siteUrl("/")}" aria-label="${ui("discoverBrand")}">
           <span class="discover-more-line">${(state.site.ui[state.lang].discoverHomeLines || ["Discover", "Joy Scent"])[0]}</span>
           <span class="discover-more-line">${(state.site.ui[state.lang].discoverHomeLines || ["Discover", "Joy Scent"])[1]}</span>
         </a>
@@ -343,7 +344,7 @@ function productCard(product) {
   return `
     <article class="product-reveal" tabindex="0">
       <div class="product-reveal-face">
-        ${image ? `<img src="/${image}" alt="${t(product.name)}" />` : ""}
+        ${image ? `<img src="${assetUrl(image)}" alt="${t(product.name)}" />` : ""}
         <strong>${t(product.name)}</strong>
       </div>
       <button class="product-reveal-buy" type="button" data-product="${product.id}" data-buy="${canBuy ? "1" : "0"}">${action}</button>
@@ -356,7 +357,7 @@ function bindProductActions() {
     button.addEventListener("click", () => {
       if (button.dataset.buy === "1") {
         addToCart(button.dataset.product);
-        window.location.href = "/checkout.html";
+        window.location.href = siteUrl("checkout.html");
         return;
       }
       window.location.href = `tel:${state.site.contact.phone.replaceAll(" ", "")}`;
