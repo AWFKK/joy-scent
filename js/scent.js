@@ -44,6 +44,10 @@ function viewport() {
   return document.documentElement.clientWidth || window.innerWidth;
 }
 
+function isVerticalScent() {
+  return window.matchMedia("(max-width: 980px)").matches;
+}
+
 async function loadScent() {
   const payload = await loadBootstrap();
   state.site = payload.site;
@@ -59,11 +63,27 @@ async function loadScent() {
     document.body.classList.remove("is-entering");
     document.body.classList.add("is-entered");
   }, ENTER_MS);
-  tick();
+  if (isVerticalScent()) syncVerticalScent();
+  else tick();
 }
 
 function bindEvents() {
   bindSiteChrome();
+  document.getElementById("scent-info").addEventListener("click", () => {
+    document.getElementById("info-panel").hidden = false;
+  });
+  document.getElementById("info-close").addEventListener("click", () => {
+    document.getElementById("info-panel").hidden = true;
+  });
+  if (isVerticalScent()) {
+    document.body.classList.add("is-scent-vertical");
+    window.addEventListener("scroll", syncVerticalScent, { passive: true });
+    window.addEventListener("resize", () => {
+      if (!isVerticalScent()) window.location.reload();
+      else syncVerticalScent();
+    });
+    return;
+  }
   window.addEventListener("wheel", onWheel, { passive: false });
   window.addEventListener("keydown", onKey);
   let touchX = 0;
@@ -84,15 +104,35 @@ function bindEvents() {
     touchY = point.clientY;
   }, { passive: false });
   window.addEventListener("resize", () => {
+    if (isVerticalScent()) {
+      window.location.reload();
+      return;
+    }
     measure();
     applyScroll(state.current);
   });
-  document.getElementById("scent-info").addEventListener("click", () => {
-    document.getElementById("info-panel").hidden = false;
+}
+
+function syncVerticalScent() {
+  if (!isVerticalScent()) return;
+  document.body.classList.add("is-scent-vertical", "is-panel-open");
+  document.body.classList.remove("is-panel-full");
+  const flow = document.getElementById("scent-flow");
+  if (flow) flow.style.transform = "none";
+  const panel = document.getElementById("gray-panel");
+  if (panel) panel.style.width = "100%";
+  document.querySelectorAll(".scent-flow-section").forEach((section) => {
+    const rect = section.getBoundingClientRect();
+    if (rect.top < window.innerHeight * 0.88 && rect.bottom > 80) section.classList.add("is-in");
   });
-  document.getElementById("info-close").addEventListener("click", () => {
-    document.getElementById("info-panel").hidden = true;
-  });
+  const products = document.querySelector(".scent-products-section");
+  if (products && products.classList.contains("is-in")) revealProducts();
+  const notes = document.querySelector(".scent-notes-section");
+  const discover = document.querySelector(".discover-more");
+  if (discover) discover.classList.toggle("is-in", Boolean(notes && notes.classList.contains("is-in")));
+  const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+  const fill = document.getElementById("scroll-progress");
+  if (fill) fill.style.width = `${Math.min(100, (window.scrollY / max) * 100)}%`;
 }
 
 function onWheel(event) {
@@ -335,8 +375,11 @@ function render() {
     });
   });
   bindProductActions();
-  measure();
-  applyScroll(state.current);
+  if (isVerticalScent()) syncVerticalScent();
+  else {
+    measure();
+    applyScroll(state.current);
+  }
 }
 
 function productCard(product) {
