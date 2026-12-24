@@ -133,6 +133,7 @@ function syncVerticalScent() {
   const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
   const fill = document.getElementById("scroll-progress");
   if (fill) fill.style.width = `${Math.min(100, (window.scrollY / max) * 100)}%`;
+  updateScentImageParallax();
 }
 
 function onWheel(event) {
@@ -208,6 +209,7 @@ function applyScroll(scroll) {
   document.body.dataset.scroll = String(Math.round(scroll));
   document.body.dataset.panelWidth = String(Math.round(panelWidth));
   document.body.dataset.panelProgress = panelProgress.toFixed(3);
+  updateScentImageParallax();
 }
 
 function revealProducts() {
@@ -294,6 +296,99 @@ function shopProducts() {
   return [...forSale, ...rest].slice(0, 3);
 }
 
+function playScentVideo(video) {
+  if (!video) return;
+  video.muted = true;
+  video.defaultMuted = true;
+  video.playsInline = true;
+  video.setAttribute("muted", "");
+  video.setAttribute("playsinline", "");
+  video.setAttribute("webkit-playsinline", "");
+  const attempt = () => {
+    if (document.hidden) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const play = video.play();
+    if (play && typeof play.catch === "function") play.catch(() => {});
+  };
+  attempt();
+  if (video.readyState < 2) video.addEventListener("loadeddata", attempt, { once: true });
+}
+
+function startScentBanner() {
+  const video = document.getElementById("banner-video");
+  if (!video) return;
+  document.body.classList.add("is-banner-video");
+  playScentVideo(video);
+  startBannerDistort(video);
+}
+
+function escapeScentText(value) {
+  return String(value)
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;");
+}
+
+function splitScentLines(element, lineClass) {
+  const text = element.textContent.replace(/\s+/g, " ").trim();
+  if (!text) return;
+  const width = element.clientWidth;
+  const words = text.split(" ");
+  const lines = [];
+  let current = [];
+  const probe = document.createElement("span");
+  probe.style.cssText = "position:absolute;visibility:hidden;white-space:nowrap;";
+  element.textContent = "";
+  element.appendChild(probe);
+  words.forEach((word) => {
+    const next = current.concat(word).join(" ");
+    probe.textContent = next;
+    if (current.length && width && probe.offsetWidth > width) {
+      lines.push(current.join(" "));
+      current = [word];
+    } else {
+      current.push(word);
+    }
+  });
+  if (current.length) lines.push(current.join(" "));
+  probe.remove();
+  element.innerHTML = lines.map((line, index) => (
+    `<span class="${lineClass}" style="--line:${index}"><span>${escapeScentText(line)}</span></span>`
+  )).join("");
+}
+
+function updateScentImageParallax() {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const landscape = window.innerWidth / window.innerHeight > 1;
+  document.querySelectorAll(".story-image-pan").forEach((pan) => {
+    const rect = pan.parentElement.getBoundingClientRect();
+    if (landscape) {
+      if (rect.left >= window.innerWidth || rect.left + rect.width <= 0) return;
+      const progress = Math.max(0, Math.min((window.innerWidth - rect.left) / window.innerWidth, 1));
+      const shift = 10 * ((rect.left + (rect.width - 100) * progress - window.innerWidth / 2) / (window.innerWidth / 2));
+      pan.style.transform = `translate3d(${shift}%, 0, 0)`;
+      return;
+    }
+    if (rect.top >= window.innerHeight || rect.top + rect.height <= 0) return;
+    const progress = Math.max(0, Math.min((window.innerHeight - rect.top) / window.innerHeight, 1));
+    const shift = 10 * ((rect.top + (rect.height - 100) * progress - window.innerHeight / 2) / (window.innerHeight / 2));
+    pan.style.transform = `translate3d(0, ${shift}%, 0)`;
+  });
+}
+
+function prepareScentReveals() {
+  document.querySelectorAll(".story-copy h2, .notes-copy h2, .notes-copy h3").forEach((element) => {
+    splitScentLines(element, "reveal-title");
+  });
+  document.querySelectorAll(".story-copy p, .notes-copy p").forEach((element) => {
+    splitScentLines(element, "reveal-paragraph");
+  });
+  document.querySelectorAll(".notes-copy article").forEach((article, index) => {
+    article.style.setProperty("--reveal-delay", `${index * 150}ms`);
+  });
+}
+
 function render() {
   const site = state.site;
   const scent = state.scent;
@@ -313,7 +408,7 @@ function render() {
     <p>${site.contact.email}</p>
     <p>${site.contact.address}</p>
   `;
-  document.getElementById("hero-video").style.backgroundImage = `url('${assetUrl(scentImage(scent, "hero"))}')`;
+  startScentBanner();
   document.getElementById("hero-copy").innerHTML = `
     <h1><span class="hero-line">${t(scent.name)} <small>.${scent.index}</small></span></h1>
     <p><span class="hero-line">${t(scent.sector)} · ${t(scent.line)}</span></p>
@@ -330,7 +425,7 @@ function render() {
           <p class="story-sub">${block.subheading}</p>
           <p class="story-detail">${block.detail}</p>
         </div>
-        <figure class="story-image" style="background-image:url('${assetUrl(block.image)}')"></figure>
+        <figure class="story-image"><span class="story-image-pan"><span class="story-image-media" style="background-image:url('${assetUrl(block.image)}')"></span></span></figure>
         <p class="story-count">00${index + 1} — 004</p>
       </section>
     `).join("")}
@@ -345,7 +440,7 @@ function render() {
         <p class="story-sub">${t(scent.name)}</p>
         <p class="story-detail">${t(site.hero.service)}</p>
       </div>
-      <figure class="story-image finale-image" style="background-image:url('${assetUrl(scentImage(scent, "finale"))}')"></figure>
+      <figure class="story-image finale-image"><span class="story-image-pan"><span class="story-image-media" style="background-image:url('${assetUrl(scentImage(scent, "finale"))}')"></span></span></figure>
     </section>
     <section class="scent-flow-section scent-notes-section">
       <div class="notes-copy">
@@ -356,7 +451,7 @@ function render() {
       </div>
       <div class="notes-visual">
         <p class="notes-next">${ui("next")}</p>
-        <figure class="story-image notes-image" style="background-image:url('${assetUrl(scentImage(scent, "notes"))}')"></figure>
+        <figure class="story-image notes-image"><span class="story-image-pan"><span class="story-image-media" style="background-image:url('${assetUrl(scentImage(scent, "notes"))}')"></span></span></figure>
         <a class="discover-more" href="${siteUrl("/")}" aria-label="${ui("discoverBrand")}">
           <span class="discover-more-line">${(state.site.ui[state.lang].discoverHomeLines || ["Discover", "Joy Scent"])[0]}</span>
           <span class="discover-more-line">${(state.site.ui[state.lang].discoverHomeLines || ["Discover", "Joy Scent"])[1]}</span>
@@ -375,6 +470,7 @@ function render() {
     });
   });
   bindProductActions();
+  prepareScentReveals();
   if (isVerticalScent()) syncVerticalScent();
   else {
     measure();
@@ -430,6 +526,16 @@ function renderNav() {
 function renderMenuContact() {
   renderMenuContactPanel(state.site, state.lang);
 }
+
+document.addEventListener("visibilitychange", () => {
+  if (!document.hidden) playScentVideo(document.getElementById("banner-video"));
+});
+window.addEventListener("pageshow", () => {
+  playScentVideo(document.getElementById("banner-video"));
+});
+window.addEventListener("touchstart", () => {
+  playScentVideo(document.getElementById("banner-video"));
+}, { passive: true, once: true });
 
 loadScent().catch((error) => {
   document.body.insertAdjacentHTML("afterbegin", `<p style="padding:24px;">${error.message}</p>`);
