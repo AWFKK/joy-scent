@@ -44,6 +44,7 @@
           <video class="banner-video" id="banner-video" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="assets/video/index-loop-poster.jpg">
             <source src="assets/video/index-loop.mp4" type="video/mp4" />
           </video>
+          <canvas id="banner-distort" aria-hidden="true"></canvas>
           <!-- Image banner stays in place. Set hero.backgroundMode to "images" in data/site.json to show it again. -->
           <div class="banner-layer is-visible" id="banner-layer-a"></div>
           <div class="banner-layer" id="banner-layer-b"></div>
@@ -69,6 +70,7 @@
     <script src="js/paths.js"></script>
     <script src="js/cursor.js"></script>
     <script src="js/chrome.js"></script>
+    <script src="js/banner-distort.js"></script>
     <script src="js/app.js"></script>
   </body>
 </html>

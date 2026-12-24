@@ -5,7 +5,17 @@ const state = {
   lang: "tr",
   seriesId: null,
   scentId: null,
+  openScent: null,
+  openSector: null,
+  pyramidBg: {
+    premium: { a: "", b: "", front: "" },
+    vip: { a: "", b: "", front: "" },
+    regular: { a: "", b: "", front: "" },
+  },
 };
+
+const PYRAMID_FLORAL_NOTES = new Set(["gul", "yasemin", "zambak", "iris", "sakayik", "papatya", "beyaz-cicek", "lavanta"]);
+const PYRAMID_WOODY_NOTES = new Set(["sandal", "sedir", "paculi", "amber", "duman", "kahve", "vanilya", "yosun", "misk", "beyaz-misk", "cam"]);
 
 function t(value) {
   return chromeT(value, state.lang);
@@ -25,6 +35,22 @@ async function loadPage() {
 
 function bindEvents() {
   bindSiteChrome();
+  if (pageId() === "pyramids") {
+    window.addEventListener("hashchange", () => {
+      const hash = decodeURIComponent(location.hash.replace(/^#/, ""));
+      state.openScent = hash || null;
+      renderPyramids();
+      if (state.openScent) window.scrollTo({ top: 0, behavior: "auto" });
+    });
+  }
+  if (pageId() === "sectors") {
+    window.addEventListener("hashchange", () => {
+      const hash = decodeURIComponent(location.hash.replace(/^#/, ""));
+      state.openSector = hash || null;
+      renderSectors();
+      if (state.openSector) window.scrollTo({ top: 0, behavior: "auto" });
+    });
+  }
 }
 
 function setLanguage(lang) {
@@ -64,91 +90,527 @@ function render() {
   if (page === "story") renderStory();
 }
 
+function pyramidCopy(key) {
+  return t(state.site.pyramids.copy[key]);
+}
+
+function pyramidLabel(value, locale) {
+  return String(value || "").toLocaleUpperCase(locale || (state.lang === "tr" ? "tr-TR" : "en-US"));
+}
+
+function pyramidScents() {
+  return state.site.pyramids.series.flatMap((series) =>
+    series.scents.map((scent) => ({ scent, series }))
+  );
+}
+
+function pyramidNoteImage(key) {
+  if (PYRAMID_FLORAL_NOTES.has(key)) return assetUrl("assets/images/pyramids/bg-vip.jpg");
+  if (PYRAMID_WOODY_NOTES.has(key)) return assetUrl("assets/images/pyramids/bg-premium.jpg");
+  return assetUrl("assets/images/pyramids/bg-regular.jpg");
+}
+
+function pyramidNoteLine(layer) {
+  return layer.notes.map((note) => t(note)).join(" · ");
+}
+
+function pyramidLead(scent) {
+  return ["top", "heart", "base"].map((key) => t(scent.layers[key].lead)).join(" · ");
+}
+
+function pyramidCalm() {
+  return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+}
+
+function pyramidFilter() {
+  return "grayscale(0.35) saturate(0.8) sepia(0.08) brightness(0.85) contrast(0.97)";
+}
+
+function setPyramidHash(id) {
+  const next = `${location.pathname}${location.search}${id ? `#${id}` : ""}`;
+  history.replaceState(null, "", next);
+}
+
+function openPyramidScent(id) {
+  state.openScent = id;
+  setPyramidHash(id);
+  renderPyramids();
+  window.scrollTo({ top: 0, behavior: "auto" });
+}
+
+function closePyramidScent() {
+  const previous = state.openScent;
+  state.openScent = null;
+  setPyramidHash("");
+  renderPyramids();
+  const button = previous && document.querySelector(`[data-slug="${previous}"]`);
+  if (button) {
+    button.scrollIntoView({ block: "center" });
+    button.focus({ preventScroll: true });
+  }
+}
+
+function jumpPyramid(selector) {
+  const target = document.querySelector(selector);
+  if (!target) return;
+  const header = document.querySelector(".site-header");
+  const headerH = header ? header.offsetHeight : 0;
+  const top = target.getBoundingClientRect().top + window.scrollY - headerH;
+  window.scrollTo({ top, behavior: pyramidCalm() ? "auto" : "smooth" });
+}
+
+function jumpPyramidLayer(index) {
+  const scenes = document.querySelectorAll(".pyramid-scene");
+  const hero = document.querySelector(".pyramid-detail-hero");
+  if (!scenes.length || !hero) return;
+  const header = document.querySelector(".site-header");
+  const headerH = header ? header.offsetHeight : 0;
+  const top = hero.getBoundingClientRect().top + window.scrollY + hero.offsetHeight + index * scenes[0].offsetHeight - headerH;
+  window.scrollTo({ top, behavior: pyramidCalm() ? "auto" : "smooth" });
+}
+
+function showPyramidHover(seriesId, src) {
+  const group = state.pyramidBg[seriesId];
+  if (group.front && group[group.front] === src) return;
+  const front = group.front === "a" ? "b" : "a";
+  state.pyramidBg[seriesId] = { ...group, [front]: src, front };
+  const section = document.querySelector(`[data-series="${seriesId}"]`);
+  if (!section) return;
+  ["a", "b"].forEach((slot) => {
+    const image = section.querySelector(`[data-hover="${slot}"]`);
+    if (!image) return;
+    const value = state.pyramidBg[seriesId][slot];
+    if (value) image.src = value;
+    image.style.opacity = state.pyramidBg[seriesId].front === slot ? "1" : "0";
+  });
+}
+
+function armPyramidScenes() {
+  if (pyramidCalm() || typeof IntersectionObserver !== "function") return;
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.removeAttribute("data-wait");
+      observer.unobserve(entry.target);
+    });
+  }, { threshold: 0.3 });
+  document.querySelectorAll(".pyramid-scene").forEach((scene) => {
+    scene.setAttribute("data-wait", "");
+    observer.observe(scene);
+  });
+}
+
+function renderPyramidList() {
+  const data = state.site.pyramids;
+  const bands = data.series.map((series) => `
+    <button type="button" class="pyramid-band pyramid-band-${series.id}" data-jump="${series.id}">
+      <img src="${assetUrl(data.images[series.id].band)}" alt="" style="filter:${pyramidFilter()}">
+      <span class="pyramid-band-veil" aria-hidden="true"></span>
+      <span class="pyramid-band-name">${pyramidLabel(series.name, "en-US")}</span>
+      <span class="pyramid-band-count">${pyramidCopy("count")}</span>
+    </button>
+  `).join("");
+
+  const sections = data.series.map((series) => {
+    const bg = state.pyramidBg[series.id];
+    const names = series.scents.map((scent) => `
+      <li>
+        <button type="button" class="pyramid-name" data-slug="${scent.id}" data-series="${series.id}" data-hover-src="${pyramidNoteImage(scent.layers.top.image)}">
+          <span class="pyramid-name-title">${scent.name}</span>
+          <span class="pyramid-name-lead">${pyramidLead(scent)}</span>
+        </button>
+      </li>
+    `).join("");
+    return `
+      <section class="pyramid-series" data-series="${series.id}">
+        <img src="${assetUrl(data.images[series.id].background)}" alt="" style="filter:${pyramidFilter()}">
+        <img data-hover="a" src="${bg.a || assetUrl(data.images[series.id].background)}" alt="" class="pyramid-hover" style="filter:${pyramidFilter()};opacity:${bg.front === "a" ? 1 : 0}">
+        <img data-hover="b" src="${bg.b || assetUrl(data.images[series.id].background)}" alt="" class="pyramid-hover" style="filter:${pyramidFilter()};opacity:${bg.front === "b" ? 1 : 0}">
+        <div class="pyramid-series-veil" aria-hidden="true"></div>
+        <div class="pyramid-series-grid">
+          <h2>${pyramidLabel(series.name, "en-US")}</h2>
+          <ul class="pyramid-names">${names}</ul>
+        </div>
+      </section>
+    `;
+  }).join("");
+
+  return `
+    <section class="pyramid-hero">
+      <h1>${pyramidLabel(t(data.title))}</h1>
+      <p>${t(data.intro)}</p>
+      <div class="pyramid-bands">${bands}</div>
+    </section>
+    ${sections}
+  `;
+}
+
+function renderPyramidDetail(entry, prev, next) {
+  const { scent, series } = entry;
+  const layers = [
+    { key: "top", index: 0, bars: [1, 0, 0] },
+    { key: "heart", index: 1, bars: [0, 1, 0] },
+    { key: "base", index: 2, bars: [0, 0, 1] },
+  ];
+  const bands = layers.map((layer) => {
+    const data = scent.layers[layer.key];
+    return `
+      <button type="button" class="pyramid-band pyramid-note-band pyramid-note-${layer.key}" data-layer="${layer.index}">
+        <img src="${pyramidNoteImage(data.image)}" alt="" style="filter:${pyramidFilter()}">
+        <span class="pyramid-band-veil is-strong" aria-hidden="true"></span>
+        <span class="pyramid-band-count">${pyramidCopy(layer.key)}</span>
+        <span class="pyramid-band-line">${pyramidNoteLine(data)}</span>
+      </button>
+    `;
+  }).join("");
+
+  const scenes = layers.map((layer) => {
+    const data = scent.layers[layer.key];
+    const bars = layer.bars.map((on, i) => `<span class="${on ? "is-on" : ""}" style="width:${16 + i * 16}px"></span>`).join("");
+    return `
+      <section class="pyramid-scene" data-layer="${layer.key}">
+        <img class="pyramid-scene-pic" src="${pyramidNoteImage(data.image)}" alt="${t(data.lead)}" style="filter:${pyramidFilter()}">
+        <div class="pyramid-scene-veil" aria-hidden="true"></div>
+        <div class="pyramid-scene-copy">
+          <div class="pyramid-scene-kicker">
+            <div class="pyramid-bars" aria-hidden="true">${bars}</div>
+            <p>${pyramidCopy(`${layer.key}Kicker`)}</p>
+          </div>
+          <h2>${pyramidLabel(pyramidCopy(layer.key))}</h2>
+          <p class="pyramid-scene-body">${pyramidCopy(`${layer.key}Body`)}</p>
+          <ul class="pyramid-scene-notes">
+            ${data.notes.map((note) => `<li>${t(note)}</li>`).join("")}
+          </ul>
+        </div>
+      </section>
+    `;
+  }).join("");
+
+  return `
+    <section class="pyramid-detail-hero">
+      <button type="button" class="pyramid-back" id="pyramid-back">${pyramidCopy("allScents")}</button>
+      <p class="pyramid-kicker">${series.name} ${pyramidCopy("seriesWord")} · ${t(scent.family)}</p>
+      <h1>${pyramidLabel(scent.name, "en-US")}</h1>
+      <p class="pyramid-tag">${t(scent.tag)}</p>
+      <div class="pyramid-bands">${bands}</div>
+    </section>
+    ${scenes}
+    <section class="pyramid-close">
+      <p>${pyramidCopy("closing")}</p>
+      <nav class="pyramid-pager" aria-label="${pyramidCopy("otherScents")}">
+        <button type="button" class="pyramid-name" data-open="${prev.scent.id}">
+          <span class="pyramid-pager-label">${pyramidCopy("prev")}</span>
+          <span class="pyramid-pager-name">${prev.scent.name}</span>
+        </button>
+        <button type="button" class="pyramid-name is-next" data-open="${next.scent.id}">
+          <span class="pyramid-pager-label">${pyramidCopy("next")}</span>
+          <span class="pyramid-pager-name">${next.scent.name}</span>
+        </button>
+      </nav>
+    </section>
+  `;
+}
+
+function bindPyramidPage() {
+  document.querySelectorAll("[data-jump]").forEach((button) => {
+    button.addEventListener("click", () => jumpPyramid(`[data-series="${button.dataset.jump}"]`));
+  });
+  document.querySelectorAll("[data-slug]").forEach((button) => {
+    const show = () => showPyramidHover(button.dataset.series, button.dataset.hoverSrc);
+    button.addEventListener("mouseenter", show);
+    button.addEventListener("focus", show);
+    button.addEventListener("click", () => openPyramidScent(button.dataset.slug));
+  });
+  document.querySelectorAll("[data-layer]").forEach((button) => {
+    if (button.tagName !== "BUTTON") return;
+    button.addEventListener("click", () => jumpPyramidLayer(Number(button.dataset.layer)));
+  });
+  const back = document.getElementById("pyramid-back");
+  if (back) back.addEventListener("click", closePyramidScent);
+  document.querySelectorAll("[data-open]").forEach((button) => {
+    button.addEventListener("click", () => openPyramidScent(button.dataset.open));
+  });
+}
+
 function renderPyramids() {
   const data = state.site.pyramids;
-  document.title = `${t(data.title)} — Joy Scent`;
-  document.querySelector('meta[name="description"]').setAttribute("content", t(data.intro));
-  document.getElementById("page-kicker").textContent = ui("pyramidsLabel");
-  document.getElementById("page-title").textContent = t(data.title);
-  document.getElementById("page-intro").textContent = t(data.intro);
-  if (!state.seriesId) state.seriesId = data.series[0].id;
-  const series = data.series.find((item) => item.id === state.seriesId) || data.series[0];
-  if (!state.scentId || !series.scents.some((scent) => scent.id === state.scentId)) {
-    state.scentId = series.scents[0].id;
+  const entries = pyramidScents();
+  if (!state.openScent) {
+    const hash = decodeURIComponent(location.hash.replace(/^#/, ""));
+    if (entries.some((entry) => entry.scent.id === hash)) state.openScent = hash;
   }
-  const scent = series.scents.find((item) => item.id === state.scentId) || series.scents[0];
-  document.getElementById("series-tabs").innerHTML = data.series.map((item) => `
-    <button type="button" data-series="${item.id}" class="${item.id === series.id ? "is-active" : ""}">${item.name}</button>
-  `).join("");
-  document.getElementById("scent-pick").innerHTML = series.scents.map((item) => `
-    <button type="button" data-scent="${item.id}" class="${item.id === scent.id ? "is-active" : ""}">${item.name}</button>
-  `).join("");
-  document.getElementById("pyramid-stage").innerHTML = `
-    <article class="ofb-card">
-      <div class="ofb-left">
-        <div class="pyramid-triangle">
-          <svg viewBox="0 0 480 460" aria-hidden="true">
-            <polygon points="240,18 462,442 18,442"></polygon>
-            <line x1="132" y1="230" x2="348" y2="230"></line>
-            <line x1="78" y1="336" x2="402" y2="336"></line>
-          </svg>
-          <div class="pyramid-band top">
-            <strong>${ui("topNotes")}</strong>
-            <span>${t(scent.topFamily)}</span>
-            <span>${t(scent.top)}</span>
+  const openIndex = entries.findIndex((entry) => entry.scent.id === state.openScent);
+  const open = openIndex >= 0 ? entries[openIndex] : null;
+  document.title = `${open ? open.scent.name : t(data.title)} — Joy Scent`;
+  document.querySelector('meta[name="description"]').setAttribute("content", open ? t(open.scent.tag) : t(data.intro));
+  const root = document.getElementById("pyramid-root");
+  if (!open) {
+    root.innerHTML = renderPyramidList();
+  } else {
+    const prev = entries[(openIndex + entries.length - 1) % entries.length];
+    const next = entries[(openIndex + 1) % entries.length];
+    root.innerHTML = renderPyramidDetail(open, prev, next);
+    armPyramidScenes();
+  }
+  bindPyramidPage();
+}
+
+function sectorCopy(key) {
+  return t(state.site.sectors.copy[key]);
+}
+
+function sectorEscape(value) {
+  return String(value || "").replace(/[&<>"']/g, (char) => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;",
+  }[char]));
+}
+
+function sectorFilter() {
+  return "grayscale(0.35) saturate(0.8) sepia(0.08) brightness(0.85) contrast(0.97)";
+}
+
+function setSectorHash(id) {
+  const next = `${location.pathname}${location.search}${id ? `#${id}` : ""}`;
+  history.replaceState(null, "", next);
+}
+
+function openSector(id) {
+  state.openSector = id;
+  setSectorHash(id);
+  renderSectors();
+  window.scrollTo({ top: 0, behavior: "auto" });
+}
+
+function closeSector() {
+  const previous = state.openSector;
+  state.openSector = null;
+  setSectorHash("");
+  renderSectors();
+  const button = previous && document.querySelector(`[data-sector="${previous}"]`);
+  if (button) {
+    button.scrollIntoView({ block: "center" });
+    button.focus({ preventScroll: true });
+  }
+}
+
+function sectorTile(item, options) {
+  const near = options && options.near;
+  return `
+    <button type="button" class="sector-tile${near ? " is-near" : ""}" data-sector="${item.id}">
+      <img src="${assetUrl(item.image)}" alt="" style="filter:${sectorFilter()}">
+      <span class="sector-tile-veil" aria-hidden="true"></span>
+      ${near ? `<span class="sector-tile-dir">${sectorEscape(options.dir)}</span>` : ""}
+      <span class="sector-tile-name">${sectorEscape(t(item.name))}</span>
+      ${near ? "" : `<span class="sector-tile-teaser">${sectorEscape(t(item.teaser))}</span>`}
+    </button>
+  `;
+}
+
+function sectorChartValue(value) {
+  return typeof value === "object" ? t(value) : value;
+}
+
+function sectorArrow(direction, word) {
+  const path = direction === "down" ? "M16 2V37M3 24L16 37L29 24" : "M16 38V3M3 16L16 3L29 16";
+  return `<svg role="img" aria-label="${sectorEscape(word)}" viewBox="0 0 32 40"><path d="${path}" fill="none" stroke="#A8853F" stroke-width="3"></path></svg>`;
+}
+
+function renderSectorList() {
+  const data = state.site.sectors;
+  const copy = data.copy;
+  return `
+    <section class="sector-hero">
+      <h1>${sectorEscape(t(data.title))}</h1>
+      <p class="sector-lead">${sectorEscape(t(data.lead))}</p>
+      <p class="sector-intro">${sectorEscape(t(data.intro))}</p>
+    </section>
+    <section class="sector-tiles" aria-label="${sectorEscape(t(data.title))}">
+      ${data.items.map((item) => sectorTile(item)).join("")}
+    </section>
+    <section class="sector-research" data-anim>
+      <div class="sector-research-grid">
+        <div>
+          <h2>${sectorEscape(t(copy.differenceTitle))}</h2>
+          <p>${sectorEscape(t(copy.differenceBody))}</p>
+          <p>${sectorEscape(t(copy.differenceClose))}</p>
+        </div>
+        <div class="sector-bars">
+          <div>
+            <div class="sector-bar-head"><span>${sectorEscape(t(copy.anyScent))}</span><strong>%3</strong></div>
+            <div class="sector-bar is-small"></div>
           </div>
-          <div class="pyramid-band heart">
-            <strong>${ui("heartNotes")}</strong>
-            <span>${t(scent.heartFamily)}</span>
-            <span>${t(scent.heart)}</span>
+          <div>
+            <div class="sector-bar-head is-strong"><span>${sectorEscape(t(copy.rightScent))}</span><strong>%23</strong></div>
+            <div class="sector-bar is-full"></div>
           </div>
-          <div class="pyramid-band base">
-            <strong>${ui("pyramidBaseNotes")}</strong>
-            <span>${t(scent.baseFamily)}</span>
-            <span>${t(scent.base)}</span>
-          </div>
+          <p class="sector-source">${sectorEscape(t(copy.differenceSource))} <a href="${copy.differenceUrl}" target="_blank" rel="noreferrer">${sectorEscape(t(copy.differenceCite))}</a></p>
         </div>
       </div>
-      <div class="ofb-right">
-        <p class="ofb-family">${t(scent.family)}</p>
-        <h3>${scent.name}</h3>
-        <p>${t(scent.character)}</p>
-        <p class="ofb-note">${series.name}</p>
+    </section>
+    <section class="sector-memory">
+      <img src="${assetUrl("assets/images/sectors/candle.jpg")}" alt="${sectorEscape(t(copy.memoryAlt))}" style="filter:${sectorFilter()}">
+      <div class="sector-memory-veil" aria-hidden="true"></div>
+      <div class="sector-memory-copy">
+        <h2>${sectorEscape(t(copy.memoryTitle))}</h2>
+        <p>${sectorEscape(t(copy.memoryBody))}</p>
+        <p>${sectorEscape(t(copy.memoryClose))}</p>
+        <p class="sector-source"><a href="${copy.memoryUrl}" target="_blank" rel="noreferrer">${sectorEscape(t(copy.memoryCite))}</a></p>
       </div>
-    </article>
+    </section>
+    <section class="sector-ask">
+      <h2>${sectorEscape(t(copy.askTitle))}</h2>
+      <p>${sectorEscape(t(copy.askBody))}</p>
+      <a class="sector-cta" href="${siteUrl("checkout.html")}">${sectorEscape(t(copy.cta))}</a>
+    </section>
   `;
-  document.querySelectorAll("[data-series]").forEach((button) => {
-    button.addEventListener("click", () => {
-      state.seriesId = button.dataset.series;
-      state.scentId = null;
-      renderPyramids();
+}
+
+function renderSectorDetail(item, prev, next) {
+  const finding = item.finding;
+  const charts = finding.charts || [];
+  const results = finding.results || [];
+  const chartMarkup = charts.length ? `
+    <div class="sector-charts">
+      ${charts.map((chart) => `
+        <div class="sector-chart">
+          <p>${sectorEscape(t(chart.label))}</p>
+          ${chart.rows.map((row) => `
+            <div class="sector-chart-row">
+              <div class="sector-bar-head">
+                <span>${sectorEscape(t(row.name))}</span>
+                <strong>${sectorEscape(sectorChartValue(row.value))}</strong>
+              </div>
+              <div class="sector-bar" style="width:${row.pct}%;background:${row.color}"></div>
+            </div>
+          `).join("")}
+        </div>
+      `).join("")}
+    </div>
+  ` : "";
+  const resultMarkup = results.length ? `
+    <ul class="sector-results">
+      ${results.map((result) => `
+        <li>${sectorArrow(result.direction, t(result.word))}<span>${sectorEscape(t(result.label))}</span></li>
+      `).join("")}
+    </ul>
+  ` : "";
+  return `
+    <section class="sector-detail-hero">
+      <img src="${assetUrl(item.image)}" alt="${sectorEscape(t(item.imageAlt))}" style="filter:${sectorFilter()}">
+      <div class="sector-detail-veil" aria-hidden="true"></div>
+      <button type="button" class="sector-back" id="sector-back">${sectorEscape(sectorCopy("all"))}</button>
+      <div class="sector-detail-copy">
+        <h1>${sectorEscape(t(item.name))}</h1>
+        <p>${sectorEscape(t(item.feel))}</p>
+      </div>
+    </section>
+    <section class="sector-pair">
+      <div>
+        <h2>${sectorEscape(sectorCopy("emotion"))}</h2>
+        <p>${sectorEscape(t(item.emotion))}</p>
+      </div>
+      <div>
+        <h2>${sectorEscape(sectorCopy("business"))}</h2>
+        <p>${sectorEscape(t(item.business))}</p>
+      </div>
+    </section>
+    <section class="sector-finding" data-anim>
+      <h2>${sectorEscape(t(finding.title))}</h2>
+      <div class="sector-finding-body">
+        <p>${sectorEscape(t(finding.text))}</p>
+        ${resultMarkup}
+      </div>
+      ${chartMarkup}
+      <p class="sector-source"><a href="${finding.url}" target="_blank" rel="noreferrer">${sectorEscape(t(finding.source))}</a></p>
+    </section>
+    <section class="sector-plan">
+      <div class="sector-plan-head">
+        <h2>${sectorEscape(sectorCopy("plan"))}</h2>
+        <p>${sectorEscape(sectorCopy("planIntro"))}</p>
+      </div>
+      <div class="sector-zones">
+        ${item.zones.map((zone) => `
+          <article class="sector-zone">
+            <img src="${assetUrl(zone.image)}" alt="" style="filter:${sectorFilter()}">
+            <div class="sector-zone-veil" aria-hidden="true"></div>
+            <div>
+              <h3>${sectorEscape(t(zone.area))}</h3>
+              <p>${sectorEscape(t(zone.why))}</p>
+            </div>
+            <div>
+              <p class="sector-zone-notes">${sectorEscape(t(zone.notes))}</p>
+              <p>${sectorEscape(sectorCopy("suggested"))}: <a href="${siteUrl("pyramids.html")}#${zone.scentSlug}">${sectorEscape(zone.scent)}</a></p>
+            </div>
+          </article>
+        `).join("")}
+      </div>
+    </section>
+    <section class="sector-ask">
+      <h2>${sectorEscape(sectorCopy("listen"))}</h2>
+      <p>${sectorEscape(sectorCopy("listenBody"))}</p>
+      <a class="sector-cta" href="${siteUrl("checkout.html")}">${sectorEscape(sectorCopy("cta"))}</a>
+    </section>
+    <nav class="sector-near" aria-label="${sectorEscape(sectorCopy("other"))}">
+      ${sectorTile(prev, { near: true, dir: sectorCopy("prev") })}
+      ${sectorTile(next, { near: true, dir: sectorCopy("next") })}
+    </nav>
+  `;
+}
+
+function armSectorBars() {
+  const root = document.getElementById("sector-root");
+  if (!root) return;
+  const sections = root.querySelectorAll("[data-anim]");
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || typeof IntersectionObserver !== "function") {
+    sections.forEach((section) => section.removeAttribute("data-wait"));
+    return;
+  }
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.removeAttribute("data-wait");
+      observer.unobserve(entry.target);
     });
+  }, { threshold: 0.35 });
+  sections.forEach((section) => {
+    section.setAttribute("data-wait", "");
+    observer.observe(section);
   });
-  document.querySelectorAll("[data-scent]").forEach((button) => {
-    button.addEventListener("click", () => {
-      state.scentId = button.dataset.scent;
-      renderPyramids();
-    });
+}
+
+function bindSectorPage() {
+  document.querySelectorAll("[data-sector]").forEach((button) => {
+    button.addEventListener("click", () => openSector(button.dataset.sector));
   });
+  const back = document.getElementById("sector-back");
+  if (back) back.addEventListener("click", closeSector);
+  armSectorBars();
 }
 
 function renderSectors() {
   const data = state.site.sectors;
-  document.title = `${t(data.title)} — Joy Scent`;
-  document.querySelector('meta[name="description"]').setAttribute("content", t(data.intro));
-  document.getElementById("page-kicker").textContent = ui("sectorsLabel");
-  document.getElementById("page-title").textContent = t(data.title);
-  document.getElementById("page-intro").textContent = t(data.intro);
-  document.getElementById("sector-stack").innerHTML = data.items.map((item, index) => `
-    <article class="sector-panel">
-      <div class="sector-media" style="background-image:url('${assetUrl(item.image)}')"></div>
-      <div class="sector-copy">
-        <p class="scent-index">.${String(index + 1).padStart(2, "0")}</p>
-        <h2>${t(item)}</h2>
-        <p>${t(item.example)}</p>
-      </div>
-    </article>
-  `).join("");
+  if (!state.openSector) {
+    const hash = decodeURIComponent(location.hash.replace(/^#/, ""));
+    if (data.items.some((item) => item.id === hash)) state.openSector = hash;
+  }
+  const openIndex = data.items.findIndex((item) => item.id === state.openSector);
+  const open = openIndex >= 0 ? data.items[openIndex] : null;
+  document.title = `${open ? t(open.name) : t(data.title)} — Joy Scent`;
+  document.querySelector('meta[name="description"]').setAttribute("content", open ? t(open.feel) : t(data.intro));
+  const root = document.getElementById("sector-root");
+  if (!open) {
+    root.innerHTML = renderSectorList();
+  } else {
+    const prev = data.items[(openIndex + data.items.length - 1) % data.items.length];
+    const next = data.items[(openIndex + 1) % data.items.length];
+    root.innerHTML = renderSectorDetail(open, prev, next);
+    window.scrollTo({ top: 0, behavior: "auto" });
+  }
+  bindSectorPage();
 }
 
 function renderStory() {

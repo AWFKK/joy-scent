@@ -125,6 +125,8 @@ function renderHero() {
     if (videoMode) playBannerVideo(video);
     else video.pause();
   }
+  if (videoMode) startBannerDistort(video);
+  else stopBannerDistort();
   if (!videoMode && !state.activeScent) setBannerImage(state.site.hero.image, false);
 }
 
