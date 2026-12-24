@@ -179,6 +179,10 @@ img { max-width: 100%; display: block; }
   justify-items: center;
 }
 .banner-media, .banner-layer, .banner-video, .banner-veil, #banner-distort, #mist-canvas { position: absolute; inset: 0; }
+.banner-media,
+.scent-hero-video {
+  background: #120c0a url("../assets/video/index-loop-poster.jpg") center / cover no-repeat;
+}
 #banner-distort {
   width: 100%;
   height: 100%;
@@ -890,7 +894,7 @@ body.is-leaving .index-footer {
   position: absolute;
   inset: 0;
   overflow: hidden;
-  background: #120c0a center / cover no-repeat;
+  background: #120c0a url("../assets/video/index-loop-poster.jpg") center / cover no-repeat;
 }
 .scent-page.is-banner-video .scent-hero-video .banner-veil {
   z-index: 1;
@@ -1569,6 +1573,11 @@ body.is-entered .scent-hero-copy .hero-line {
     height: 32vh;
     transform: none;
   }
+  .notes-next {
+    position: static;
+    display: block;
+    margin: 0 0 10px;
+  }
   .layout-two .story-count,
   .layout-four .story-count,
   .story-count {
@@ -2174,12 +2183,14 @@ html, body { min-height: 100%; }
     top: calc(var(--header-h) + 10px);
   }
   .scent-page .scent-gray-panel {
-    top: auto;
-    bottom: 0;
-    height: 46dvh;
+    top: 52dvh;
+    bottom: auto;
+    height: 48dvh;
+    align-items: start;
+    padding: 14px 20px 48px;
   }
   .scent-page .scent-hero-video {
-    height: 54dvh;
+    height: 52dvh;
   }
   .scent-page .scent-flow {
     margin-top: 100dvh;

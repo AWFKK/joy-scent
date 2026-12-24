@@ -11,6 +11,9 @@ const bannerDistort = {
   flowFloat: false,
   flowFilter: 0,
   quad: null,
+  rect: null,
+  videoReady: false,
+  uniforms: null,
   mouse: { x: -1, y: -1, lastX: 0, lastY: 0, vx: 0, vy: 0, moved: false, lastTime: 0 },
 };
 
@@ -151,14 +154,20 @@ function coverScale(viewW, viewH, mediaW, mediaH) {
   return [viewAspect / mediaAspect, 1];
 }
 
+function cacheBannerRect() {
+  const canvas = bannerDistort.canvas;
+  bannerDistort.rect = canvas ? canvas.getBoundingClientRect() : null;
+}
+
 function resizeBannerDistort() {
   const canvas = bannerDistort.canvas;
   const gl = bannerDistort.gl;
   if (!canvas || !gl) return;
-  const dpr = Math.min(window.devicePixelRatio || 1, 2);
-  const width = Math.max(1, Math.round(canvas.clientWidth * dpr));
-  const height = Math.max(1, Math.round(canvas.clientHeight * dpr));
-  if (canvas.width === width && canvas.height === height) return;
+  cacheBannerRect();
+  const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+  const width = Math.max(1, Math.round((bannerDistort.rect.width || canvas.clientWidth) * dpr));
+  const height = Math.max(1, Math.round((bannerDistort.rect.height || canvas.clientHeight) * dpr));
+  if (canvas.width === width && canvas.height === height && bannerDistort.flow) return;
   canvas.width = width;
   canvas.height = height;
   const flowW = Math.max(2, Math.round(width * 0.5));
@@ -173,7 +182,7 @@ function updateBannerMouse(event) {
   const point = event.changedTouches && event.changedTouches[0] ? event.changedTouches[0] : event;
   const canvas = bannerDistort.canvas;
   if (!canvas) return;
-  const rect = canvas.getBoundingClientRect();
+  const rect = bannerDistort.rect || canvas.getBoundingClientRect();
   const x = point.clientX - rect.left;
   const y = point.clientY - rect.top;
   const now = performance.now();
@@ -195,9 +204,12 @@ function updateBannerMouse(event) {
 
 function drawBannerDistort() {
   if (!bannerDistort.running) return;
+  if (document.hidden) {
+    bannerDistort.frame = 0;
+    return;
+  }
   const gl = bannerDistort.gl;
   const video = bannerDistort.video;
-  resizeBannerDistort();
   if (!gl || !video || video.readyState < 2 || !bannerDistort.flow) {
     bannerDistort.frame = requestAnimationFrame(drawBannerDistort);
     return;
@@ -218,13 +230,14 @@ function drawBannerDistort() {
   gl.useProgram(bannerDistort.flowProgram);
   gl.activeTexture(gl.TEXTURE0);
   gl.bindTexture(gl.TEXTURE_2D, flow.read.texture);
-  gl.uniform1i(gl.getUniformLocation(bannerDistort.flowProgram, "tPrev"), 0);
-  gl.uniform2f(gl.getUniformLocation(bannerDistort.flowProgram, "uMouse"), mouse.x, mouse.y);
-  gl.uniform2f(gl.getUniformLocation(bannerDistort.flowProgram, "uVelocity"), mouse.vx, -mouse.vy);
-  gl.uniform1f(gl.getUniformLocation(bannerDistort.flowProgram, "uAspect"), flow.write.width / flow.write.height);
-  gl.uniform1f(gl.getUniformLocation(bannerDistort.flowProgram, "uFalloff"), 0.12);
-  gl.uniform1f(gl.getUniformLocation(bannerDistort.flowProgram, "uAlpha"), 0.2);
-  gl.uniform1f(gl.getUniformLocation(bannerDistort.flowProgram, "uDissipation"), bannerDistort.flowFloat ? 0.95 : 0.78);
+  const flowUniforms = bannerDistort.uniforms.flow;
+  gl.uniform1i(flowUniforms.tPrev, 0);
+  gl.uniform2f(flowUniforms.uMouse, mouse.x, mouse.y);
+  gl.uniform2f(flowUniforms.uVelocity, mouse.vx, -mouse.vy);
+  gl.uniform1f(flowUniforms.uAspect, flow.write.width / flow.write.height);
+  gl.uniform1f(flowUniforms.uFalloff, 0.12);
+  gl.uniform1f(flowUniforms.uAlpha, 0.2);
+  gl.uniform1f(flowUniforms.uDissipation, bannerDistort.flowFloat ? 0.95 : 0.78);
   gl.bindBuffer(gl.ARRAY_BUFFER, bannerDistort.quad);
   const flowPos = gl.getAttribLocation(bannerDistort.flowProgram, "aPos");
   gl.enableVertexAttribArray(flowPos);
@@ -234,25 +247,31 @@ function drawBannerDistort() {
 
   gl.bindTexture(gl.TEXTURE_2D, bannerDistort.videoTexture);
   gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, true);
-  gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, video);
+  if (bannerDistort.videoReady) gl.texSubImage2D(gl.TEXTURE_2D, 0, 0, 0, gl.RGBA, gl.UNSIGNED_BYTE, video);
+  else {
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, video);
+    bannerDistort.videoReady = true;
+  }
 
   gl.bindFramebuffer(gl.FRAMEBUFFER, null);
   gl.viewport(0, 0, bannerDistort.canvas.width, bannerDistort.canvas.height);
   gl.useProgram(bannerDistort.program);
   gl.activeTexture(gl.TEXTURE0);
   gl.bindTexture(gl.TEXTURE_2D, bannerDistort.videoTexture);
-  gl.uniform1i(gl.getUniformLocation(bannerDistort.program, "tVideo"), 0);
+  gl.uniform1i(bannerDistort.uniforms.display.tVideo, 0);
   gl.activeTexture(gl.TEXTURE1);
   gl.bindTexture(gl.TEXTURE_2D, bannerDistort.flow.read.texture);
-  gl.uniform1i(gl.getUniformLocation(bannerDistort.program, "tFlow"), 1);
+  gl.uniform1i(bannerDistort.uniforms.display.tFlow, 1);
   const cover = coverScale(bannerDistort.canvas.width, bannerDistort.canvas.height, video.videoWidth, video.videoHeight);
-  gl.uniform2f(gl.getUniformLocation(bannerDistort.program, "uCover"), cover[0], cover[1]);
+  gl.uniform2f(bannerDistort.uniforms.display.uCover, cover[0], cover[1]);
   const pos = gl.getAttribLocation(bannerDistort.program, "aPos");
   gl.enableVertexAttribArray(pos);
   gl.vertexAttribPointer(pos, 2, gl.FLOAT, false, 0, 0);
   gl.drawArrays(gl.TRIANGLES, 0, 6);
 
-  document.body.classList.add("is-banner-distort");
+  if (!document.body.classList.contains("is-banner-distort")) {
+    document.body.classList.add("is-banner-distort");
+  }
   bannerDistort.frame = requestAnimationFrame(drawBannerDistort);
 }
 
@@ -263,8 +282,21 @@ function startBannerDistort(video) {
     return;
   }
   if (bannerDistort.running && bannerDistort.video === video) return;
+  if (bannerDistort.pending === video) return;
+  bannerDistort.pending = video;
+  const boot = () => {
+    if (bannerDistort.pending !== video) return;
+    bannerDistort.pending = null;
+    bootBannerDistort(video, canvas);
+  };
+  if (window.requestIdleCallback) window.requestIdleCallback(boot, { timeout: 500 });
+  else window.requestAnimationFrame(boot);
+}
+
+function bootBannerDistort(video, canvas) {
+  if (bannerDistort.running && bannerDistort.video === video) return;
   stopBannerDistort();
-  const gl = canvas.getContext("webgl", { premultipliedAlpha: false, alpha: false, preserveDrawingBuffer: true });
+  const gl = canvas.getContext("webgl", { premultipliedAlpha: false, alpha: false, preserveDrawingBuffer: false });
   if (!gl) return;
   bannerDistort.flowType = flowTextureType(gl);
   bannerDistort.flowFloat = Boolean(bannerDistort.flowType);
@@ -290,11 +322,29 @@ function startBannerDistort(video) {
   bannerDistort.canvas = canvas;
   bannerDistort.video = video;
   bannerDistort.running = true;
+  bannerDistort.videoReady = false;
+  bannerDistort.uniforms = {
+    flow: {
+      tPrev: gl.getUniformLocation(bannerDistort.flowProgram, "tPrev"),
+      uMouse: gl.getUniformLocation(bannerDistort.flowProgram, "uMouse"),
+      uVelocity: gl.getUniformLocation(bannerDistort.flowProgram, "uVelocity"),
+      uAspect: gl.getUniformLocation(bannerDistort.flowProgram, "uAspect"),
+      uFalloff: gl.getUniformLocation(bannerDistort.flowProgram, "uFalloff"),
+      uAlpha: gl.getUniformLocation(bannerDistort.flowProgram, "uAlpha"),
+      uDissipation: gl.getUniformLocation(bannerDistort.flowProgram, "uDissipation"),
+    },
+    display: {
+      tVideo: gl.getUniformLocation(bannerDistort.program, "tVideo"),
+      tFlow: gl.getUniformLocation(bannerDistort.program, "tFlow"),
+      uCover: gl.getUniformLocation(bannerDistort.program, "uCover"),
+    },
+  };
   bannerDistort.mouse = { x: -1, y: -1, lastX: 0, lastY: 0, vx: 0, vy: 0, moved: false, lastTime: 0 };
   window.addEventListener("mousemove", updateBannerMouse);
   window.addEventListener("touchstart", updateBannerMouse, { passive: true });
   window.addEventListener("touchmove", updateBannerMouse, { passive: true });
   window.addEventListener("resize", resizeBannerDistort);
+  window.addEventListener("scroll", cacheBannerRect, { passive: true });
   resizeBannerDistort();
   drawBannerDistort();
 }
@@ -307,5 +357,12 @@ function stopBannerDistort() {
   window.removeEventListener("touchstart", updateBannerMouse);
   window.removeEventListener("touchmove", updateBannerMouse);
   window.removeEventListener("resize", resizeBannerDistort);
+  window.removeEventListener("scroll", cacheBannerRect);
+  bannerDistort.pending = null;
   document.body.classList.remove("is-banner-distort");
 }
+
+document.addEventListener("visibilitychange", () => {
+  if (!bannerDistort.running || document.hidden || bannerDistort.frame) return;
+  drawBannerDistort();
+});

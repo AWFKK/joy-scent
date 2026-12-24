@@ -14,6 +14,7 @@
       })();
     </script>
     <link rel="icon" href="assets/images/logo-mark.png" />
+    <link rel="preload" as="image" href="assets/video/index-loop-poster.jpg" />
     <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body class="scent-page is-banner-video">
@@ -40,7 +41,7 @@
 
     <main id="main" class="scent-stage">
       <div class="scent-hero-video" id="hero-video" aria-hidden="true">
-        <video class="banner-video" id="banner-video" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="assets/video/index-loop-poster.jpg">
+        <video class="banner-video" id="banner-video" autoplay muted loop playsinline webkit-playsinline preload="metadata" poster="assets/video/index-loop-poster.jpg">
           <source src="assets/video/index-loop.mp4" type="video/mp4" />
         </video>
         <canvas id="banner-distort" aria-hidden="true"></canvas>
@@ -72,10 +73,10 @@
       </div>
     </div>
 
-    <script src="js/paths.js"></script>
-    <script src="js/cursor.js"></script>
-    <script src="js/chrome.js"></script>
-    <script src="js/banner-distort.js"></script>
-    <script src="js/scent.js"></script>
+    <script src="js/paths.js" defer></script>
+    <script src="js/cursor.js" defer></script>
+    <script src="js/chrome.js" defer></script>
+    <script src="js/banner-distort.js" defer></script>
+    <script src="js/scent.js" defer></script>
   </body>
 </html>

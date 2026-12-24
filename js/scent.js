@@ -133,6 +133,7 @@ function syncVerticalScent() {
   const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
   const fill = document.getElementById("scroll-progress");
   if (fill) fill.style.width = `${Math.min(100, (window.scrollY / max) * 100)}%`;
+  revealScentImages();
   updateScentImageParallax();
 }
 
@@ -209,6 +210,7 @@ function applyScroll(scroll) {
   document.body.dataset.scroll = String(Math.round(scroll));
   document.body.dataset.panelWidth = String(Math.round(panelWidth));
   document.body.dataset.panelProgress = panelProgress.toFixed(3);
+  revealScentImages();
   updateScentImageParallax();
 }
 
@@ -358,6 +360,17 @@ function splitScentLines(element, lineClass) {
   )).join("");
 }
 
+function revealScentImages() {
+  document.querySelectorAll(".story-image-media[data-bg]").forEach((media) => {
+    if (media.style.backgroundImage) return;
+    const rect = media.getBoundingClientRect();
+    const nearVertically = rect.bottom >= -240 && rect.top <= window.innerHeight + 240;
+    const nearHorizontally = rect.right >= -240 && rect.left <= window.innerWidth + 240;
+    if (!nearVertically || !nearHorizontally) return;
+    media.style.backgroundImage = `url('${media.dataset.bg}')`;
+  });
+}
+
 function updateScentImageParallax() {
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   const landscape = window.innerWidth / window.innerHeight > 1;
@@ -425,7 +438,7 @@ function render() {
           <p class="story-sub">${block.subheading}</p>
           <p class="story-detail">${block.detail}</p>
         </div>
-        <figure class="story-image"><span class="story-image-pan"><span class="story-image-media" style="background-image:url('${assetUrl(block.image)}')"></span></span></figure>
+        <figure class="story-image"><span class="story-image-pan"><span class="story-image-media" data-bg="${assetUrl(block.image)}"></span></span></figure>
         <p class="story-count">00${index + 1} — 004</p>
       </section>
     `).join("")}
@@ -440,7 +453,7 @@ function render() {
         <p class="story-sub">${t(scent.name)}</p>
         <p class="story-detail">${t(site.hero.service)}</p>
       </div>
-      <figure class="story-image finale-image"><span class="story-image-pan"><span class="story-image-media" style="background-image:url('${assetUrl(scentImage(scent, "finale"))}')"></span></span></figure>
+      <figure class="story-image finale-image"><span class="story-image-pan"><span class="story-image-media" data-bg="${assetUrl(scentImage(scent, "finale"))}"></span></span></figure>
     </section>
     <section class="scent-flow-section scent-notes-section">
       <div class="notes-copy">
@@ -451,7 +464,7 @@ function render() {
       </div>
       <div class="notes-visual">
         <p class="notes-next">${ui("next")}</p>
-        <figure class="story-image notes-image"><span class="story-image-pan"><span class="story-image-media" style="background-image:url('${assetUrl(scentImage(scent, "notes"))}')"></span></span></figure>
+        <figure class="story-image notes-image"><span class="story-image-pan"><span class="story-image-media" data-bg="${assetUrl(scentImage(scent, "notes"))}"></span></span></figure>
         <a class="discover-more" href="${siteUrl("/")}" aria-label="${ui("discoverBrand")}">
           <span class="discover-more-line">${(state.site.ui[state.lang].discoverHomeLines || ["Discover", "Joy Scent"])[0]}</span>
           <span class="discover-more-line">${(state.site.ui[state.lang].discoverHomeLines || ["Discover", "Joy Scent"])[1]}</span>
@@ -485,7 +498,7 @@ function productCard(product) {
   return `
     <article class="product-reveal" tabindex="0">
       <div class="product-reveal-face">
-        ${image ? `<img src="${assetUrl(image)}" alt="${t(product.name)}" />` : ""}
+        ${image ? `<img src="${assetUrl(image)}" alt="${t(product.name)}" loading="lazy" decoding="async" />` : ""}
         <strong>${t(product.name)}</strong>
       </div>
       <button class="product-reveal-buy" type="button" data-product="${product.id}" data-buy="${canBuy ? "1" : "0"}">${action}</button>

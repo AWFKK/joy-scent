@@ -146,7 +146,7 @@ function renderCards() {
   const steps = state.site.method.steps;
   document.getElementById("method-cards").innerHTML = steps.map((step, index) => `
     <article class="method-card ${index % 2 ? "is-right" : "is-left"}" data-index="${index}">
-      <div class="method-card-media" style="background-image:url('${assetUrl(step.image)}')"></div>
+      <div class="method-card-media" data-bg="${assetUrl(step.image)}"></div>
       <div class="method-card-veil"></div>
       <div class="method-card-copy">
         <p class="method-card-kicker">${step.index} — ${step.code}</p>
@@ -165,6 +165,10 @@ function paintCards() {
     card.classList.toggle("is-active", index === state.index);
     card.classList.toggle("is-past", index < state.index);
     card.classList.toggle("is-next", index > state.index);
+    const media = card.querySelector(".method-card-media");
+    if (media && media.dataset.bg && Math.abs(index - state.index) <= 1 && !media.style.backgroundImage) {
+      media.style.backgroundImage = `url('${media.dataset.bg}')`;
+    }
   });
   const total = String(state.site.method.steps.length).padStart(2, "0");
   const current = String(state.index + 1).padStart(2, "0");

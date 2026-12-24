@@ -204,7 +204,7 @@ function renderPyramidList() {
   const data = state.site.pyramids;
   const bands = data.series.map((series) => `
     <button type="button" class="pyramid-band pyramid-band-${series.id}" data-jump="${series.id}">
-      <img src="${assetUrl(data.images[series.id].band)}" alt="" style="filter:${pyramidFilter()}">
+      <img src="${assetUrl(data.images[series.id].band)}" alt="" decoding="async" style="filter:${pyramidFilter()}">
       <span class="pyramid-band-veil" aria-hidden="true"></span>
       <span class="pyramid-band-name">${pyramidLabel(series.name, "en-US")}</span>
       <span class="pyramid-band-count">${pyramidCopy("count")}</span>
@@ -223,9 +223,9 @@ function renderPyramidList() {
     `).join("");
     return `
       <section class="pyramid-series" data-series="${series.id}">
-        <img src="${assetUrl(data.images[series.id].background)}" alt="" style="filter:${pyramidFilter()}">
-        <img data-hover="a" src="${bg.a || assetUrl(data.images[series.id].background)}" alt="" class="pyramid-hover" style="filter:${pyramidFilter()};opacity:${bg.front === "a" ? 1 : 0}">
-        <img data-hover="b" src="${bg.b || assetUrl(data.images[series.id].background)}" alt="" class="pyramid-hover" style="filter:${pyramidFilter()};opacity:${bg.front === "b" ? 1 : 0}">
+        <img src="${assetUrl(data.images[series.id].background)}" alt="" loading="lazy" decoding="async" style="filter:${pyramidFilter()}">
+        <img data-hover="a" src="${bg.a || assetUrl(data.images[series.id].background)}" alt="" class="pyramid-hover" loading="lazy" decoding="async" style="filter:${pyramidFilter()};opacity:${bg.front === "a" ? 1 : 0}">
+        <img data-hover="b" src="${bg.b || assetUrl(data.images[series.id].background)}" alt="" class="pyramid-hover" loading="lazy" decoding="async" style="filter:${pyramidFilter()};opacity:${bg.front === "b" ? 1 : 0}">
         <div class="pyramid-series-veil" aria-hidden="true"></div>
         <div class="pyramid-series-grid">
           <h2>${pyramidLabel(series.name, "en-US")}</h2>
@@ -256,7 +256,7 @@ function renderPyramidDetail(entry, prev, next) {
     const data = scent.layers[layer.key];
     return `
       <button type="button" class="pyramid-band pyramid-note-band pyramid-note-${layer.key}" data-layer="${layer.index}">
-        <img src="${pyramidNoteImage(data.image)}" alt="" style="filter:${pyramidFilter()}">
+        <img src="${pyramidNoteImage(data.image)}" alt="" loading="lazy" decoding="async" style="filter:${pyramidFilter()}">
         <span class="pyramid-band-veil is-strong" aria-hidden="true"></span>
         <span class="pyramid-band-count">${pyramidCopy(layer.key)}</span>
         <span class="pyramid-band-line">${pyramidNoteLine(data)}</span>
@@ -269,7 +269,7 @@ function renderPyramidDetail(entry, prev, next) {
     const bars = layer.bars.map((on, i) => `<span class="${on ? "is-on" : ""}" style="width:${16 + i * 16}px"></span>`).join("");
     return `
       <section class="pyramid-scene" data-layer="${layer.key}">
-        <img class="pyramid-scene-pic" src="${pyramidNoteImage(data.image)}" alt="${t(data.lead)}" style="filter:${pyramidFilter()}">
+        <img class="pyramid-scene-pic" src="${pyramidNoteImage(data.image)}" alt="${t(data.lead)}" loading="lazy" decoding="async" style="filter:${pyramidFilter()}">
         <div class="pyramid-scene-veil" aria-hidden="true"></div>
         <div class="pyramid-scene-copy">
           <div class="pyramid-scene-kicker">
@@ -401,7 +401,7 @@ function sectorTile(item, options) {
   const near = options && options.near;
   return `
     <button type="button" class="sector-tile${near ? " is-near" : ""}" data-sector="${item.id}">
-      <img src="${assetUrl(item.image)}" alt="" style="filter:${sectorFilter()}">
+      <img src="${assetUrl(item.image)}" alt="" loading="lazy" decoding="async" style="filter:${sectorFilter()}">
       <span class="sector-tile-veil" aria-hidden="true"></span>
       ${near ? `<span class="sector-tile-dir">${sectorEscape(options.dir)}</span>` : ""}
       <span class="sector-tile-name">${sectorEscape(t(item.name))}</span>
@@ -452,7 +452,7 @@ function renderSectorList() {
       </div>
     </section>
     <section class="sector-memory">
-      <img src="${assetUrl("assets/images/sectors/candle.jpg")}" alt="${sectorEscape(t(copy.memoryAlt))}" style="filter:${sectorFilter()}">
+      <img src="${assetUrl("assets/images/sectors/candle.jpg")}" alt="${sectorEscape(t(copy.memoryAlt))}" loading="lazy" decoding="async" style="filter:${sectorFilter()}">
       <div class="sector-memory-veil" aria-hidden="true"></div>
       <div class="sector-memory-copy">
         <h2>${sectorEscape(t(copy.memoryTitle))}</h2>
@@ -535,7 +535,7 @@ function renderSectorDetail(item, prev, next) {
       <div class="sector-zones">
         ${item.zones.map((zone) => `
           <article class="sector-zone">
-            <img src="${assetUrl(zone.image)}" alt="" style="filter:${sectorFilter()}">
+            <img src="${assetUrl(zone.image)}" alt="" loading="lazy" decoding="async" style="filter:${sectorFilter()}">
             <div class="sector-zone-veil" aria-hidden="true"></div>
             <div>
               <h3>${sectorEscape(t(zone.area))}</h3>
