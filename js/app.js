@@ -17,11 +17,20 @@ function ui(key) {
   return (state.site.ui[state.lang] && state.site.ui[state.lang][key]) || "";
 }
 
+let indexBound = false;
+
 async function loadSite() {
-  const payload = await loadBootstrap();
-  state.site = payload.site;
-  state.lang = localStorage.getItem(LANG_KEY) || state.site.brand.defaultLanguage || "tr";
-  bindEvents();
+  if (!state.site) {
+    const payload = await loadBootstrap();
+    state.site = payload.site;
+    state.lang = localStorage.getItem(LANG_KEY) || state.site.brand.defaultLanguage || "tr";
+  } else {
+    state.lang = localStorage.getItem(LANG_KEY) || state.site.brand.defaultLanguage || "tr";
+  }
+  if (!indexBound) {
+    bindEvents();
+    indexBound = true;
+  }
   render();
 }
 
@@ -29,6 +38,7 @@ function bindEvents() {
   bindSiteChrome();
   document.getElementById("scent-list").addEventListener("mouseleave", restoreHero);
   window.addEventListener("wheel", (event) => {
+    if (!document.body.classList.contains("index-page")) return;
     if (document.documentElement.scrollHeight <= window.innerHeight + 2) event.preventDefault();
   }, { passive: false });
 }
@@ -177,10 +187,9 @@ function setBannerImage(src, animate) {
 function openScent(event, href) {
   if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
   event.preventDefault();
-  document.body.classList.add("is-leaving");
-  window.setTimeout(() => {
-    window.location.href = href;
-  }, 1000);
+  const id = href.split("/").filter(Boolean).pop();
+  if (window.JoyRoute) window.JoyRoute.openScent(id);
+  else window.location.href = href;
 }
 
 document.addEventListener("visibilitychange", () => {
@@ -193,6 +202,13 @@ window.addEventListener("touchstart", () => {
   playBannerVideo(document.getElementById("banner-video"));
 }, { passive: true, once: true });
 
-loadSite().catch((error) => {
-  document.body.insertAdjacentHTML("afterbegin", `<p style="padding:24px;">${error.message}</p>`);
-});
+window.JoyIndexPage = {
+  prepare: loadSite,
+  open: loadSite,
+};
+
+if (!document.getElementById("scent-stage")) {
+  loadSite().catch((error) => {
+    document.body.insertAdjacentHTML("afterbegin", `<p style="padding:24px;">${error.message}</p>`);
+  });
+}

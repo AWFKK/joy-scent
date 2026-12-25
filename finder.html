@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Koku Bulucu — Joy Scent</title>
+    <meta name="description" content="" />
+    <script>
+      (function () {
+        var path = location.pathname;
+        var scent = path.match(/^(.*)\/scent(?:\/|$)/);
+        var root = scent ? scent[1] : path.replace(/\/[^/]*$/, "");
+        document.write('<base href="' + (root || "") + '/">');
+      })();
+    </script>
+    <link rel="icon" href="assets/images/logo-mark.png" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body class="inner-page finder-page" data-page="finder">
+    <a class="skip-link" href="#main" id="skip-link"></a>
+
+    <header class="site-header">
+      <a class="brand" href="./" id="brand-name"></a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul id="nav-list"></ul>
+      </nav>
+      <div class="header-tools">
+        <div class="lang-switch" role="group" id="lang-switch"></div>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" id="menu-toggle">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <ul id="mobile-nav-list"></ul>
+      <div class="menu-contact" id="menu-contact" hidden></div>
+    </div>
+
+    <main id="main" class="finder-main">
+      <div id="finder-root"></div>
+    </main>
+
+    <div class="cursor-container" aria-hidden="true">
+      <div class="cursor" id="site-cursor">
+        <div class="cursor-ring"></div>
+        <div class="cursor-dot"></div>
+      </div>
+    </div>
+
+    <script src="js/paths.js" defer></script>
+    <script src="js/cursor.js" defer></script>
+    <script src="js/chrome.js" defer></script>
+    <script src="js/finder.js" defer></script>
+  </body>
+</html>

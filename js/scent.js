@@ -1,3 +1,4 @@
+(function () {
 const LANG_KEY = "joyscent-lang";
 const CART_KEY = "joyscent-cart";
 const ENTER_MS = 2000;
@@ -48,23 +49,48 @@ function isVerticalScent() {
   return window.matchMedia("(max-width: 980px)").matches;
 }
 
-async function loadScent() {
-  const payload = await loadBootstrap();
-  state.site = payload.site;
-  state.products = payload.products || [];
-  state.settings = payload.settings || {};
+let scentBound = false;
+let scentEnterTimer = 0;
+
+async function loadScent(id) {
+  if (!state.site) {
+    const payload = await loadBootstrap();
+    state.site = payload.site;
+    state.products = payload.products || [];
+    state.settings = payload.settings || {};
+  }
   state.lang = localStorage.getItem(LANG_KEY) || state.site.brand.defaultLanguage || "tr";
-  const id = scentIdFromPath();
-  state.scent = state.site.scents.find((item) => item.id === id) || state.site.scents[0];
-  bindEvents();
+  const scentId = id || scentIdFromPath();
+  state.scent = state.site.scents.find((item) => item.id === scentId) || state.site.scents[0];
+  state.target = 0;
+  state.current = 0;
+  if (!scentBound) {
+    bindEvents();
+    scentBound = true;
+  }
   render();
+  document.body.classList.remove("is-entered");
   document.body.classList.add("is-entering");
-  window.setTimeout(() => {
+  window.clearTimeout(scentEnterTimer);
+  scentEnterTimer = window.setTimeout(() => {
     document.body.classList.remove("is-entering");
     document.body.classList.add("is-entered");
   }, ENTER_MS);
+  if (state.raf) window.cancelAnimationFrame(state.raf);
+  state.raf = 0;
   if (isVerticalScent()) syncVerticalScent();
   else tick();
+}
+
+function closeScent() {
+  window.clearTimeout(scentEnterTimer);
+  if (state.raf) window.cancelAnimationFrame(state.raf);
+  state.raf = 0;
+  state.target = 0;
+  state.current = 0;
+  document.body.classList.remove("is-entering", "is-entered", "is-scent-vertical", "is-panel-open", "is-panel-full");
+  const info = document.getElementById("info-panel");
+  if (info) info.hidden = true;
 }
 
 function bindEvents() {
@@ -79,6 +105,7 @@ function bindEvents() {
     document.body.classList.add("is-scent-vertical");
     window.addEventListener("scroll", syncVerticalScent, { passive: true });
     window.addEventListener("resize", () => {
+      if (!document.body.classList.contains("scent-page")) return;
       if (!isVerticalScent()) window.location.reload();
       else syncVerticalScent();
     });
@@ -93,6 +120,7 @@ function bindEvents() {
     touchY = event.touches[0].clientY;
   }, { passive: true });
   window.addEventListener("touchmove", (event) => {
+    if (!document.body.classList.contains("scent-page")) return;
     const point = event.touches[0];
     const dx = touchX - point.clientX;
     const dy = touchY - point.clientY;
@@ -104,6 +132,7 @@ function bindEvents() {
     touchY = point.clientY;
   }, { passive: false });
   window.addEventListener("resize", () => {
+    if (!document.body.classList.contains("scent-page")) return;
     if (isVerticalScent()) {
       window.location.reload();
       return;
@@ -114,7 +143,7 @@ function bindEvents() {
 }
 
 function syncVerticalScent() {
-  if (!isVerticalScent()) return;
+  if (!document.body.classList.contains("scent-page") || !isVerticalScent()) return;
   document.body.classList.add("is-scent-vertical", "is-panel-open");
   document.body.classList.remove("is-panel-full");
   const flow = document.getElementById("scent-flow");
@@ -138,12 +167,14 @@ function syncVerticalScent() {
 }
 
 function onWheel(event) {
+  if (!document.body.classList.contains("scent-page")) return;
   event.preventDefault();
   const delta = Math.abs(event.deltaX) > Math.abs(event.deltaY) ? event.deltaX : event.deltaY;
   state.target = clamp(state.target + delta, 0, state.max);
 }
 
 function onKey(event) {
+  if (!document.body.classList.contains("scent-page")) return;
   const step = viewport() * 0.18;
   if (event.key === "ArrowRight" || event.key === "ArrowDown") {
     event.preventDefault();
@@ -165,6 +196,10 @@ function measure() {
 }
 
 function tick() {
+  if (!document.body.classList.contains("scent-page")) {
+    state.raf = 0;
+    return;
+  }
   state.current += (state.target - state.current) * LERP;
   if (Math.abs(state.target - state.current) < 0.15) state.current = state.target;
   applyScroll(state.current);
@@ -172,7 +207,7 @@ function tick() {
 }
 
 function applyScroll(scroll) {
-  const stage = document.getElementById("main");
+  const stage = document.getElementById("scent-stage");
   if (stage && (stage.scrollLeft || stage.scrollTop)) {
     stage.scrollLeft = 0;
     stage.scrollTop = 0;
@@ -411,7 +446,7 @@ function render() {
   document.getElementById("skip-link").textContent = ui("skip");
   renderBrand(site);
   document.getElementById("menu-toggle").setAttribute("aria-label", ui("menu"));
-  document.getElementById("banner-hint").textContent = ui("scroll");
+  document.getElementById("scent-banner-hint").textContent = ui("scroll");
   document.getElementById("scent-info").textContent = ui("infoLabel") || "Info";
   document.getElementById("info-close").textContent = ui("close");
   document.getElementById("info-panel-copy").innerHTML = `
@@ -479,7 +514,8 @@ function render() {
     link.addEventListener("click", (event) => {
       if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
-      window.location.href = link.href;
+      if (window.JoyRoute) window.JoyRoute.openIndex();
+      else window.location.href = link.href;
     });
   });
   bindProductActions();
@@ -550,6 +586,14 @@ window.addEventListener("touchstart", () => {
   playScentVideo(document.getElementById("banner-video"));
 }, { passive: true, once: true });
 
-loadScent().catch((error) => {
-  document.body.insertAdjacentHTML("afterbegin", `<p style="padding:24px;">${error.message}</p>`);
-});
+window.JoyScentPage = {
+  open: loadScent,
+  close: closeScent,
+};
+
+if (!document.getElementById("scent-list")) {
+  loadScent().catch((error) => {
+    document.body.insertAdjacentHTML("afterbegin", `<p style="padding:24px;">${error.message}</p>`);
+  });
+}
+})();

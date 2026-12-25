@@ -39,18 +39,19 @@
       <div class="menu-contact" id="menu-contact" hidden></div>
     </div>
 
+    <div class="site-banner banner-media" id="site-banner" aria-hidden="true">
+      <video class="banner-video" id="banner-video" autoplay muted loop playsinline webkit-playsinline preload="metadata" poster="assets/video/index-loop-poster.jpg">
+        <source src="assets/video/index-loop.mp4" type="video/mp4" />
+      </video>
+      <canvas id="banner-distort" aria-hidden="true"></canvas>
+      <!-- Image banner stays in place. Set hero.backgroundMode to "images" in data/site.json to show it again. -->
+      <div class="banner-layer is-visible" id="banner-layer-a"></div>
+      <div class="banner-layer" id="banner-layer-b"></div>
+      <div class="banner-veil"></div>
+    </div>
+
     <main id="main">
       <section class="banner" id="top">
-        <div class="banner-media" aria-hidden="true">
-          <video class="banner-video" id="banner-video" autoplay muted loop playsinline webkit-playsinline preload="metadata" poster="assets/video/index-loop-poster.jpg">
-            <source src="assets/video/index-loop.mp4" type="video/mp4" />
-          </video>
-          <canvas id="banner-distort" aria-hidden="true"></canvas>
-          <!-- Image banner stays in place. Set hero.backgroundMode to "images" in data/site.json to show it again. -->
-          <div class="banner-layer is-visible" id="banner-layer-a"></div>
-          <div class="banner-layer" id="banner-layer-b"></div>
-          <div class="banner-veil"></div>
-        </div>
         <ul class="scent-list" id="scent-list"></ul>
         <footer class="index-footer">
           <p class="banner-hint" id="banner-hint"></p>
@@ -60,6 +61,26 @@
         </footer>
       </section>
     </main>
+
+    <main id="scent-stage" class="scent-stage" hidden>
+      <div class="scent-hero-copy" id="hero-copy"></div>
+      <aside class="scent-gray-panel" id="gray-panel">
+        <div class="gray-panel-copy" id="gray-copy"></div>
+      </aside>
+      <div class="scent-flow" id="scent-flow"></div>
+    </main>
+
+    <footer class="scent-footer" id="scent-footer" hidden>
+      <p class="banner-hint scent-scroll-hint" id="scent-banner-hint"></p>
+      <div class="scent-progress" aria-hidden="true">
+        <span class="scent-progress-fill" id="scroll-progress"></span>
+      </div>
+      <button class="scent-info" id="scent-info" type="button">INFO</button>
+    </footer>
+    <aside class="scent-info-panel" id="info-panel" hidden>
+      <button class="scent-info-close" id="info-close" type="button"></button>
+      <div id="info-panel-copy"></div>
+    </aside>
 
     <div class="cursor-container" aria-hidden="true">
       <div class="cursor" id="site-cursor">
@@ -73,5 +94,7 @@
     <script src="js/chrome.js" defer></script>
     <script src="js/banner-distort.js" defer></script>
     <script src="js/app.js" defer></script>
+    <script src="js/scent.js" defer></script>
+    <script src="js/route.js" defer></script>
   </body>
 </html>

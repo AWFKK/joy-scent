@@ -14,9 +14,6 @@ const state = {
   },
 };
 
-const PYRAMID_FLORAL_NOTES = new Set(["gul", "yasemin", "zambak", "iris", "sakayik", "papatya", "beyaz-cicek", "lavanta"]);
-const PYRAMID_WOODY_NOTES = new Set(["sandal", "sedir", "paculi", "amber", "duman", "kahve", "vanilya", "yosun", "misk", "beyaz-misk", "cam"]);
-
 function t(value) {
   return chromeT(value, state.lang);
 }
@@ -104,10 +101,13 @@ function pyramidScents() {
   );
 }
 
-function pyramidNoteImage(key) {
-  if (PYRAMID_FLORAL_NOTES.has(key)) return assetUrl("assets/images/pyramids/bg-vip.jpg");
-  if (PYRAMID_WOODY_NOTES.has(key)) return assetUrl("assets/images/pyramids/bg-premium.jpg");
-  return assetUrl("assets/images/pyramids/bg-regular.jpg");
+function pyramidNoteImage(key, band) {
+  const suffix = band ? "-b" : "";
+  return assetUrl(`assets/images/pyramids/notes/${key}${suffix}.jpg`);
+}
+
+function pyramidImageAlt(layer) {
+  return t(layer.imageNote || layer.lead);
 }
 
 function pyramidNoteLine(layer) {
@@ -115,6 +115,9 @@ function pyramidNoteLine(layer) {
 }
 
 function pyramidLead(scent) {
+  if (Array.isArray(scent.listNotes) && scent.listNotes.length) {
+    return scent.listNotes.map((note) => t(note)).join(" · ");
+  }
   return ["top", "heart", "base"].map((key) => t(scent.layers[key].lead)).join(" · ");
 }
 
@@ -239,6 +242,7 @@ function renderPyramidList() {
     <section class="pyramid-hero">
       <h1>${pyramidLabel(t(data.title))}</h1>
       <p>${t(data.intro)}</p>
+      <a class="finder-entry" href="${siteUrl("finder.html")}">${state.lang === "en" ? "Find a scent in three questions" : "Üç soruyla koku bulun"}</a>
       <div class="pyramid-bands">${bands}</div>
     </section>
     ${sections}
@@ -256,7 +260,7 @@ function renderPyramidDetail(entry, prev, next) {
     const data = scent.layers[layer.key];
     return `
       <button type="button" class="pyramid-band pyramid-note-band pyramid-note-${layer.key}" data-layer="${layer.index}">
-        <img src="${pyramidNoteImage(data.image)}" alt="" loading="lazy" decoding="async" style="filter:${pyramidFilter()}">
+        <img src="${pyramidNoteImage(data.image, true)}" alt="" loading="lazy" decoding="async" style="filter:${pyramidFilter()}">
         <span class="pyramid-band-veil is-strong" aria-hidden="true"></span>
         <span class="pyramid-band-count">${pyramidCopy(layer.key)}</span>
         <span class="pyramid-band-line">${pyramidNoteLine(data)}</span>
@@ -269,7 +273,7 @@ function renderPyramidDetail(entry, prev, next) {
     const bars = layer.bars.map((on, i) => `<span class="${on ? "is-on" : ""}" style="width:${16 + i * 16}px"></span>`).join("");
     return `
       <section class="pyramid-scene" data-layer="${layer.key}">
-        <img class="pyramid-scene-pic" src="${pyramidNoteImage(data.image)}" alt="${t(data.lead)}" loading="lazy" decoding="async" style="filter:${pyramidFilter()}">
+        <img class="pyramid-scene-pic" src="${pyramidNoteImage(data.image)}" alt="${pyramidImageAlt(data)}" loading="lazy" decoding="async" style="filter:${pyramidFilter()}">
         <div class="pyramid-scene-veil" aria-hidden="true"></div>
         <div class="pyramid-scene-copy">
           <div class="pyramid-scene-kicker">
@@ -373,6 +377,10 @@ function sectorFilter() {
   return "grayscale(0.35) saturate(0.8) sepia(0.08) brightness(0.85) contrast(0.97)";
 }
 
+function sectorZoneFilter() {
+  return "grayscale(0.35) saturate(0.8) sepia(0.08) brightness(1.1) contrast(0.97)";
+}
+
 function setSectorHash(id) {
   const next = `${location.pathname}${location.search}${id ? `#${id}` : ""}`;
   history.replaceState(null, "", next);
@@ -465,6 +473,7 @@ function renderSectorList() {
       <h2>${sectorEscape(t(copy.askTitle))}</h2>
       <p>${sectorEscape(t(copy.askBody))}</p>
       <a class="sector-cta" href="${siteUrl("checkout.html")}">${sectorEscape(t(copy.cta))}</a>
+      <a class="finder-entry" href="${siteUrl("finder.html")}">${state.lang === "en" ? "Find a scent in three questions" : "Üç soruyla koku bulun"}</a>
     </section>
   `;
 }
@@ -535,7 +544,7 @@ function renderSectorDetail(item, prev, next) {
       <div class="sector-zones">
         ${item.zones.map((zone) => `
           <article class="sector-zone">
-            <img src="${assetUrl(zone.image)}" alt="" loading="lazy" decoding="async" style="filter:${sectorFilter()}">
+            <img src="${assetUrl(zone.image)}" alt="${sectorEscape(t(zone.imageAlt))}" loading="lazy" decoding="async" style="filter:${sectorZoneFilter()};object-position:${sectorEscape(zone.imagePos || "50% 50%")}">
             <div class="sector-zone-veil" aria-hidden="true"></div>
             <div>
               <h3>${sectorEscape(t(zone.area))}</h3>
@@ -553,6 +562,7 @@ function renderSectorDetail(item, prev, next) {
       <h2>${sectorEscape(sectorCopy("listen"))}</h2>
       <p>${sectorEscape(sectorCopy("listenBody"))}</p>
       <a class="sector-cta" href="${siteUrl("checkout.html")}">${sectorEscape(sectorCopy("cta"))}</a>
+      <a class="finder-entry" href="${siteUrl("finder.html")}">${state.lang === "en" ? "Find a scent in three questions" : "Üç soruyla koku bulun"}</a>
     </section>
     <nav class="sector-near" aria-label="${sectorEscape(sectorCopy("other"))}">
       ${sectorTile(prev, { near: true, dir: sectorCopy("prev") })}

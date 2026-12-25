@@ -478,6 +478,8 @@ class Handler(BaseHTTPRequestHandler):
             path = "/sectors.html"
         if path in {"/story", "/story/", "/hikaye", "/hikaye/"}:
             path = "/story.html"
+        if path in {"/finder", "/finder/", "/koku-bulucu", "/koku-bulucu/"}:
+            path = "/finder.html"
         relative = path.lstrip("/")
         target = (ROOT / relative).resolve()
         if ROOT not in target.parents and target != ROOT:

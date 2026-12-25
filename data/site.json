@@ -986,10 +986,10 @@
           "tr": "Otel",
           "en": "Hotel"
         },
-        "image": "assets/images/flow/white-tea-hero.jpg",
+        "image": "assets/images/sectors/otel.jpg",
         "imageAlt": {
           "tr": "Tarihi bir otel lobisinde yanan avizeler",
-          "en": "Hotel"
+          "en": "Chandeliers lit in a historic hotel lobby"
         },
         "feel": {
           "tr": "Misafiriniz oda numarasını unutur. Lobinin kokusunu unutmaz.",
@@ -1061,7 +1061,13 @@
             },
             "scent": "LIKE A DREAM",
             "scentSlug": "like-a-dream",
-            "image": "assets/images/flow/white-tea-space.jpg"
+            "image": "assets/images/sectors/alan-otel-lobi.jpg",
+            "imageAlt": {
+              "tr": "Lambalı, siyah mermer otel resepsiyonu",
+              "en": "A black-marble hotel reception lit by lamps"
+            },
+            "imagePos": "58% 50%",
+            "series": "regular"
           },
           {
             "area": {
@@ -1078,7 +1084,13 @@
             },
             "scent": "VIP 11",
             "scentSlug": "vip-11",
-            "image": "assets/images/flow/jasmine-hero.jpg"
+            "image": "assets/images/sectors/alan-otel-koridor-oda.jpg",
+            "imageAlt": {
+              "tr": "Duvar lambalarıyla aydınlanan otel koridoru",
+              "en": "A hotel corridor lit by wall lamps"
+            },
+            "imagePos": "50% 50%",
+            "series": "vip"
           },
           {
             "area": {
@@ -1095,7 +1107,13 @@
             },
             "scent": "CO-SO",
             "scentSlug": "co-so",
-            "image": "assets/images/flow/amber-space.jpg"
+            "image": "assets/images/sectors/alan-otel-lounge.jpg",
+            "imageAlt": {
+              "tr": "Loş ışıkta koltuklu otel lounge alanı",
+              "en": "A hotel lounge with seating in low light"
+            },
+            "imagePos": "50% 50%",
+            "series": "premium"
           }
         ]
       },
@@ -1105,10 +1123,10 @@
           "tr": "Mağaza",
           "en": "Store"
         },
-        "image": "assets/images/flow/cedar-hero.jpg",
+        "image": "assets/images/sectors/magaza.jpg",
         "imageAlt": {
           "tr": "Ahşap duvarlı butik mağazada askıdaki kıyafetler",
-          "en": "Store"
+          "en": "Clothes hanging in a wood-walled boutique"
         },
         "feel": {
           "tr": "Vitrin durdurur. Koku içeri alır.",
@@ -1192,7 +1210,13 @@
             },
             "scent": "KRC-FRC",
             "scentSlug": "krc-frc",
-            "image": "assets/images/flow/cedar-space.jpg"
+            "image": "assets/images/sectors/alan-magaza-giris.jpg",
+            "imageAlt": {
+              "tr": "Akşam ışığında mağaza vitrini",
+              "en": "A shop window in evening light"
+            },
+            "imagePos": "30% 50%",
+            "series": "premium"
           },
           {
             "area": {
@@ -1209,7 +1233,13 @@
             },
             "scent": "VIP 1",
             "scentSlug": "vip-1",
-            "image": "assets/images/flow/bergamot-space.jpg"
+            "image": "assets/images/sectors/alan-magaza-satis-alani.jpg",
+            "imageAlt": {
+              "tr": "Askılarda kıyafetler ve aynalı satış alanı",
+              "en": "Clothes on rails and a mirrored sales floor"
+            },
+            "imagePos": "50% 50%",
+            "series": "vip"
           },
           {
             "area": {
@@ -1226,7 +1256,13 @@
             },
             "scent": "HDM-WLY",
             "scentSlug": "hdm-wly",
-            "image": "assets/images/flow/lavender-space.jpg"
+            "image": "assets/images/sectors/alan-magaza-kabin-kasa.jpg",
+            "imageAlt": {
+              "tr": "Perdeli deneme kabini ve askıdaki ceketler",
+              "en": "A curtained fitting room and hanging jackets"
+            },
+            "imagePos": "66% 50%",
+            "series": "premium"
           }
         ]
       },
@@ -1236,10 +1272,10 @@
           "tr": "Restoran ve kafe",
           "en": "Restaurant and cafe"
         },
-        "image": "assets/images/flow/bergamot-hero.jpg",
+        "image": "assets/images/sectors/restoran.jpg",
         "imageAlt": {
           "tr": "Loş ışıkta hazırlanmış uzun bir restoran masası",
-          "en": "Restaurant and cafe"
+          "en": "A long restaurant table set in low light"
         },
         "feel": {
           "tr": "İyi bir akşam, ilk tabaktan önce başlar.",
@@ -1355,7 +1391,13 @@
             },
             "scent": "VIP 12",
             "scentSlug": "vip-12",
-            "image": "assets/images/flow/green-tea-space.jpg"
+            "image": "assets/images/sectors/alan-restoran-karsilama.jpg",
+            "imageAlt": {
+              "tr": "Girişte ahşap karşılama bankosu",
+              "en": "A wooden welcome desk at the entrance"
+            },
+            "imagePos": "10% 50%",
+            "series": "vip"
           },
           {
             "area": {
@@ -1372,7 +1414,13 @@
             },
             "scent": "RICH MAN",
             "scentSlug": "rich-man",
-            "image": "assets/images/flow/citrus-space.jpg"
+            "image": "assets/images/sectors/alan-restoran-salon.jpg",
+            "imageAlt": {
+              "tr": "Loş ışıkta kurulu restoran masaları",
+              "en": "Restaurant tables set in low light"
+            },
+            "imagePos": "45% 50%",
+            "series": "premium"
           },
           {
             "area": {
@@ -1389,7 +1437,13 @@
             },
             "scent": "ODORIFEROUS",
             "scentSlug": "odoriferous",
-            "image": "assets/images/flow/vetiver-space.jpg"
+            "image": "assets/images/sectors/alan-restoran-kahve-bar.jpg",
+            "imageAlt": {
+              "tr": "Bar tezgâhında espresso makinesi",
+              "en": "An espresso machine on the bar counter"
+            },
+            "imagePos": "14% 50%",
+            "series": "regular"
           }
         ]
       },
@@ -1399,10 +1453,10 @@
           "tr": "Spa ve wellness",
           "en": "Spa and wellness"
         },
-        "image": "assets/images/flow/lavender-hero.jpg",
+        "image": "assets/images/sectors/spa.jpg",
         "imageAlt": {
           "tr": "Loş ışıklı ahşap saunada sıcak taşlar",
-          "en": "Spa and wellness"
+          "en": "Hot stones in a dim wooden sauna"
         },
         "feel": {
           "tr": "Beden, kapıdan girdiği anda dinlenmeye başlar.",
@@ -1487,7 +1541,13 @@
             },
             "scent": "FOXY",
             "scentSlug": "foxy",
-            "image": "assets/images/flow/white-tea-space.jpg"
+            "image": "assets/images/sectors/alan-spa-karsilama.jpg",
+            "imageAlt": {
+              "tr": "Deri koltuklu, ahşap duvarlı spa karşılama alanı",
+              "en": "A spa welcome area with leather chairs and wood walls"
+            },
+            "imagePos": "78% 50%",
+            "series": "regular"
           },
           {
             "area": {
@@ -1504,7 +1564,13 @@
             },
             "scent": "VIP 3",
             "scentSlug": "vip-3",
-            "image": "assets/images/flow/jasmine-hero.jpg"
+            "image": "assets/images/sectors/alan-spa-bakim-odasi.jpg",
+            "imageAlt": {
+              "tr": "Bahçeye bakan masaj yatağı",
+              "en": "A massage bed facing the garden"
+            },
+            "imagePos": "54% 50%",
+            "series": "vip"
           },
           {
             "area": {
@@ -1521,7 +1587,13 @@
             },
             "scent": "CRISIA",
             "scentSlug": "crisia",
-            "image": "assets/images/flow/amber-space.jpg"
+            "image": "assets/images/sectors/alan-spa-dinlenme-alani.jpg",
+            "imageAlt": {
+              "tr": "Sıcak ışıkta şezlonglu dinlenme alanı",
+              "en": "A rest area with loungers in warm light"
+            },
+            "imagePos": "50% 50%",
+            "series": "premium"
           }
         ]
       },
@@ -1531,10 +1603,10 @@
           "tr": "Klinik ve sağlık",
           "en": "Clinic and healthcare"
         },
-        "image": "assets/images/flow/white-tea-space.jpg",
+        "image": "assets/images/sectors/klinik.jpg",
         "imageAlt": {
           "tr": "Sıcak ışıklı klinik koridorunda çerçeveli resimler",
-          "en": "Clinic and healthcare"
+          "en": "Framed pictures in a warmly lit clinic corridor"
         },
         "feel": {
           "tr": "Bekleme salonu, güvenin başladığı yerdir.",
@@ -1597,7 +1669,13 @@
             },
             "scent": "SIESTA TIME",
             "scentSlug": "siesta-time",
-            "image": "assets/images/flow/cedar-space.jpg"
+            "image": "assets/images/sectors/alan-klinik-resepsiyon.jpg",
+            "imageAlt": {
+              "tr": "Ahşap duvarlı klinik resepsiyonu",
+              "en": "A clinic reception with wood-panelled walls"
+            },
+            "imagePos": "75% 50%",
+            "series": "regular"
           },
           {
             "area": {
@@ -1614,7 +1692,13 @@
             },
             "scent": "VIP 4",
             "scentSlug": "vip-4",
-            "image": "assets/images/flow/bergamot-space.jpg"
+            "image": "assets/images/sectors/alan-klinik-bekleme-salonu.jpg",
+            "imageAlt": {
+              "tr": "Kanepeli klinik bekleme salonu",
+              "en": "A clinic waiting room with sofas"
+            },
+            "imagePos": "50% 50%",
+            "series": "vip"
           },
           {
             "area": {
@@ -1631,7 +1715,13 @@
             },
             "scent": "VIP 10",
             "scentSlug": "vip-10",
-            "image": "assets/images/flow/lavender-space.jpg"
+            "image": "assets/images/sectors/alan-klinik-koridor.jpg",
+            "imageAlt": {
+              "tr": "Oturma yerleri olan aydınlık klinik koridoru",
+              "en": "A bright clinic corridor with seating"
+            },
+            "imagePos": "8% 50%",
+            "series": "vip"
           }
         ]
       },
@@ -1641,10 +1731,10 @@
           "tr": "Ofis ve plaza",
           "en": "Office and plaza"
         },
-        "image": "assets/images/flow/green-tea-hero.jpg",
+        "image": "assets/images/sectors/ofis.jpg",
         "imageAlt": {
           "tr": "Gece ışığında koltuklu bir plaza lobisi",
-          "en": "Office and plaza"
+          "en": "A plaza lobby with seating in night light"
         },
         "feel": {
           "tr": "Şirketinizin karakteri, toplantı odasından önce lobide hissedilir.",
@@ -1718,7 +1808,13 @@
             },
             "scent": "ROUTE 66",
             "scentSlug": "route-66",
-            "image": "assets/images/flow/green-tea-space.jpg"
+            "image": "assets/images/sectors/alan-ofis-giris-lobisi.jpg",
+            "imageAlt": {
+              "tr": "Ahşap panelli ofis lobisi ve danışma bankosu",
+              "en": "A wood-panelled office lobby and reception desk"
+            },
+            "imagePos": "50% 50%",
+            "series": "premium"
           },
           {
             "area": {
@@ -1735,7 +1831,13 @@
             },
             "scent": "HB-PASS",
             "scentSlug": "hb-pass",
-            "image": "assets/images/flow/citrus-space.jpg"
+            "image": "assets/images/sectors/alan-ofis-calisma-alani.jpg",
+            "imageAlt": {
+              "tr": "Bitkilerle ayrılmış açık ofis",
+              "en": "An open office divided by plants"
+            },
+            "imagePos": "50% 50%",
+            "series": "premium"
           },
           {
             "area": {
@@ -1752,7 +1854,13 @@
             },
             "scent": "FOREST EDGE",
             "scentSlug": "forest-edge",
-            "image": "assets/images/flow/vetiver-space.jpg"
+            "image": "assets/images/sectors/alan-ofis-toplanti-odasi.jpg",
+            "imageAlt": {
+              "tr": "Uzun masalı toplantı odası",
+              "en": "A meeting room with a long table"
+            },
+            "imagePos": "50% 50%",
+            "series": "premium"
           }
         ]
       },
@@ -1762,10 +1870,10 @@
           "tr": "Spor kulübü",
           "en": "Sports club"
         },
-        "image": "assets/images/flow/citrus-hero.jpg",
+        "image": "assets/images/sectors/spor.jpg",
         "imageAlt": {
           "tr": "Koyu duvarlı salonda halter ve ağırlık rafları",
-          "en": "Sports club"
+          "en": "Barbells and weight racks in a dark-walled gym"
         },
         "feel": {
           "tr": "Enerji, ilk tekrardan önce havada hissedilir.",
@@ -1850,7 +1958,13 @@
             },
             "scent": "HB-PASS",
             "scentSlug": "hb-pass",
-            "image": "assets/images/flow/white-tea-space.jpg"
+            "image": "assets/images/sectors/alan-spor-resepsiyon.jpg",
+            "imageAlt": {
+              "tr": "Spor salonunda ahşap resepsiyon bankosu",
+              "en": "A wooden reception desk in a gym"
+            },
+            "imagePos": "92% 50%",
+            "series": "premium"
           },
           {
             "area": {
@@ -1867,7 +1981,13 @@
             },
             "scent": "FRZ WTR",
             "scentSlug": "frz-wtr",
-            "image": "assets/images/flow/jasmine-hero.jpg"
+            "image": "assets/images/sectors/alan-spor-antrenman-alani.jpg",
+            "imageAlt": {
+              "tr": "Loş ışıkta spor aletleri",
+              "en": "Gym equipment in low light"
+            },
+            "imagePos": "50% 50%",
+            "series": "premium"
           },
           {
             "area": {
@@ -1884,7 +2004,13 @@
             },
             "scent": "OCEAN BREEZE",
             "scentSlug": "ocean-breeze",
-            "image": "assets/images/flow/amber-space.jpg"
+            "image": "assets/images/sectors/alan-spor-soyunma-odasi.jpg",
+            "imageAlt": {
+              "tr": "Dolaplar önünde ahşap soyunma odası bankı",
+              "en": "A wooden changing-room bench in front of lockers"
+            },
+            "imagePos": "50% 50%",
+            "series": "regular"
           }
         ]
       },
@@ -1894,10 +2020,10 @@
           "tr": "Bar ve gece kulübü",
           "en": "Bar and nightclub"
         },
-        "image": "assets/images/flow/vetiver-hero.jpg",
+        "image": "assets/images/sectors/bar.jpg",
         "imageAlt": {
           "tr": "Aydınlatılmış ahşap bar tezgâhı ve tabureler",
-          "en": "Bar and nightclub"
+          "en": "A lit wooden bar counter and stools"
         },
         "feel": {
           "tr": "Gecenin bir ritmi var. Bir de kokusu olmalı.",
@@ -1982,7 +2108,13 @@
             },
             "scent": "VIP 6",
             "scentSlug": "vip-6",
-            "image": "assets/images/flow/cedar-space.jpg"
+            "image": "assets/images/sectors/alan-bar-giris.jpg",
+            "imageAlt": {
+              "tr": "Kapıdan görünen, şişelerle aydınlanan bar",
+              "en": "A bar seen from the door, lit by bottles"
+            },
+            "imagePos": "50% 50%",
+            "series": "vip"
           },
           {
             "area": {
@@ -1999,7 +2131,13 @@
             },
             "scent": "FRZ WTR",
             "scentSlug": "frz-wtr",
-            "image": "assets/images/flow/bergamot-space.jpg"
+            "image": "assets/images/sectors/alan-bar-ana-salon.jpg",
+            "imageAlt": {
+              "tr": "Kalabalık dans pisti ve DJ",
+              "en": "A crowded dance floor and DJ"
+            },
+            "imagePos": "50% 50%",
+            "series": "premium"
           },
           {
             "area": {
@@ -2016,7 +2154,13 @@
             },
             "scent": "HDM-WLY",
             "scentSlug": "hdm-wly",
-            "image": "assets/images/flow/lavender-space.jpg"
+            "image": "assets/images/sectors/alan-bar-loca.jpg",
+            "imageAlt": {
+              "tr": "Deri oturma gruplu loca",
+              "en": "A booth with leather seating"
+            },
+            "imagePos": "50% 50%",
+            "series": "premium"
           }
         ]
       },
@@ -2026,10 +2170,10 @@
           "tr": "Rezidans ve satış ofisi",
           "en": "Residence and sales office"
         },
-        "image": "assets/images/flow/amber-hero.jpg",
+        "image": "assets/images/sectors/rezidans.jpg",
         "imageAlt": {
           "tr": "Şehir manzaralı pencere önünde yemek masası ve lambalar",
-          "en": "Residence and sales office"
+          "en": "A dining table and lamps before a city-view window"
         },
         "feel": {
           "tr": "Bir daireyi gezerler. Bir yuvayı hissederler.",
@@ -2114,7 +2258,13 @@
             },
             "scent": "VIP 5",
             "scentSlug": "vip-5",
-            "image": "assets/images/flow/green-tea-space.jpg"
+            "image": "assets/images/sectors/alan-rezidans-bina-girisi.jpg",
+            "imageAlt": {
+              "tr": "Geniş camlı rezidans lobisi",
+              "en": "A residence lobby with wide glass walls"
+            },
+            "imagePos": "15% 50%",
+            "series": "vip"
           },
           {
             "area": {
@@ -2131,7 +2281,13 @@
             },
             "scent": "LCST",
             "scentSlug": "lcst",
-            "image": "assets/images/flow/citrus-space.jpg"
+            "image": "assets/images/sectors/alan-rezidans-ornek-daire.jpg",
+            "imageAlt": {
+              "tr": "Açık renk kanepeli örnek daire salonu",
+              "en": "A show-flat living room with a pale sofa"
+            },
+            "imagePos": "50% 50%",
+            "series": "premium"
           },
           {
             "area": {
@@ -2148,7 +2304,13 @@
             },
             "scent": "FIG BREEZE",
             "scentSlug": "fig-breeze",
-            "image": "assets/images/flow/vetiver-space.jpg"
+            "image": "assets/images/sectors/alan-rezidans-satis-ofisi.jpg",
+            "imageAlt": {
+              "tr": "Mimari bina maketi",
+              "en": "An architectural model of a building"
+            },
+            "imagePos": "46% 50%",
+            "series": "premium"
           }
         ]
       }
@@ -2231,16 +2393,16 @@
     },
     "images": {
       "premium": {
-        "band": "assets/images/pyramids/band-premium.jpg",
-        "background": "assets/images/pyramids/bg-premium.jpg"
+        "band": "assets/images/pyramids/notes/co-so-alt-b.jpg",
+        "background": "assets/images/pyramids/notes/co-so-alt.jpg"
       },
       "vip": {
-        "band": "assets/images/pyramids/band-vip.jpg",
-        "background": "assets/images/pyramids/bg-vip.jpg"
+        "band": "assets/images/pyramids/notes/co-so-kalp-b.jpg",
+        "background": "assets/images/pyramids/notes/co-so-kalp.jpg"
       },
       "regular": {
-        "band": "assets/images/pyramids/band-regular.jpg",
-        "background": "assets/images/pyramids/bg-regular.jpg"
+        "band": "assets/images/pyramids/notes/frz-wtr-ust-b.jpg",
+        "background": "assets/images/pyramids/notes/frz-wtr-ust.jpg"
       }
     },
     "series": [
@@ -2261,7 +2423,7 @@
             },
             "layers": {
               "top": {
-                "image": "portakal",
+                "image": "co-so-ust",
                 "lead": {
                   "tr": "Portakal",
                   "en": "Orange"
@@ -2275,10 +2437,14 @@
                     "tr": "Kimyon",
                     "en": "Cumin"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Portakal",
+                  "en": "Orange"
+                }
               },
               "heart": {
-                "image": "gul",
+                "image": "co-so-kalp",
                 "lead": {
                   "tr": "Gül",
                   "en": "Rose"
@@ -2296,10 +2462,14 @@
                     "tr": "Karanfil",
                     "en": "Carnation"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Gül",
+                  "en": "Rose"
+                }
               },
               "base": {
-                "image": "sandal",
+                "image": "co-so-alt",
                 "lead": {
                   "tr": "Sandal Ağacı",
                   "en": "Sandalwood"
@@ -2325,9 +2495,27 @@
                     "tr": "Vanilya",
                     "en": "Vanilla"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Sandal Ağacı",
+                  "en": "Sandalwood"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Portakal",
+                "en": "Orange"
+              },
+              {
+                "tr": "Gül",
+                "en": "Rose"
+              },
+              {
+                "tr": "Sandal Ağacı",
+                "en": "Sandalwood"
+              }
+            ]
           },
           {
             "id": "krc-frc",
@@ -2342,7 +2530,7 @@
             },
             "layers": {
               "top": {
-                "image": "greyfurt",
+                "image": "krc-frc-ust",
                 "lead": {
                   "tr": "Greyfurt",
                   "en": "Grapefruit"
@@ -2356,10 +2544,14 @@
                     "tr": "Greyfurt",
                     "en": "Grapefruit"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Greyfurt",
+                  "en": "Grapefruit"
+                }
               },
               "heart": {
-                "image": "zambak",
+                "image": "krc-frc-kalp",
                 "lead": {
                   "tr": "Zambak",
                   "en": "Lily"
@@ -2385,10 +2577,14 @@
                     "tr": "Pudralı Notalar",
                     "en": "Powdery Notes"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Zambak",
+                  "en": "Lily"
+                }
               },
               "base": {
-                "image": "beyaz-misk",
+                "image": "krc-frc-alt",
                 "lead": {
                   "tr": "Beyaz Misk",
                   "en": "White Musk"
@@ -2402,9 +2598,27 @@
                     "tr": "Beyaz Misk",
                     "en": "White Musk"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Beyaz Misk",
+                  "en": "White Musk"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Greyfurt",
+                "en": "Grapefruit"
+              },
+              {
+                "tr": "Zambak",
+                "en": "Lily"
+              },
+              {
+                "tr": "Beyaz Misk",
+                "en": "White Musk"
+              }
+            ]
           },
           {
             "id": "gummy",
@@ -2419,7 +2633,7 @@
             },
             "layers": {
               "top": {
-                "image": "kirmizi-meyve",
+                "image": "gummy-ust",
                 "lead": {
                   "tr": "Kırmızı Meyveler",
                   "en": "Red Berries"
@@ -2437,10 +2651,14 @@
                     "tr": "Kırmızı Meyveler",
                     "en": "Red Fruits"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Kırmızı Meyveler",
+                  "en": "Red Fruits"
+                }
               },
               "heart": {
-                "image": "cilek",
+                "image": "gummy-kalp",
                 "lead": {
                   "tr": "Çilek",
                   "en": "Strawberry"
@@ -2458,10 +2676,14 @@
                     "tr": "Meyve Karışımı",
                     "en": "Fruit Blend"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Muz",
+                  "en": "Banana"
+                }
               },
               "base": {
-                "image": "misk",
+                "image": "gummy-alt",
                 "lead": {
                   "tr": "Meyvemsi Misk",
                   "en": "Fruity Musk"
@@ -2475,9 +2697,27 @@
                     "tr": "Meyvemsi Misk",
                     "en": "Fruity Musk"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Tatlı Notalar",
+                  "en": "Sweet Notes"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Kırmızı Meyveler",
+                "en": "Red Fruits"
+              },
+              {
+                "tr": "Çilek",
+                "en": "Strawberry"
+              },
+              {
+                "tr": "Meyvemsi Misk",
+                "en": "Fruity Musk"
+              }
+            ]
           },
           {
             "id": "crisia",
@@ -2492,7 +2732,7 @@
             },
             "layers": {
               "top": {
-                "image": "elma",
+                "image": "crisia-ust",
                 "lead": {
                   "tr": "Elma",
                   "en": "Apple"
@@ -2506,10 +2746,14 @@
                     "tr": "Elma",
                     "en": "Apple"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Elma",
+                  "en": "Apple"
+                }
               },
               "heart": {
-                "image": "yasemin",
+                "image": "crisia-kalp",
                 "lead": {
                   "tr": "Yasemin",
                   "en": "Jasmine"
@@ -2527,10 +2771,14 @@
                     "tr": "Müge",
                     "en": "Lily of the Valley"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Müge",
+                  "en": "Lily of the Valley"
+                }
               },
               "base": {
-                "image": "amber",
+                "image": "crisia-alt",
                 "lead": {
                   "tr": "Amber",
                   "en": "Amber"
@@ -2552,9 +2800,27 @@
                     "tr": "Misk",
                     "en": "Musk"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Paçuli",
+                  "en": "Patchouli"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Elma",
+                "en": "Apple"
+              },
+              {
+                "tr": "Yasemin",
+                "en": "Jasmine"
+              },
+              {
+                "tr": "Amber",
+                "en": "Amber"
+              }
+            ]
           },
           {
             "id": "fig-breeze",
@@ -2569,7 +2835,7 @@
             },
             "layers": {
               "top": {
-                "image": "incir",
+                "image": "fig-breeze-ust",
                 "lead": {
                   "tr": "İncir",
                   "en": "Fig"
@@ -2595,10 +2861,14 @@
                     "tr": "Yeşil Notalar",
                     "en": "Green Notes"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "İncir",
+                  "en": "Fig"
+                }
               },
               "heart": {
-                "image": "gul",
+                "image": "fig-breeze-kalp",
                 "lead": {
                   "tr": "Gül",
                   "en": "Rose"
@@ -2616,10 +2886,14 @@
                     "tr": "Gül",
                     "en": "Rose"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Gül",
+                  "en": "Rose"
+                }
               },
               "base": {
-                "image": "sandal",
+                "image": "fig-breeze-alt",
                 "lead": {
                   "tr": "Sandal Ağacı",
                   "en": "Sandalwood"
@@ -2633,9 +2907,27 @@
                     "tr": "Sandal Ağacı",
                     "en": "Sandalwood"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Sandal Ağacı",
+                  "en": "Sandalwood"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "İncir",
+                "en": "Fig"
+              },
+              {
+                "tr": "Gül",
+                "en": "Rose"
+              },
+              {
+                "tr": "Sandal Ağacı",
+                "en": "Sandalwood"
+              }
+            ]
           },
           {
             "id": "forest-edge",
@@ -2650,7 +2942,7 @@
             },
             "layers": {
               "top": {
-                "image": "yesil-yaprak",
+                "image": "forest-edge-ust",
                 "lead": {
                   "tr": "Yeşil Yapraklar",
                   "en": "Green Leaves"
@@ -2660,10 +2952,14 @@
                     "tr": "Yeşil Yapraklar",
                     "en": "Green Leaves"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Yeşil Yapraklar",
+                  "en": "Green Leaves"
+                }
               },
               "heart": {
-                "image": "cam",
+                "image": "forest-edge-kalp",
                 "lead": {
                   "tr": "Çam",
                   "en": "Pine"
@@ -2681,10 +2977,14 @@
                     "tr": "Çam",
                     "en": "Pine"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Çam",
+                  "en": "Pine"
+                }
               },
               "base": {
-                "image": "sedir",
+                "image": "forest-edge-alt",
                 "lead": {
                   "tr": "Sedir Ağacı",
                   "en": "Cedar"
@@ -2706,9 +3006,27 @@
                     "tr": "Vanilya",
                     "en": "Vanilla"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Sedir Ağacı",
+                  "en": "Cedar"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Yeşil Yapraklar",
+                "en": "Green Leaves"
+              },
+              {
+                "tr": "Çam",
+                "en": "Pine"
+              },
+              {
+                "tr": "Sedir Ağacı",
+                "en": "Cedar"
+              }
+            ]
           },
           {
             "id": "frz-wtr",
@@ -2723,7 +3041,7 @@
             },
             "layers": {
               "top": {
-                "image": "deniz",
+                "image": "frz-wtr-ust",
                 "lead": {
                   "tr": "Deniz Notaları",
                   "en": "Marine Notes"
@@ -2745,10 +3063,14 @@
                     "tr": "Deniz Notaları",
                     "en": "Marine Notes"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Deniz Notaları",
+                  "en": "Marine Notes"
+                }
               },
               "heart": {
-                "image": "nane",
+                "image": "frz-wtr-kalp",
                 "lead": {
                   "tr": "Nane",
                   "en": "Mint"
@@ -2770,10 +3092,14 @@
                     "tr": "Yasemin",
                     "en": "Jasmine"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Nane",
+                  "en": "Mint"
+                }
               },
               "base": {
-                "image": "paculi",
+                "image": "frz-wtr-alt",
                 "lead": {
                   "tr": "Paçuli",
                   "en": "Patchouli"
@@ -2795,9 +3121,27 @@
                     "tr": "Tonka Fasulyesi",
                     "en": "Tonka Bean"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Misk",
+                  "en": "Musk"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Deniz Notaları",
+                "en": "Marine Notes"
+              },
+              {
+                "tr": "Nane",
+                "en": "Mint"
+              },
+              {
+                "tr": "Paçuli",
+                "en": "Patchouli"
+              }
+            ]
           },
           {
             "id": "hb-pass",
@@ -2812,7 +3156,7 @@
             },
             "layers": {
               "top": {
-                "image": "limon",
+                "image": "hb-pass-ust",
                 "lead": {
                   "tr": "Limon",
                   "en": "Lemon"
@@ -2830,10 +3174,14 @@
                     "tr": "Greyfurt",
                     "en": "Grapefruit"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Limon",
+                  "en": "Lemon"
+                }
               },
               "heart": {
-                "image": "yasemin",
+                "image": "hb-pass-kalp",
                 "lead": {
                   "tr": "Yasemin",
                   "en": "Jasmine"
@@ -2859,10 +3207,14 @@
                     "tr": "Müge",
                     "en": "Lily of the Valley"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Hibiskus Çiçeği",
+                  "en": "Hibiscus"
+                }
               },
               "base": {
-                "image": "amber",
+                "image": "hb-pass-alt",
                 "lead": {
                   "tr": "Amber",
                   "en": "Amber"
@@ -2876,9 +3228,27 @@
                     "tr": "Misk",
                     "en": "Musk"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Amber",
+                  "en": "Amber"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Limon",
+                "en": "Lemon"
+              },
+              {
+                "tr": "Yasemin",
+                "en": "Jasmine"
+              },
+              {
+                "tr": "Amber",
+                "en": "Amber"
+              }
+            ]
           },
           {
             "id": "swiss",
@@ -2893,7 +3263,7 @@
             },
             "layers": {
               "top": {
-                "image": "elma",
+                "image": "swiss-ust",
                 "lead": {
                   "tr": "Elma",
                   "en": "Apple"
@@ -2911,10 +3281,14 @@
                     "tr": "Limon",
                     "en": "Lemon"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Armut",
+                  "en": "Pear"
+                }
               },
               "heart": {
-                "image": "gul",
+                "image": "swiss-kalp",
                 "lead": {
                   "tr": "Gül",
                   "en": "Rose"
@@ -2932,10 +3306,14 @@
                     "tr": "Müge",
                     "en": "Lily of the Valley"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Yasemin",
+                  "en": "Jasmine"
+                }
               },
               "base": {
-                "image": "paculi",
+                "image": "swiss-alt",
                 "lead": {
                   "tr": "Paçuli",
                   "en": "Patchouli"
@@ -2949,9 +3327,27 @@
                     "tr": "Misk Notaları",
                     "en": "Musk Notes"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Paçuli",
+                  "en": "Patchouli"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Elma",
+                "en": "Apple"
+              },
+              {
+                "tr": "Gül",
+                "en": "Rose"
+              },
+              {
+                "tr": "Paçuli",
+                "en": "Patchouli"
+              }
+            ]
           },
           {
             "id": "rich-man",
@@ -2966,7 +3362,7 @@
             },
             "layers": {
               "top": {
-                "image": "bergamot",
+                "image": "rich-man-ust",
                 "lead": {
                   "tr": "Bergamot",
                   "en": "Bergamot"
@@ -2984,10 +3380,14 @@
                     "tr": "Elma",
                     "en": "Apple"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Mandalina",
+                  "en": "Mandarin"
+                }
               },
               "heart": {
-                "image": "lavanta",
+                "image": "rich-man-kalp",
                 "lead": {
                   "tr": "Lavanta",
                   "en": "Lavender"
@@ -3005,10 +3405,14 @@
                     "tr": "Lavanta",
                     "en": "Lavender"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Biberiye",
+                  "en": "Rosemary"
+                }
               },
               "base": {
-                "image": "yosun",
+                "image": "rich-man-alt",
                 "lead": {
                   "tr": "Yosun Notaları",
                   "en": "Moss Notes"
@@ -3030,9 +3434,27 @@
                     "tr": "Amber",
                     "en": "Amber"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Yosun Notaları",
+                  "en": "Moss Notes"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Bergamot",
+                "en": "Bergamot"
+              },
+              {
+                "tr": "Lavanta",
+                "en": "Lavender"
+              },
+              {
+                "tr": "Yosun Notaları",
+                "en": "Moss Notes"
+              }
+            ]
           },
           {
             "id": "hola-ca",
@@ -3047,7 +3469,7 @@
             },
             "layers": {
               "top": {
-                "image": "ananas",
+                "image": "hola-ca-ust",
                 "lead": {
                   "tr": "Ananas",
                   "en": "Pineapple"
@@ -3073,10 +3495,14 @@
                     "tr": "Ananas",
                     "en": "Pineapple"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Ananas",
+                  "en": "Pineapple"
+                }
               },
               "heart": {
-                "image": "yasemin",
+                "image": "hola-ca-kalp",
                 "lead": {
                   "tr": "Yasemin",
                   "en": "Jasmine"
@@ -3090,10 +3516,14 @@
                     "tr": "Yasemin",
                     "en": "Jasmine"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Gül",
+                  "en": "Rose"
+                }
               },
               "base": {
-                "image": "sedir",
+                "image": "hola-ca-alt",
                 "lead": {
                   "tr": "Sedir Ağacı",
                   "en": "Cedar"
@@ -3111,9 +3541,27 @@
                     "tr": "Misk",
                     "en": "Musk"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Sedir Ağacı",
+                  "en": "Cedar"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Ananas",
+                "en": "Pineapple"
+              },
+              {
+                "tr": "Yasemin",
+                "en": "Jasmine"
+              },
+              {
+                "tr": "Sedir Ağacı",
+                "en": "Cedar"
+              }
+            ]
           },
           {
             "id": "lcst",
@@ -3128,7 +3576,7 @@
             },
             "layers": {
               "top": {
-                "image": "deniz",
+                "image": "lcst-ust",
                 "lead": {
                   "tr": "Deniz Notaları",
                   "en": "Marine Notes"
@@ -3142,10 +3590,14 @@
                     "tr": "Deniz Notaları",
                     "en": "Marine Notes"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Deniz Notaları",
+                  "en": "Marine Notes"
+                }
               },
               "heart": {
-                "image": "seftali",
+                "image": "lcst-kalp",
                 "lead": {
                   "tr": "Şeftali",
                   "en": "Peach"
@@ -3167,10 +3619,14 @@
                     "tr": "İris",
                     "en": "Iris"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Şeftali",
+                  "en": "Peach"
+                }
               },
               "base": {
-                "image": "vanilya",
+                "image": "lcst-alt",
                 "lead": {
                   "tr": "Vanilya",
                   "en": "Vanilla"
@@ -3184,9 +3640,27 @@
                     "tr": "Vanilya",
                     "en": "Vanilla"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Vanilya",
+                  "en": "Vanilla"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Deniz Notaları",
+                "en": "Marine Notes"
+              },
+              {
+                "tr": "Şeftali",
+                "en": "Peach"
+              },
+              {
+                "tr": "Vanilya",
+                "en": "Vanilla"
+              }
+            ]
           },
           {
             "id": "route-66",
@@ -3201,7 +3675,7 @@
             },
             "layers": {
               "top": {
-                "image": "limon",
+                "image": "route-66-ust",
                 "lead": {
                   "tr": "Limon",
                   "en": "Lemon"
@@ -3219,10 +3693,14 @@
                     "tr": "Bergamot",
                     "en": "Bergamot"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Portakal",
+                  "en": "Orange"
+                }
               },
               "heart": {
-                "image": "gul",
+                "image": "route-66-kalp",
                 "lead": {
                   "tr": "Gül",
                   "en": "Rose"
@@ -3244,10 +3722,14 @@
                     "tr": "Bitkisel Notalar",
                     "en": "Herbal Notes"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Bitkisel Notalar",
+                  "en": "Herbal Notes"
+                }
               },
               "base": {
-                "image": "paculi",
+                "image": "route-66-alt",
                 "lead": {
                   "tr": "Paçuli",
                   "en": "Patchouli"
@@ -3273,9 +3755,27 @@
                     "tr": "Vanilya",
                     "en": "Vanilla"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Vetiver",
+                  "en": "Vetiver"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Limon",
+                "en": "Lemon"
+              },
+              {
+                "tr": "Gül",
+                "en": "Rose"
+              },
+              {
+                "tr": "Paçuli",
+                "en": "Patchouli"
+              }
+            ]
           },
           {
             "id": "hdm-wly",
@@ -3290,7 +3790,7 @@
             },
             "layers": {
               "top": {
-                "image": "bergamot",
+                "image": "hdm-wly-ust",
                 "lead": {
                   "tr": "Bergamot",
                   "en": "Bergamot"
@@ -3300,10 +3800,14 @@
                     "tr": "Bergamot",
                     "en": "Bergamot"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Bergamot",
+                  "en": "Bergamot"
+                }
               },
               "heart": {
-                "image": "sedir",
+                "image": "hdm-wly-kalp",
                 "lead": {
                   "tr": "Sedir Ağacı",
                   "en": "Cedar"
@@ -3329,10 +3833,14 @@
                     "tr": "Gül",
                     "en": "Rose"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Leylak",
+                  "en": "Lilac"
+                }
               },
               "base": {
-                "image": "duman",
+                "image": "hdm-wly-alt",
                 "lead": {
                   "tr": "Dumanlı Notalar",
                   "en": "Smoky Notes"
@@ -3354,9 +3862,27 @@
                     "tr": "Laktonik Notalar",
                     "en": "Lactonic Notes"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Dumanlı Notalar",
+                  "en": "Smoky Notes"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Bergamot",
+                "en": "Bergamot"
+              },
+              {
+                "tr": "Sedir Ağacı",
+                "en": "Cedar"
+              },
+              {
+                "tr": "Dumanlı Notalar",
+                "en": "Smoky Notes"
+              }
+            ]
           }
         ]
       },
@@ -3377,7 +3903,7 @@
             },
             "layers": {
               "top": {
-                "image": "gul",
+                "image": "vip-1-ust",
                 "lead": {
                   "tr": "Gül",
                   "en": "Rose"
@@ -3391,10 +3917,14 @@
                     "tr": "Frezya",
                     "en": "Freesia"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Frezya",
+                  "en": "Freesia"
+                }
               },
               "heart": {
-                "image": "yasemin",
+                "image": "vip-1-kalp",
                 "lead": {
                   "tr": "Yasemin",
                   "en": "Jasmine"
@@ -3412,10 +3942,14 @@
                     "tr": "İris",
                     "en": "Iris"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "İris",
+                  "en": "Iris"
+                }
               },
               "base": {
-                "image": "sedir",
+                "image": "vip-1-alt",
                 "lead": {
                   "tr": "Sedir Ağacı",
                   "en": "Cedar"
@@ -3437,9 +3971,27 @@
                     "tr": "Pudralı Notalar",
                     "en": "Powdery Notes"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Vanilya",
+                  "en": "Vanilla"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Gül",
+                "en": "Rose"
+              },
+              {
+                "tr": "Yasemin",
+                "en": "Jasmine"
+              },
+              {
+                "tr": "Sedir Ağacı",
+                "en": "Cedar"
+              }
+            ]
           },
           {
             "id": "vip-2",
@@ -3454,7 +4006,7 @@
             },
             "layers": {
               "top": {
-                "image": "bergamot",
+                "image": "vip-2-ust",
                 "lead": {
                   "tr": "Bergamot",
                   "en": "Bergamot"
@@ -3468,10 +4020,14 @@
                     "tr": "Çimen",
                     "en": "Grass"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Çimen",
+                  "en": "Grass"
+                }
               },
               "heart": {
-                "image": "iris",
+                "image": "vip-2-kalp",
                 "lead": {
                   "tr": "İris",
                   "en": "Iris"
@@ -3489,10 +4045,14 @@
                     "tr": "Gül",
                     "en": "Rose"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Müge",
+                  "en": "Lily of the Valley"
+                }
               },
               "base": {
-                "image": "yasemin",
+                "image": "vip-2-alt",
                 "lead": {
                   "tr": "Yasemin",
                   "en": "Jasmine"
@@ -3506,9 +4066,27 @@
                     "tr": "Heliotrop Çiçeği",
                     "en": "Heliotrope"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Heliotrop Çiçeği",
+                  "en": "Heliotrope"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Bergamot",
+                "en": "Bergamot"
+              },
+              {
+                "tr": "İris",
+                "en": "Iris"
+              },
+              {
+                "tr": "Yasemin",
+                "en": "Jasmine"
+              }
+            ]
           },
           {
             "id": "vip-3",
@@ -3523,7 +4101,7 @@
             },
             "layers": {
               "top": {
-                "image": "papatya",
+                "image": "vip-3-ust",
                 "lead": {
                   "tr": "Papatya",
                   "en": "Chamomile"
@@ -3537,10 +4115,14 @@
                     "tr": "Şakayık",
                     "en": "Peony"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Papatya",
+                  "en": "Daisy"
+                }
               },
               "heart": {
-                "image": "lavanta",
+                "image": "vip-3-kalp",
                 "lead": {
                   "tr": "Lavanta",
                   "en": "Lavender"
@@ -3558,10 +4140,14 @@
                     "tr": "Balsamik",
                     "en": "Balsamic"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Lavanta",
+                  "en": "Lavender"
+                }
               },
               "base": {
-                "image": "amber",
+                "image": "vip-3-alt",
                 "lead": {
                   "tr": "Amber",
                   "en": "Amber"
@@ -3575,9 +4161,27 @@
                     "tr": "Misk",
                     "en": "Musk"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Amber",
+                  "en": "Amber"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Papatya",
+                "en": "Daisy"
+              },
+              {
+                "tr": "Lavanta",
+                "en": "Lavender"
+              },
+              {
+                "tr": "Amber",
+                "en": "Amber"
+              }
+            ]
           },
           {
             "id": "vip-4",
@@ -3592,7 +4196,7 @@
             },
             "layers": {
               "top": {
-                "image": "portakal",
+                "image": "vip-4-ust",
                 "lead": {
                   "tr": "Portakal",
                   "en": "Orange"
@@ -3610,10 +4214,14 @@
                     "tr": "Limon",
                     "en": "Lemon"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Limon",
+                  "en": "Lemon"
+                }
               },
               "heart": {
-                "image": "yasemin",
+                "image": "vip-4-kalp",
                 "lead": {
                   "tr": "Yasemin",
                   "en": "Jasmine"
@@ -3643,10 +4251,14 @@
                     "tr": "Yasemin",
                     "en": "Jasmine"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Lavanta",
+                  "en": "Lavender"
+                }
               },
               "base": {
-                "image": "paculi",
+                "image": "vip-4-alt",
                 "lead": {
                   "tr": "Paçuli",
                   "en": "Patchouli"
@@ -3664,9 +4276,27 @@
                     "tr": "Styraks",
                     "en": "Styrax"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Styraks",
+                  "en": "Styrax"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Portakal",
+                "en": "Orange"
+              },
+              {
+                "tr": "Yasemin",
+                "en": "Jasmine"
+              },
+              {
+                "tr": "Paçuli",
+                "en": "Patchouli"
+              }
+            ]
           },
           {
             "id": "vip-5",
@@ -3681,7 +4311,7 @@
             },
             "layers": {
               "top": {
-                "image": "yesil-yaprak",
+                "image": "vip-5-ust",
                 "lead": {
                   "tr": "Petitgrain",
                   "en": "Petitgrain"
@@ -3695,10 +4325,14 @@
                     "tr": "Petitgrain",
                     "en": "Petitgrain"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Leylak",
+                  "en": "Lilac"
+                }
               },
               "heart": {
-                "image": "sakayik",
+                "image": "vip-5-kalp",
                 "lead": {
                   "tr": "Şakayık",
                   "en": "Peony"
@@ -3716,10 +4350,14 @@
                     "tr": "Şakayık",
                     "en": "Peony"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Şakayık",
+                  "en": "Peony"
+                }
               },
               "base": {
-                "image": "sedir",
+                "image": "vip-5-alt",
                 "lead": {
                   "tr": "Sedir Ağacı",
                   "en": "Cedar"
@@ -3737,9 +4375,27 @@
                     "tr": "Misk",
                     "en": "Musk"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Sedir Ağacı",
+                  "en": "Cedar"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Petitgrain",
+                "en": "Petitgrain"
+              },
+              {
+                "tr": "Şakayık",
+                "en": "Peony"
+              },
+              {
+                "tr": "Sedir Ağacı",
+                "en": "Cedar"
+              }
+            ]
           },
           {
             "id": "vip-6",
@@ -3754,7 +4410,7 @@
             },
             "layers": {
               "top": {
-                "image": "kirmizi-meyve",
+                "image": "vip-6-ust",
                 "lead": {
                   "tr": "Ahududu",
                   "en": "Raspberry"
@@ -3768,10 +4424,14 @@
                     "tr": "Ahududu",
                     "en": "Raspberry"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Gül",
+                  "en": "Rose"
+                }
               },
               "heart": {
-                "image": "sakayik",
+                "image": "vip-6-kalp",
                 "lead": {
                   "tr": "Şakayık",
                   "en": "Peony"
@@ -3793,10 +4453,14 @@
                     "tr": "Pembe Biber",
                     "en": "Pink Pepper"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Pembe Biber",
+                  "en": "Pink Pepper"
+                }
               },
               "base": {
-                "image": "vanilya",
+                "image": "vip-6-alt",
                 "lead": {
                   "tr": "Vanilya",
                   "en": "Vanilla"
@@ -3814,9 +4478,27 @@
                     "tr": "Misk",
                     "en": "Musk"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Virginia Sediri",
+                  "en": "Virginia Cedar"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Ahududu",
+                "en": "Raspberry"
+              },
+              {
+                "tr": "Şakayık",
+                "en": "Peony"
+              },
+              {
+                "tr": "Vanilya",
+                "en": "Vanilla"
+              }
+            ]
           },
           {
             "id": "vip-7",
@@ -3831,7 +4513,7 @@
             },
             "layers": {
               "top": {
-                "image": "kirmizi-elma",
+                "image": "vip-7-ust",
                 "lead": {
                   "tr": "Kırmızı Elma",
                   "en": "Red Apple"
@@ -3853,10 +4535,14 @@
                     "tr": "Ananas",
                     "en": "Pineapple"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Kırmızı Elma",
+                  "en": "Red Apple"
+                }
               },
               "heart": {
-                "image": "iris",
+                "image": "vip-7-kalp",
                 "lead": {
                   "tr": "İris",
                   "en": "Iris"
@@ -3878,10 +4564,14 @@
                     "tr": "Yasemin",
                     "en": "Jasmine"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Gül",
+                  "en": "Rose"
+                }
               },
               "base": {
-                "image": "misk",
+                "image": "vip-7-alt",
                 "lead": {
                   "tr": "Misk",
                   "en": "Musk"
@@ -3895,9 +4585,27 @@
                     "tr": "Misk",
                     "en": "Musk"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Misk",
+                  "en": "Musk"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Kırmızı Elma",
+                "en": "Red Apple"
+              },
+              {
+                "tr": "İris",
+                "en": "Iris"
+              },
+              {
+                "tr": "Misk",
+                "en": "Musk"
+              }
+            ]
           },
           {
             "id": "vip-8",
@@ -3912,7 +4620,7 @@
             },
             "layers": {
               "top": {
-                "image": "bergamot",
+                "image": "vip-8-ust",
                 "lead": {
                   "tr": "Bergamot",
                   "en": "Bergamot"
@@ -3926,10 +4634,14 @@
                     "tr": "Çimen",
                     "en": "Grass"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Çimen",
+                  "en": "Grass"
+                }
               },
               "heart": {
-                "image": "gul",
+                "image": "vip-8-kalp",
                 "lead": {
                   "tr": "Gül",
                   "en": "Rose"
@@ -3947,10 +4659,14 @@
                     "tr": "Su Notaları",
                     "en": "Water Notes"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Su Notaları",
+                  "en": "Water Notes"
+                }
               },
               "base": {
-                "image": "amber",
+                "image": "vip-8-alt",
                 "lead": {
                   "tr": "Amber",
                   "en": "Amber"
@@ -3964,9 +4680,27 @@
                     "tr": "Misk",
                     "en": "Musk"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Amber",
+                  "en": "Amber"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Bergamot",
+                "en": "Bergamot"
+              },
+              {
+                "tr": "Gül",
+                "en": "Rose"
+              },
+              {
+                "tr": "Amber",
+                "en": "Amber"
+              }
+            ]
           },
           {
             "id": "vip-9",
@@ -3981,7 +4715,7 @@
             },
             "layers": {
               "top": {
-                "image": "deniz",
+                "image": "vip-9-ust",
                 "lead": {
                   "tr": "Su Notaları",
                   "en": "Water Notes"
@@ -3995,10 +4729,14 @@
                     "tr": "Su Notaları",
                     "en": "Water Notes"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Su Notaları",
+                  "en": "Water Notes"
+                }
               },
               "heart": {
-                "image": "yasemin",
+                "image": "vip-9-kalp",
                 "lead": {
                   "tr": "Yasemin",
                   "en": "Jasmine"
@@ -4016,10 +4754,14 @@
                     "tr": "Müge",
                     "en": "Lily of the Valley"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Yasemin",
+                  "en": "Jasmine"
+                }
               },
               "base": {
-                "image": "misk",
+                "image": "vip-9-alt",
                 "lead": {
                   "tr": "Misk",
                   "en": "Musk"
@@ -4033,9 +4775,27 @@
                     "tr": "Vetiver",
                     "en": "Vetiver"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Misk",
+                  "en": "Musk"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Su Notaları",
+                "en": "Water Notes"
+              },
+              {
+                "tr": "Yasemin",
+                "en": "Jasmine"
+              },
+              {
+                "tr": "Misk",
+                "en": "Musk"
+              }
+            ]
           },
           {
             "id": "vip-10",
@@ -4050,7 +4810,7 @@
             },
             "layers": {
               "top": {
-                "image": "yesil-yaprak",
+                "image": "vip-10-ust",
                 "lead": {
                   "tr": "Yeşil Notalar",
                   "en": "Green Notes"
@@ -4064,10 +4824,14 @@
                     "tr": "Çimen",
                     "en": "Grass"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Yeşil Notalar",
+                  "en": "Green Notes"
+                }
               },
               "heart": {
-                "image": "yasemin",
+                "image": "vip-10-kalp",
                 "lead": {
                   "tr": "Yasemin",
                   "en": "Jasmine"
@@ -4085,10 +4849,14 @@
                     "tr": "Menekşe",
                     "en": "Violet"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Bambu",
+                  "en": "Bamboo"
+                }
               },
               "base": {
-                "image": "beyaz-cicek",
+                "image": "vip-10-alt",
                 "lead": {
                   "tr": "Beyaz Çiçekler",
                   "en": "White Flowers"
@@ -4102,9 +4870,27 @@
                     "tr": "Misk",
                     "en": "Musk"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Beyaz Çiçekler",
+                  "en": "White Flowers"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Yeşil Notalar",
+                "en": "Green Notes"
+              },
+              {
+                "tr": "Yasemin",
+                "en": "Jasmine"
+              },
+              {
+                "tr": "Beyaz Çiçekler",
+                "en": "White Flowers"
+              }
+            ]
           },
           {
             "id": "vip-11",
@@ -4119,7 +4905,7 @@
             },
             "layers": {
               "top": {
-                "image": "hindistan-cevizi",
+                "image": "vip-11-ust",
                 "lead": {
                   "tr": "Hindistan Cevizi",
                   "en": "Coconut"
@@ -4133,10 +4919,14 @@
                     "tr": "Hindistan Cevizi",
                     "en": "Coconut"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Hindistan Cevizi",
+                  "en": "Coconut"
+                }
               },
               "heart": {
-                "image": "pamuk",
+                "image": "vip-11-kalp",
                 "lead": {
                   "tr": "Pamuk",
                   "en": "Cotton"
@@ -4154,10 +4944,14 @@
                     "tr": "Beyaz Çiçek",
                     "en": "White Flower"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Pamuk",
+                  "en": "Cotton"
+                }
               },
               "base": {
-                "image": "beyaz-misk",
+                "image": "vip-11-alt",
                 "lead": {
                   "tr": "Beyaz Misk",
                   "en": "White Musk"
@@ -4171,9 +4965,27 @@
                     "tr": "Amber",
                     "en": "Amber"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Beyaz Misk",
+                  "en": "White Musk"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Hindistan Cevizi",
+                "en": "Coconut"
+              },
+              {
+                "tr": "Pamuk",
+                "en": "Cotton"
+              },
+              {
+                "tr": "Beyaz Misk",
+                "en": "White Musk"
+              }
+            ]
           },
           {
             "id": "vip-12",
@@ -4188,7 +5000,7 @@
             },
             "layers": {
               "top": {
-                "image": "portakal",
+                "image": "vip-12-ust",
                 "lead": {
                   "tr": "Portakal",
                   "en": "Orange"
@@ -4206,10 +5018,14 @@
                     "tr": "Portakal",
                     "en": "Orange"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Limon Otu",
+                  "en": "Lemongrass"
+                }
               },
               "heart": {
-                "image": "iris",
+                "image": "vip-12-kalp",
                 "lead": {
                   "tr": "İris",
                   "en": "Iris"
@@ -4223,10 +5039,14 @@
                     "tr": "Gül",
                     "en": "Rose"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "İris",
+                  "en": "Iris"
+                }
               },
               "base": {
-                "image": "amber",
+                "image": "vip-12-alt",
                 "lead": {
                   "tr": "Amber",
                   "en": "Amber"
@@ -4240,9 +5060,27 @@
                     "tr": "Misk",
                     "en": "Musk"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Misk",
+                  "en": "Musk"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Portakal",
+                "en": "Orange"
+              },
+              {
+                "tr": "İris",
+                "en": "Iris"
+              },
+              {
+                "tr": "Amber",
+                "en": "Amber"
+              }
+            ]
           },
           {
             "id": "vip-13",
@@ -4257,7 +5095,7 @@
             },
             "layers": {
               "top": {
-                "image": "kirmizi-meyve",
+                "image": "vip-13-ust",
                 "lead": {
                   "tr": "Ahududu",
                   "en": "Raspberry"
@@ -4267,10 +5105,14 @@
                     "tr": "Ahududu",
                     "en": "Raspberry"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Ahududu",
+                  "en": "Raspberry"
+                }
               },
               "heart": {
-                "image": "gul",
+                "image": "vip-13-kalp",
                 "lead": {
                   "tr": "Gül",
                   "en": "Rose"
@@ -4284,10 +5126,14 @@
                     "tr": "Yasemin",
                     "en": "Jasmine"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Yasemin",
+                  "en": "Jasmine"
+                }
               },
               "base": {
-                "image": "vanilya",
+                "image": "vip-13-alt",
                 "lead": {
                   "tr": "Vanilya",
                   "en": "Vanilla"
@@ -4301,9 +5147,27 @@
                     "tr": "Vanilya",
                     "en": "Vanilla"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Vanilya",
+                  "en": "Vanilla"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Ahududu",
+                "en": "Raspberry"
+              },
+              {
+                "tr": "Gül",
+                "en": "Rose"
+              },
+              {
+                "tr": "Vanilya",
+                "en": "Vanilla"
+              }
+            ]
           },
           {
             "id": "vip-14",
@@ -4318,7 +5182,7 @@
             },
             "layers": {
               "top": {
-                "image": "seftali",
+                "image": "vip-14-ust",
                 "lead": {
                   "tr": "Şeftali",
                   "en": "Peach"
@@ -4336,10 +5200,14 @@
                     "tr": "Şeftali",
                     "en": "Peach"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Şeftali",
+                  "en": "Peach"
+                }
               },
               "heart": {
-                "image": "gul",
+                "image": "vip-14-kalp",
                 "lead": {
                   "tr": "Gül",
                   "en": "Rose"
@@ -4357,10 +5225,14 @@
                     "tr": "Gül",
                     "en": "Rose"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Menekşe",
+                  "en": "Violet"
+                }
               },
               "base": {
-                "image": "misk",
+                "image": "vip-14-alt",
                 "lead": {
                   "tr": "Misk",
                   "en": "Musk"
@@ -4374,9 +5246,27 @@
                     "tr": "Misk",
                     "en": "Musk"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Amber",
+                  "en": "Amber"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Şeftali",
+                "en": "Peach"
+              },
+              {
+                "tr": "Gül",
+                "en": "Rose"
+              },
+              {
+                "tr": "Misk",
+                "en": "Musk"
+              }
+            ]
           }
         ]
       },
@@ -4397,7 +5287,7 @@
             },
             "layers": {
               "top": {
-                "image": "cam",
+                "image": "relax-intense-ust",
                 "lead": {
                   "tr": "Çam",
                   "en": "Pine"
@@ -4419,10 +5309,14 @@
                     "tr": "Bergamot",
                     "en": "Bergamot"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Çam",
+                  "en": "Pine"
+                }
               },
               "heart": {
-                "image": "yasemin",
+                "image": "relax-intense-kalp",
                 "lead": {
                   "tr": "Yasemin",
                   "en": "Jasmine"
@@ -4440,10 +5334,14 @@
                     "tr": "Yasemin",
                     "en": "Jasmine"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Yeşil Çay",
+                  "en": "Green Tea"
+                }
               },
               "base": {
-                "image": "misk",
+                "image": "relax-intense-alt",
                 "lead": {
                   "tr": "Misk",
                   "en": "Musk"
@@ -4457,9 +5355,27 @@
                     "tr": "Hurma Yaprakları",
                     "en": "Date Leaves"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Hurma Yaprakları",
+                  "en": "Date Leaves"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Çam",
+                "en": "Pine"
+              },
+              {
+                "tr": "Yasemin",
+                "en": "Jasmine"
+              },
+              {
+                "tr": "Misk",
+                "en": "Musk"
+              }
+            ]
           },
           {
             "id": "like-a-dream",
@@ -4474,7 +5390,7 @@
             },
             "layers": {
               "top": {
-                "image": "bergamot",
+                "image": "like-a-dream-ust",
                 "lead": {
                   "tr": "Bergamot",
                   "en": "Bergamot"
@@ -4496,10 +5412,14 @@
                     "tr": "Yeşil Çay",
                     "en": "Green Tea"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Mandalina",
+                  "en": "Mandarin"
+                }
               },
               "heart": {
-                "image": "zambak",
+                "image": "like-a-dream-kalp",
                 "lead": {
                   "tr": "Zambak",
                   "en": "Lily"
@@ -4521,10 +5441,14 @@
                     "tr": "Ananas",
                     "en": "Pineapple"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Ananas",
+                  "en": "Pineapple"
+                }
               },
               "base": {
-                "image": "sedir",
+                "image": "like-a-dream-alt",
                 "lead": {
                   "tr": "Sedir Ağacı",
                   "en": "Cedar"
@@ -4546,9 +5470,27 @@
                     "tr": "Misk",
                     "en": "Musk"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Sandal Ağacı",
+                  "en": "Sandalwood"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Bergamot",
+                "en": "Bergamot"
+              },
+              {
+                "tr": "Zambak",
+                "en": "Lily"
+              },
+              {
+                "tr": "Sedir Ağacı",
+                "en": "Cedar"
+              }
+            ]
           },
           {
             "id": "fall-in-love",
@@ -4563,7 +5505,7 @@
             },
             "layers": {
               "top": {
-                "image": "limon",
+                "image": "fall-in-love-ust",
                 "lead": {
                   "tr": "Limon",
                   "en": "Lemon"
@@ -4585,10 +5527,14 @@
                     "tr": "Bergamot",
                     "en": "Bergamot"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Misket Limonu",
+                  "en": "Lime"
+                }
               },
               "heart": {
-                "image": "yasemin",
+                "image": "fall-in-love-kalp",
                 "lead": {
                   "tr": "Yasemin",
                   "en": "Jasmine"
@@ -4606,10 +5552,14 @@
                     "tr": "Kakule",
                     "en": "Cardamom"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Zambak",
+                  "en": "Lily"
+                }
               },
               "base": {
-                "image": "yosun",
+                "image": "fall-in-love-alt",
                 "lead": {
                   "tr": "Meşe Yosunu",
                   "en": "Oakmoss"
@@ -4635,9 +5585,27 @@
                     "tr": "Amber",
                     "en": "Amber"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Meşe Yosunu",
+                  "en": "Oakmoss"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Limon",
+                "en": "Lemon"
+              },
+              {
+                "tr": "Yasemin",
+                "en": "Jasmine"
+              },
+              {
+                "tr": "Meşe Yosunu",
+                "en": "Oakmoss"
+              }
+            ]
           },
           {
             "id": "penny",
@@ -4652,7 +5620,7 @@
             },
             "layers": {
               "top": {
-                "image": "seftali",
+                "image": "penny-ust",
                 "lead": {
                   "tr": "Şeftali",
                   "en": "Peach"
@@ -4666,10 +5634,14 @@
                     "tr": "Hindistan Cevizi",
                     "en": "Coconut"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Şeftali",
+                  "en": "Peach"
+                }
               },
               "heart": {
-                "image": "pamuk",
+                "image": "penny-kalp",
                 "lead": {
                   "tr": "Pamuk",
                   "en": "Cotton"
@@ -4687,10 +5659,14 @@
                     "tr": "Beyaz Çiçekler",
                     "en": "White Flowers"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Pamuk",
+                  "en": "Cotton"
+                }
               },
               "base": {
-                "image": "beyaz-misk",
+                "image": "penny-alt",
                 "lead": {
                   "tr": "Beyaz Misk",
                   "en": "White Musk"
@@ -4704,9 +5680,27 @@
                     "tr": "Amber",
                     "en": "Amber"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Beyaz Misk",
+                  "en": "White Musk"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Şeftali",
+                "en": "Peach"
+              },
+              {
+                "tr": "Pamuk",
+                "en": "Cotton"
+              },
+              {
+                "tr": "Beyaz Misk",
+                "en": "White Musk"
+              }
+            ]
           },
           {
             "id": "floramis",
@@ -4721,7 +5715,7 @@
             },
             "layers": {
               "top": {
-                "image": "gul",
+                "image": "floramis-ust",
                 "lead": {
                   "tr": "Bulgar Gülü",
                   "en": "Bulgarian Rose"
@@ -4743,10 +5737,14 @@
                     "tr": "Bulgar Gülü",
                     "en": "Bulgarian Rose"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Lotus",
+                  "en": "Lotus"
+                }
               },
               "heart": {
-                "image": "yasemin",
+                "image": "floramis-kalp",
                 "lead": {
                   "tr": "Yasemin",
                   "en": "Jasmine"
@@ -4768,10 +5766,14 @@
                     "tr": "Orkide",
                     "en": "Orchid"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Orkide",
+                  "en": "Orchid"
+                }
               },
               "base": {
-                "image": "vanilya",
+                "image": "floramis-alt",
                 "lead": {
                   "tr": "Vanilya",
                   "en": "Vanilla"
@@ -4793,9 +5795,27 @@
                     "tr": "Vanilya",
                     "en": "Vanilla"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Amber",
+                  "en": "Amber"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Bulgar Gülü",
+                "en": "Bulgarian Rose"
+              },
+              {
+                "tr": "Yasemin",
+                "en": "Jasmine"
+              },
+              {
+                "tr": "Vanilya",
+                "en": "Vanilla"
+              }
+            ]
           },
           {
             "id": "magic",
@@ -4810,7 +5830,7 @@
             },
             "layers": {
               "top": {
-                "image": "deniz",
+                "image": "magic-ust",
                 "lead": {
                   "tr": "Okyanus Esintisi",
                   "en": "Ocean Breeze"
@@ -4820,10 +5840,14 @@
                     "tr": "Okyanus Esintisi",
                     "en": "Ocean Breeze"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Okyanus Esintisi",
+                  "en": "Ocean Breeze"
+                }
               },
               "heart": {
-                "image": "hindistan-cevizi",
+                "image": "magic-kalp",
                 "lead": {
                   "tr": "Hindistan Cevizi",
                   "en": "Coconut"
@@ -4837,10 +5861,14 @@
                     "tr": "Hindistan Cevizi",
                     "en": "Coconut"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Hindistan Cevizi",
+                  "en": "Coconut"
+                }
               },
               "base": {
-                "image": "paculi",
+                "image": "magic-alt",
                 "lead": {
                   "tr": "Paçuli",
                   "en": "Patchouli"
@@ -4850,9 +5878,27 @@
                     "tr": "Paçuli",
                     "en": "Patchouli"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Paçuli",
+                  "en": "Patchouli"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Okyanus Esintisi",
+                "en": "Ocean Breeze"
+              },
+              {
+                "tr": "Hindistan Cevizi",
+                "en": "Coconut"
+              },
+              {
+                "tr": "Paçuli",
+                "en": "Patchouli"
+              }
+            ]
           },
           {
             "id": "angel",
@@ -4867,7 +5913,7 @@
             },
             "layers": {
               "top": {
-                "image": "greyfurt",
+                "image": "angel-ust",
                 "lead": {
                   "tr": "Narenciye",
                   "en": "Citrus"
@@ -4877,10 +5923,14 @@
                     "tr": "Narenciye",
                     "en": "Citrus"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Narenciye",
+                  "en": "Citrus"
+                }
               },
               "heart": {
-                "image": "gul",
+                "image": "angel-kalp",
                 "lead": {
                   "tr": "Gül",
                   "en": "Rose"
@@ -4902,10 +5952,14 @@
                     "tr": "Kuru Ot",
                     "en": "Dry Grass"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Kuru Ot",
+                  "en": "Dry Grass"
+                }
               },
               "base": {
-                "image": "sedir",
+                "image": "angel-alt",
                 "lead": {
                   "tr": "Odunsu Notalar",
                   "en": "Woody Notes"
@@ -4923,9 +5977,27 @@
                     "tr": "Vanilya",
                     "en": "Vanilla"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Odunsu Notalar",
+                  "en": "Woody"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Narenciye",
+                "en": "Citrus"
+              },
+              {
+                "tr": "Gül",
+                "en": "Rose"
+              },
+              {
+                "tr": "Odunsu Notalar",
+                "en": "Woody"
+              }
+            ]
           },
           {
             "id": "foxy",
@@ -4940,7 +6012,7 @@
             },
             "layers": {
               "top": {
-                "image": "cam",
+                "image": "foxy-ust",
                 "lead": {
                   "tr": "Çam",
                   "en": "Pine"
@@ -4954,10 +6026,14 @@
                     "tr": "Çam",
                     "en": "Pine"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Çam",
+                  "en": "Pine"
+                }
               },
               "heart": {
-                "image": "nane",
+                "image": "foxy-kalp",
                 "lead": {
                   "tr": "Nane",
                   "en": "Mint"
@@ -4975,10 +6051,14 @@
                     "tr": "Fesleğen",
                     "en": "Basil"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Fesleğen",
+                  "en": "Basil"
+                }
               },
               "base": {
-                "image": "amber",
+                "image": "foxy-alt",
                 "lead": {
                   "tr": "Amber",
                   "en": "Amber"
@@ -4992,9 +6072,27 @@
                     "tr": "Odunsu Notalar",
                     "en": "Woody"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Odunsu Notalar",
+                  "en": "Woody"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Çam",
+                "en": "Pine"
+              },
+              {
+                "tr": "Nane",
+                "en": "Mint"
+              },
+              {
+                "tr": "Amber",
+                "en": "Amber"
+              }
+            ]
           },
           {
             "id": "pink-of-fashion",
@@ -5009,7 +6107,7 @@
             },
             "layers": {
               "top": {
-                "image": "cilek",
+                "image": "pink-of-fashion-ust",
                 "lead": {
                   "tr": "Çilek",
                   "en": "Strawberry"
@@ -5031,10 +6129,14 @@
                     "tr": "Yeşil Meyveler",
                     "en": "Green Fruits"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Çilek",
+                  "en": "Strawberry"
+                }
               },
               "heart": {
-                "image": "yasemin",
+                "image": "pink-of-fashion-kalp",
                 "lead": {
                   "tr": "Yasemin",
                   "en": "Jasmine"
@@ -5052,10 +6154,14 @@
                     "tr": "Müge",
                     "en": "Lily of the Valley"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Menekşe",
+                  "en": "Violet"
+                }
               },
               "base": {
-                "image": "sedir",
+                "image": "pink-of-fashion-alt",
                 "lead": {
                   "tr": "Ağaç",
                   "en": "Wood"
@@ -5069,9 +6175,27 @@
                     "tr": "Misk",
                     "en": "Musk"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Ağaç",
+                  "en": "Wood"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Çilek",
+                "en": "Strawberry"
+              },
+              {
+                "tr": "Yasemin",
+                "en": "Jasmine"
+              },
+              {
+                "tr": "Ağaç",
+                "en": "Wood"
+              }
+            ]
           },
           {
             "id": "lotus-season",
@@ -5086,7 +6210,7 @@
             },
             "layers": {
               "top": {
-                "image": "elma",
+                "image": "lotus-season-ust",
                 "lead": {
                   "tr": "Elma",
                   "en": "Apple"
@@ -5108,10 +6232,14 @@
                     "tr": "Yeşil Yapraklar",
                     "en": "Green Leaves"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Elma",
+                  "en": "Apple"
+                }
               },
               "heart": {
-                "image": "beyaz-cicek",
+                "image": "lotus-season-kalp",
                 "lead": {
                   "tr": "Beyaz Çiçekler",
                   "en": "White Flowers"
@@ -5133,10 +6261,14 @@
                     "tr": "Menekşe",
                     "en": "Violet"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Beyaz Çiçekler",
+                  "en": "White Flowers"
+                }
               },
               "base": {
-                "image": "sandal",
+                "image": "lotus-season-alt",
                 "lead": {
                   "tr": "Sandal Ağacı",
                   "en": "Sandalwood"
@@ -5158,9 +6290,27 @@
                     "tr": "Odunsu Notalar",
                     "en": "Woody"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Sandal Ağacı",
+                  "en": "Sandalwood"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Elma",
+                "en": "Apple"
+              },
+              {
+                "tr": "Beyaz Çiçekler",
+                "en": "White Flowers"
+              },
+              {
+                "tr": "Sandal Ağacı",
+                "en": "Sandalwood"
+              }
+            ]
           },
           {
             "id": "ocean-breeze",
@@ -5175,7 +6325,7 @@
             },
             "layers": {
               "top": {
-                "image": "deniz",
+                "image": "ocean-breeze-ust",
                 "lead": {
                   "tr": "Deniz Esintisi",
                   "en": "Sea Breeze"
@@ -5189,10 +6339,14 @@
                     "tr": "Yeşil Yapraklar",
                     "en": "Green Leaves"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Deniz Esintisi",
+                  "en": "Sea Breeze"
+                }
               },
               "heart": {
-                "image": "seftali",
+                "image": "ocean-breeze-kalp",
                 "lead": {
                   "tr": "Şeftali",
                   "en": "Peach"
@@ -5210,10 +6364,14 @@
                     "tr": "Müge",
                     "en": "Lily of the Valley"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Müge",
+                  "en": "Lily of the Valley"
+                }
               },
               "base": {
-                "image": "misk",
+                "image": "ocean-breeze-alt",
                 "lead": {
                   "tr": "Misk",
                   "en": "Musk"
@@ -5227,9 +6385,27 @@
                     "tr": "Ağaç",
                     "en": "Wood"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Misk",
+                  "en": "Musk"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Deniz Esintisi",
+                "en": "Sea Breeze"
+              },
+              {
+                "tr": "Şeftali",
+                "en": "Peach"
+              },
+              {
+                "tr": "Misk",
+                "en": "Musk"
+              }
+            ]
           },
           {
             "id": "siesta-time",
@@ -5244,7 +6420,7 @@
             },
             "layers": {
               "top": {
-                "image": "portakal",
+                "image": "siesta-time-ust",
                 "lead": {
                   "tr": "Portakal",
                   "en": "Orange"
@@ -5266,10 +6442,14 @@
                     "tr": "Seylan ve Yeşil Çayları",
                     "en": "Ceylon and Green Teas"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Seylan ve Yeşil Çayları",
+                  "en": "Ceylon and Green Teas"
+                }
               },
               "heart": {
-                "image": "gul",
+                "image": "siesta-time-kalp",
                 "lead": {
                   "tr": "Gül",
                   "en": "Rose"
@@ -5283,10 +6463,14 @@
                     "tr": "Menekşe",
                     "en": "Violet"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Gül",
+                  "en": "Rose"
+                }
               },
               "base": {
-                "image": "vanilya",
+                "image": "siesta-time-alt",
                 "lead": {
                   "tr": "Vanilya",
                   "en": "Vanilla"
@@ -5304,9 +6488,27 @@
                     "tr": "Hurma",
                     "en": "Date"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Hurma",
+                  "en": "Date"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Portakal",
+                "en": "Orange"
+              },
+              {
+                "tr": "Gül",
+                "en": "Rose"
+              },
+              {
+                "tr": "Vanilya",
+                "en": "Vanilla"
+              }
+            ]
           },
           {
             "id": "cool-reed",
@@ -5321,7 +6523,7 @@
             },
             "layers": {
               "top": {
-                "image": "ananas",
+                "image": "cool-reed-ust",
                 "lead": {
                   "tr": "Ananas",
                   "en": "Pineapple"
@@ -5335,10 +6537,14 @@
                     "tr": "Ananas",
                     "en": "Pineapple"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Ananas",
+                  "en": "Pineapple"
+                }
               },
               "heart": {
-                "image": "deniz",
+                "image": "cool-reed-kalp",
                 "lead": {
                   "tr": "Deniz",
                   "en": "Sea"
@@ -5360,10 +6566,14 @@
                     "tr": "Deniz",
                     "en": "Sea"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Deniz",
+                  "en": "Sea"
+                }
               },
               "base": {
-                "image": "amber",
+                "image": "cool-reed-alt",
                 "lead": {
                   "tr": "Amber",
                   "en": "Amber"
@@ -5377,9 +6587,27 @@
                     "tr": "Balsamik",
                     "en": "Balsamic"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Amber",
+                  "en": "Amber"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Ananas",
+                "en": "Pineapple"
+              },
+              {
+                "tr": "Deniz",
+                "en": "Sea"
+              },
+              {
+                "tr": "Amber",
+                "en": "Amber"
+              }
+            ]
           },
           {
             "id": "odoriferous",
@@ -5394,7 +6622,7 @@
             },
             "layers": {
               "top": {
-                "image": "lavanta",
+                "image": "odoriferous-ust",
                 "lead": {
                   "tr": "Lavanta",
                   "en": "Lavender"
@@ -5416,10 +6644,14 @@
                     "tr": "Pelin Otu",
                     "en": "Wormwood"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Lavanta",
+                  "en": "Lavender"
+                }
               },
               "heart": {
-                "image": "iris",
+                "image": "odoriferous-kalp",
                 "lead": {
                   "tr": "Orris",
                   "en": "Orris"
@@ -5441,10 +6673,14 @@
                     "tr": "Süt",
                     "en": "Milk"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Zambak",
+                  "en": "Lily"
+                }
               },
               "base": {
-                "image": "kahve",
+                "image": "odoriferous-alt",
                 "lead": {
                   "tr": "Kahve",
                   "en": "Coffee"
@@ -5466,9 +6702,27 @@
                     "tr": "Sandal Ağacı",
                     "en": "Sandalwood"
                   }
-                ]
+                ],
+                "imageNote": {
+                  "tr": "Kahve",
+                  "en": "Coffee"
+                }
               }
-            }
+            },
+            "listNotes": [
+              {
+                "tr": "Lavanta",
+                "en": "Lavender"
+              },
+              {
+                "tr": "Orris",
+                "en": "Orris"
+              },
+              {
+                "tr": "Kahve",
+                "en": "Coffee"
+              }
+            ]
           }
         ]
       }
