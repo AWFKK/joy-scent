@@ -472,7 +472,7 @@ function renderSectorList() {
     <section class="sector-ask">
       <h2>${sectorEscape(t(copy.askTitle))}</h2>
       <p>${sectorEscape(t(copy.askBody))}</p>
-      <a class="sector-cta" href="${siteUrl("checkout.html")}">${sectorEscape(t(copy.cta))}</a>
+      <a class="sector-cta" href="${siteUrl("inquiry.html")}">${sectorEscape(t(copy.cta))}</a>
       <a class="finder-entry" href="${siteUrl("finder.html")}">${state.lang === "en" ? "Find a scent in three questions" : "Üç soruyla koku bulun"}</a>
     </section>
   `;
@@ -561,7 +561,7 @@ function renderSectorDetail(item, prev, next) {
     <section class="sector-ask">
       <h2>${sectorEscape(sectorCopy("listen"))}</h2>
       <p>${sectorEscape(sectorCopy("listenBody"))}</p>
-      <a class="sector-cta" href="${siteUrl("checkout.html")}">${sectorEscape(sectorCopy("cta"))}</a>
+      <a class="sector-cta" href="${siteUrl("inquiry.html")}">${sectorEscape(sectorCopy("cta"))}</a>
       <a class="finder-entry" href="${siteUrl("finder.html")}">${state.lang === "en" ? "Find a scent in three questions" : "Üç soruyla koku bulun"}</a>
     </section>
     <nav class="sector-near" aria-label="${sectorEscape(sectorCopy("other"))}">

@@ -10,7 +10,7 @@ const FINDER_COPY = {
     placeQ: "Kokuyu nerede kullanacaksınız?",
     moodQ: "Mekânda nasıl bir his istiyorsunuz?",
     noteQ: "Hangi notalar size daha yakın?",
-    noteHint: "En fazla üç seçin ya da fark etmez deyin.",
+    noteHint: "Size daha yakın gelen notayı seçin.",
     back: "Geri",
     next: "Devam",
     see: "Sonuçları gör",
@@ -77,7 +77,7 @@ const FINDER_COPY = {
     placeQ: "Where will the scent be used?",
     moodQ: "What feeling do you want in the space?",
     noteQ: "Which notes feel closer to you?",
-    noteHint: "Choose up to three, or say it does not matter.",
+    noteHint: "Choose the notes that feel closer to you.",
     back: "Back",
     next: "Continue",
     see: "See results",
@@ -362,9 +362,37 @@ function renderLang() {
   });
 }
 
+const FINDER_ICONS = {
+  ofis: '<rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2M10 21v-3h4v3"/>',
+  magaza: '<path d="M4 10h16v10H4z"/><path d="M3 10l2.2-5h13.6L21 10"/><path d="M9 20v-5h6v5"/>',
+  "otel-spa": '<path d="M3 18V8h10a5 5 0 0 1 5 5v5"/><path d="M3 14h18v4"/><path d="M7 8V6h4v2"/>',
+  restoran: '<path d="M8 3v7a2 2 0 0 0 2 2v9"/><path d="M6 3v5M10 3v5"/><path d="M16 3v18"/><path d="M16 3c2.2 1.8 2.2 5.2 0 7"/>',
+  klinik: '<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M12 8v8M8 12h8"/>',
+  spor: '<path d="M7 8v8M17 8v8M4 10v4M20 10v4M7 12h10"/>',
+  ev: '<path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/><path d="M10 20v-6h4v6"/>',
+  arac: '<path d="M4 14l1.8-5h12.4L20 14"/><path d="M3 14h18v4H3z"/><circle cx="7.5" cy="18" r="1.3"/><circle cx="16.5" cy="18" r="1.3"/>',
+  ciceksi: '<circle cx="12" cy="11" r="2"/><path d="M12 4.2c1.2 1.8 1.2 3.4 0 5.2-1.2-1.8-1.2-3.4 0-5.2zM12 12.6c1.2 1.8 1.2 3.4 0 5.2-1.2-1.8-1.2-3.4 0-5.2zM5.4 8.2c2 .6 3.2 1.8 3.8 3.4-2-.6-3.2-1.8-3.8-3.4zM18.6 8.2c-2 .6-3.2 1.8-3.8 3.4 2-.6 3.2-1.8 3.8-3.4zM6.2 15.4c1.8-.8 3.4-.6 4.8.4-1.8.8-3.4.6-4.8-.4zM17.8 15.4c-1.8-.8-3.4-.6-4.8.4 1.8.8 3.4.6 4.8-.4z"/><path d="M12 16.5V21"/>',
+  narenciye: '<circle cx="12" cy="12" r="8"/><path d="M12 4v16M4 12h16M6.4 6.4l11.2 11.2M17.6 6.4L6.4 17.6"/>',
+  odunsu: '<path d="M12 21v-5"/><path d="M12 3.5L18 12H6z"/><path d="M12 8.5L17.5 17h-11z"/>',
+  meyveli: '<path d="M12 8.2c-3.6 0-6 2.8-6 6.4S8.6 21 12 21s6-2.8 6-6.4-2.4-6.4-6-6.4z"/><path d="M12 8.2c.2-2.2 1.4-3.6 3.4-4.2"/>',
+  tatli: '<path d="M5 13h14v7H5z"/><path d="M5 13c.4-3.2 3.2-5.2 7-5.2s6.6 2 7 5.2"/><path d="M12 4.5v3.3"/>',
+  "misk pudrali": '<circle cx="12" cy="13.5" r="6"/><path d="M8.5 8.2c1.2-2.2 5.8-2.2 7 0"/><path d="M9 13.5h6"/>',
+  "deniz yesil": '<path d="M3 16c2-1.8 4-1.8 6 0s4 1.8 6 0 4-1.8 6 0"/><path d="M3 19.5c2-1.8 4-1.8 6 0s4 1.8 6 0 4-1.8 6 0"/><path d="M15 4.5c2.6 2.2 3.2 5.2 1.2 7.6-2.8-.8-4.4-3.6-1.2-7.6z"/>',
+  aromatik: '<path d="M12 21V9"/><path d="M12 11c-3.2-.8-5.2-3-5.2-6.2 3.2.2 5.2 2.4 5.2 6.2z"/><path d="M12 13.5c3.2-.8 5.2-3 5.2-6.2-3.2.2-5.2 2.4-5.2 6.2z"/><path d="M12 17c-2.4-.6-3.8-2.2-3.8-4.6 2.4.3 3.8 1.8 3.8 4.6z"/>',
+  oryantal: '<path d="M12 3.2l1.5 4.8H18.6l-4 3 1.5 4.8L12 13.2 7.9 15.8l1.5-4.8-4-3h5.1z"/><path d="M8 20h8"/>',
+};
+
+function finderIcon(id) {
+  const drawing = FINDER_ICONS[id];
+  if (!drawing) return "";
+  return `<svg class="finder-option-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">${drawing}</svg>`;
+}
+
 function optionButton(kind, value, title, hint, selected) {
+  const icon = finderIcon(value);
   return `
-    <button type="button" class="finder-option${selected ? " is-selected" : ""}" data-${kind}="${escapeHtml(value)}" aria-pressed="${selected ? "true" : "false"}">
+    <button type="button" class="finder-option${icon ? " has-icon" : ""}${selected ? " is-selected" : ""}" data-${kind}="${escapeHtml(value)}" aria-pressed="${selected ? "true" : "false"}">
+      ${icon}
       <strong>${escapeHtml(title)}</strong>
       ${hint ? `<span>${escapeHtml(hint)}</span>` : ""}
     </button>
@@ -387,18 +415,10 @@ function renderQuiz() {
     {
       title: text.noteQ,
       hint: text.noteHint,
-      options: FAMILY_ORDER.map((id) => {
-        const selected = state.families.includes(id);
-        const locked = !selected && state.families.length >= 3;
-        return optionButton("family", id, text.families[id], "", selected).replace(
-          'class="finder-option',
-          `class="finder-option${locked ? " is-locked" : ""}`
-        );
-      }).join(""),
+      options: FAMILY_ORDER.map((id) => optionButton("family", id, text.families[id], "", state.families.includes(id))).join(""),
     },
   ];
   const current = questions[state.step];
-  const canContinue = state.step === 0 ? Boolean(state.place) : state.step === 1 ? Boolean(state.mood) : true;
   const progress = ((state.step + 1) / 3) * 100;
 
   return `
@@ -415,11 +435,10 @@ function renderQuiz() {
       <div class="finder-options finder-options-${state.step === 2 ? "notes" : state.step === 1 ? "moods" : "places"}">
         ${current.options}
       </div>
+      ${state.step === 0 ? "" : `
       <div class="finder-actions">
-        <button type="button" class="finder-text-btn" id="finder-back" ${state.step === 0 ? "hidden" : ""}>${escapeHtml(text.back)}</button>
-        ${state.step === 2 ? `<button type="button" class="finder-text-btn" id="finder-any">${escapeHtml(text.any)}</button>` : ""}
-        <button type="button" class="finder-cta" id="finder-next" ${canContinue ? "" : "disabled"}>${escapeHtml(state.step === 2 ? text.see : text.next)}</button>
-      </div>
+        <button type="button" class="finder-text-btn" id="finder-back">${escapeHtml(text.back)}</button>
+      </div>`}
     </section>
     <section class="finder-how">
       <p>${escapeHtml(text.how)}</p>
@@ -470,7 +489,7 @@ function renderResults() {
       </div>
       <div class="finder-cards">${cards}</div>
       <div class="finder-close">
-        <a class="finder-cta" href="${siteUrl("checkout.html")}">${escapeHtml(text.ask)}</a>
+        <a class="finder-cta" href="${siteUrl("inquiry.html")}">${escapeHtml(text.ask)}</a>
         <a class="finder-text-link" href="${siteUrl("pyramids.html")}">${escapeHtml(text.library)}</a>
       </div>
     </section>
@@ -494,30 +513,13 @@ function bindQuiz() {
   });
   document.querySelectorAll("[data-family]").forEach((button) => {
     button.addEventListener("click", () => {
-      const value = button.dataset.family;
-      if (state.families.includes(value)) {
-        state.families = state.families.filter((item) => item !== value);
-      } else if (state.families.length < 3) {
-        state.families = state.families.concat(value);
-      }
-      render();
+      state.families = [button.dataset.family];
+      showResults();
     });
   });
   document.getElementById("finder-back")?.addEventListener("click", () => {
     state.step = Math.max(0, state.step - 1);
     render();
-  });
-  document.getElementById("finder-any")?.addEventListener("click", () => {
-    state.families = [];
-    showResults();
-  });
-  document.getElementById("finder-next")?.addEventListener("click", () => {
-    if (state.step < 2) {
-      state.step += 1;
-      render();
-      return;
-    }
-    showResults();
   });
 }
 

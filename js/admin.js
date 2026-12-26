@@ -1,5 +1,5 @@
 const TOKEN_KEY = "joyscent-admin-token";
-const state = { token: localStorage.getItem(TOKEN_KEY) || "", site: null, products: [], quotations: [], orders: [] };
+const state = { token: localStorage.getItem(TOKEN_KEY) || "", site: null, products: [], quotations: [], inquiries: [], orders: [] };
 
 function authHeaders(extra) {
   return Object.assign({ Authorization: `Bearer ${state.token}` }, extra || {});
@@ -50,10 +50,12 @@ async function refreshAll() {
   state.site = await api("/api/admin/site", { headers: authHeaders() });
   state.products = await api("/api/admin/products", { headers: authHeaders() });
   state.quotations = await api("/api/admin/quotations", { headers: authHeaders() });
+  state.inquiries = await api("/api/admin/inquiries", { headers: authHeaders() });
   state.orders = await api("/api/admin/orders", { headers: authHeaders() });
   renderContent();
   renderProducts();
   renderQuotations();
+  renderInquiries();
   renderOrders();
   renderSettings();
 }
@@ -241,14 +243,30 @@ async function deleteProduct(productId) {
   await refreshAll();
 }
 
+function renderInquiries() {
+  const list = document.getElementById("inquiry-list");
+  if (!list) return;
+  list.innerHTML = state.inquiries.length
+    ? state.inquiries.map((inquiry) => `
+      <article class="quote-item">
+        <div>
+          <h3>${inquiry.name} · ${inquiry.id}</h3>
+          <p>${inquiry.company || ""} · ${inquiry.email} · ${inquiry.phone} · ${inquiry.status}</p>
+          <p>${inquiry.message}</p>
+        </div>
+      </article>`).join("")
+    : "<p>Henüz görüşme talebi yok.</p>";
+}
+
 function renderQuotations() {
   document.getElementById("quotation-list").innerHTML = state.quotations.length
     ? state.quotations.map((quote) => `
       <article class="quote-item">
         <div>
           <h3>${quote.name} · ${quote.id}</h3>
-          <p>${quote.company} · ${quote.reach} · ${quote.status}</p>
-          <p>${quote.message}</p>
+          <p>${quote.company} · ${quote.email || quote.reach} · ${quote.phone || ""} · ${quote.status}</p>
+          <p>${quote.scentId || ""} ${quote.productId || ""} · ${quote.quantity || ""} · ${quote.area || ""}</p>
+          <p>${quote.address || quote.message}</p>
           <p>${quote.reply ? "Yanıt: " + quote.reply : "Yanıt bekleniyor"}</p>
         </div>
         <form data-reply="${quote.id}" class="stack">

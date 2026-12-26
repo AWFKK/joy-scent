@@ -27,6 +27,7 @@ DATA_FILES = {
     "site": DATA / "site.json",
     "products": DATA / "products.json",
     "quotations": DATA / "quotations.json",
+    "inquiries": DATA / "inquiries.json",
     "orders": DATA / "orders.json",
     "settings": DATA / "settings.json",
 }
@@ -139,6 +140,12 @@ class Handler(BaseHTTPRequestHandler):
                 self.send_json(201, quote)
                 return
 
+            if path == "/api/inquiries" and method == "POST":
+                body = self.read_json_body()
+                inquiry = self.create_inquiry(body)
+                self.send_json(201, inquiry)
+                return
+
             if path == "/api/quotations/lookup" and method == "POST":
                 body = self.read_json_body()
                 quote = self.lookup_quotation(body)
@@ -243,6 +250,10 @@ class Handler(BaseHTTPRequestHandler):
             with LOCK:
                 self.send_json(200, read_json("quotations"))
             return
+        if path == "/api/admin/inquiries" and method == "GET":
+            with LOCK:
+                self.send_json(200, read_json("inquiries"))
+            return
         if path.startswith("/api/admin/quotations/") and path.endswith("/reply") and method == "POST":
             quote_id = path.split("/")[4]
             body = self.read_json_body()
@@ -289,7 +300,9 @@ class Handler(BaseHTTPRequestHandler):
 
     def create_quotation(self, body: dict) -> dict:
         name = str(body.get("name", "")).strip()
-        reach = str(body.get("reach", "")).strip()
+        email = str(body.get("email", "")).strip()
+        phone = str(body.get("phone", "")).strip()
+        reach = str(body.get("reach", "")).strip() or email or phone
         if not name or not reach:
             raise ValueError("Name and contact are required")
         quote = {
@@ -298,11 +311,17 @@ class Handler(BaseHTTPRequestHandler):
             "status": "new",
             "name": name,
             "company": str(body.get("company", "")).strip(),
+            "email": email,
+            "phone": phone,
+            "address": str(body.get("address", "")).strip(),
             "sector": str(body.get("sector", "")).strip(),
             "area": str(body.get("area", "")).strip(),
+            "quantity": str(body.get("quantity", "")).strip(),
+            "kind": "quotation",
             "reach": reach,
             "message": str(body.get("message", "")).strip(),
             "productId": str(body.get("productId", "")).strip(),
+            "scentId": str(body.get("scentId", "")).strip(),
             "reply": "",
             "repliedAt": "",
         }
@@ -311,6 +330,30 @@ class Handler(BaseHTTPRequestHandler):
             quotations.insert(0, quote)
             write_json("quotations", quotations)
         return self.public_quotation(quote)
+
+    def create_inquiry(self, body: dict) -> dict:
+        name = str(body.get("name", "")).strip()
+        email = str(body.get("email", "")).strip()
+        phone = str(body.get("phone", "")).strip()
+        message = str(body.get("message", "")).strip()
+        if not name or not email or not phone or not message:
+            raise ValueError("Name, email, phone, and question are required")
+        inquiry = {
+            "id": "i-" + uuid.uuid4().hex[:10],
+            "createdAt": now_iso(),
+            "status": "new",
+            "kind": "inquiry",
+            "name": name,
+            "company": str(body.get("company", "")).strip(),
+            "email": email,
+            "phone": phone,
+            "message": message,
+        }
+        with LOCK:
+            inquiries = read_json("inquiries")
+            inquiries.insert(0, inquiry)
+            write_json("inquiries", inquiries)
+        return {"id": inquiry["id"], "status": inquiry["status"], "createdAt": inquiry["createdAt"]}
 
     def lookup_quotation(self, body: dict):
         quote_id = str(body.get("id", "")).strip()
@@ -480,6 +523,10 @@ class Handler(BaseHTTPRequestHandler):
             path = "/story.html"
         if path in {"/finder", "/finder/", "/koku-bulucu", "/koku-bulucu/"}:
             path = "/finder.html"
+        if path in {"/quote", "/quote/", "/teklif", "/teklif/"}:
+            path = "/quote.html"
+        if path in {"/inquiry", "/inquiry/", "/gorusme", "/gorusme/"}:
+            path = "/inquiry.html"
         relative = path.lstrip("/")
         target = (ROOT / relative).resolve()
         if ROOT not in target.parents and target != ROOT:
@@ -559,6 +606,8 @@ def ensure_data_files() -> None:
     UPLOADS.mkdir(parents=True, exist_ok=True)
     if not DATA_FILES["quotations"].exists():
         write_json("quotations", [])
+    if not DATA_FILES["inquiries"].exists():
+        write_json("inquiries", [])
     if not DATA_FILES["orders"].exists():
         write_json("orders", [])
     ensure_settings()

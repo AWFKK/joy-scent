@@ -541,7 +541,8 @@ function bindProductActions() {
         window.location.href = siteUrl("checkout.html");
         return;
       }
-      window.location.href = `tel:${state.site.contact.phone.replaceAll(" ", "")}`;
+      const scentId = state.scent && state.scent.id ? `&scent=${encodeURIComponent(state.scent.id)}` : "";
+      window.location.href = siteUrl(`quote.html?product=${encodeURIComponent(button.dataset.product)}${scentId}`);
     });
   });
 }

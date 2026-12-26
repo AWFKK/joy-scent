@@ -6828,8 +6828,16 @@
         "en": "Full name"
       },
       "company": {
-        "tr": "Firma",
-        "en": "Company"
+        "tr": "Firma adı",
+        "en": "Company name"
+      },
+      "email": {
+        "tr": "E-posta",
+        "en": "Email"
+      },
+      "phone": {
+        "tr": "Telefon",
+        "en": "Phone"
       },
       "sector": {
         "tr": "Sektör",
@@ -6866,8 +6874,8 @@
       "en": "Quotation"
     },
     "intro": {
-      "tr": "Bilgilerinizi bırakın, sizi arayalım. Koku uzmanlarımız 24 saat içerisinde dönüş yapar.",
-      "en": "Leave your details and we will call you. Our scent specialists reply within 24 hours."
+      "tr": "Bu koku için fiyat teklifi hazırlayabilmemiz adına bilgilerinizi bırakın. Koku uzmanlarımız 24 saat içerisinde dönüş yapar.",
+      "en": "Leave the details we need to prepare a price quotation for this scent. Our scent specialists reply within 24 hours."
     }
   },
   "checkout": {

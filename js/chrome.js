@@ -47,7 +47,36 @@ function renderSiteNav(site, lang, activeId) {
         if (panel) panel.hidden = false;
       });
     }
+    renderMobileMenuMeta(site, lang);
   }
+}
+
+function renderMobileMenuMeta(site, lang) {
+  const menu = document.getElementById("mobile-menu");
+  if (!menu) return;
+  let meta = document.getElementById("menu-meta");
+  if (!meta) {
+    meta = document.createElement("div");
+    meta.id = "menu-meta";
+    meta.className = "menu-meta";
+    menu.appendChild(meta);
+  }
+  const languages = (site.brand && site.brand.languages) || ["tr", "en"];
+  meta.innerHTML = `
+    <div class="menu-lang" role="group" aria-label="${chromeUi(site, lang, "language")}">
+      ${languages.map((code, index) => `
+        ${index ? "<span aria-hidden=\"true\">—</span>" : ""}
+        <button type="button" data-menu-lang="${code}" class="${code === lang ? "is-active" : ""}">${code.toUpperCase()}</button>
+      `).join("")}
+    </div>
+    <p>${chromeT(site.footer, lang)}</p>
+  `;
+  meta.querySelectorAll("[data-menu-lang]").forEach((button) => {
+    button.addEventListener("click", () => {
+      localStorage.setItem("joyscent-lang", button.dataset.menuLang);
+      window.location.reload();
+    });
+  });
 }
 
 const SOUND_KEY = "joyscent-music";
