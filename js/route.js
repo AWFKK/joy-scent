@@ -117,14 +117,14 @@ function bindRouteClicks() {
     const home = siteUrl("/");
     const path = url.pathname.replace(/\/$/, "") || "/";
     const homePath = new URL(home, window.location.href).pathname.replace(/\/$/, "") || "/";
-    if (path === homePath || href === "./" || href === "/" || link.classList.contains("brand") || link.classList.contains("discover-more")) {
+    if (path === homePath || href === "./" || href === "/" || link.classList.contains("brand")) {
       if (!document.body.classList.contains("scent-page") && !document.body.classList.contains("index-page")) return;
       if (document.body.classList.contains("index-page") && path === homePath) {
         event.preventDefault();
         return;
       }
       if (document.body.classList.contains("scent-page") || document.body.classList.contains("index-page")) {
-        if (path === homePath || link.classList.contains("discover-more") || link.classList.contains("brand")) {
+        if (path === homePath || link.classList.contains("brand")) {
           event.preventDefault();
           openIndexRoute();
         }

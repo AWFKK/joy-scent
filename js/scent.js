@@ -3,7 +3,7 @@ const LANG_KEY = "joyscent-lang";
 const CART_KEY = "joyscent-cart";
 const ENTER_MS = 2000;
 const PANEL_START = 0.1875;
-const HANDOFF_START = 0.42;
+const HANDOFF_START = 0.08;
 const LERP = 0.085;
 
 const state = {
@@ -457,14 +457,13 @@ function render() {
     <p>${site.contact.address}</p>
   `;
   startScentBanner();
+  const notes = scent.notes || {};
+  const heroSubtitle = [t(notes.head), t(notes.heart), t(notes.body)].filter(Boolean).join(", ");
   document.getElementById("hero-copy").innerHTML = `
     <h1><span class="hero-line">${t(scent.name)} <small>.${scent.index}</small></span></h1>
-    <p><span class="hero-line">${t(scent.sector)} · ${t(scent.line)}</span></p>
+    <p><span class="hero-line">${heroSubtitle}</span></p>
   `;
-  document.getElementById("gray-copy").innerHTML = `
-    <p class="gray-kicker">${t(scent.sector)}</p>
-    <p>${t(scent.line)}</p>
-  `;
+  document.getElementById("gray-copy").innerHTML = "";
   document.getElementById("scent-flow").innerHTML = `
     ${storyBlocks(scent, site).map((block, index) => `
       <section class="scent-flow-section scent-story-block ${block.layout}" data-block="${index + 1}">
@@ -500,7 +499,7 @@ function render() {
       <div class="notes-visual">
         <p class="notes-next">${ui("next")}</p>
         <figure class="story-image notes-image"><span class="story-image-pan"><span class="story-image-media" data-bg="${assetUrl(scentImage(scent, "notes"))}"></span></span></figure>
-        <a class="discover-more" href="${siteUrl("/")}" aria-label="${ui("discoverBrand")}">
+        <a class="discover-more" href="${siteUrl("method.html")}" aria-label="${ui("discoverBrand")}">
           <span class="discover-more-line">${(state.site.ui[state.lang].discoverHomeLines || ["Discover", "Joy Scent"])[0]}</span>
           <span class="discover-more-line">${(state.site.ui[state.lang].discoverHomeLines || ["Discover", "Joy Scent"])[1]}</span>
         </a>
@@ -510,14 +509,6 @@ function render() {
   renderLang();
   renderNav();
   renderMenuContact();
-  document.querySelectorAll(".discover-more").forEach((link) => {
-    link.addEventListener("click", (event) => {
-      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-      event.preventDefault();
-      if (window.JoyRoute) window.JoyRoute.openIndex();
-      else window.location.href = link.href;
-    });
-  });
   bindProductActions();
   prepareScentReveals();
   if (isVerticalScent()) syncVerticalScent();
