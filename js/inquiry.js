@@ -169,7 +169,7 @@ async function submitInquiry(event) {
     if (response.ok && type.includes("application/json")) {
       const inquiry = await response.json();
       form.reset();
-      setNote(`${text.thanks} ${inquiry.id || ""}`.trim(), false);
+      setNote(text.thanks, false);
       return;
     }
   } catch (fetchError) {
@@ -183,9 +183,9 @@ async function submitInquiry(event) {
     ...values,
   });
   form.reset();
-  setNote(`${text.thanks} ${localInquiry.id}`, false);
+  setNote(text.thanks, false);
 }
 
 loadInquiry().catch((error) => {
-  document.body.insertAdjacentHTML("afterbegin", `<p style="padding:24px;">${error.message}</p>`);
+  document.body.insertAdjacentHTML("afterbegin", `<p style="padding:24px;">Sayfa yüklenemedi. / The page could not be loaded.</p>`);
 });

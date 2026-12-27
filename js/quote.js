@@ -215,7 +215,7 @@ async function submitQuote(event) {
     if (response.ok && type.includes("application/json")) {
       const quote = await response.json();
       form.reset();
-      setNote(`${ui("quoteThanks")} ${quote.id || ""}`.trim(), false);
+      setNote(ui("quoteThanks"), false);
       return;
     }
   } catch (fetchError) {
@@ -229,9 +229,9 @@ async function submitQuote(event) {
     ...payload,
   });
   form.reset();
-  setNote(`${ui("quoteThanks")} ${localQuote.id}`, false);
+  setNote(ui("quoteThanks"), false);
 }
 
 loadQuote().catch((error) => {
-  document.body.insertAdjacentHTML("afterbegin", `<p style="padding:24px;">${error.message}</p>`);
+  document.body.insertAdjacentHTML("afterbegin", `<p style="padding:24px;">Sayfa yüklenemedi. / The page could not be loaded.</p>`);
 });

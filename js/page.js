@@ -648,5 +648,5 @@ function renderStory() {
 }
 
 loadPage().catch((error) => {
-  document.body.insertAdjacentHTML("afterbegin", `<p style="padding:24px;">${error.message}</p>`);
+  document.body.insertAdjacentHTML("afterbegin", `<p style="padding:24px;">Sayfa yüklenemedi. / The page could not be loaded.</p>`);
 });

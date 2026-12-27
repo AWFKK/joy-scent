@@ -61,7 +61,12 @@ async function loadScent(id) {
   }
   state.lang = localStorage.getItem(LANG_KEY) || state.site.brand.defaultLanguage || "tr";
   const scentId = id || scentIdFromPath();
-  state.scent = state.site.scents.find((item) => item.id === scentId) || state.site.scents[0];
+  const found = state.site.scents.find((item) => item.id === scentId);
+  if (scentId && !found) {
+    window.location.replace(siteUrl("/"));
+    return;
+  }
+  state.scent = found || state.site.scents[0];
   state.target = 0;
   state.current = 0;
   if (!scentBound) {
@@ -275,55 +280,32 @@ function setLanguage(lang) {
 }
 
 function scentImage(scent, key) {
-  return (scent.images && scent.images[key]) || scent.image;
+  return (scent.images && scent.images[key]) || scent.hero || scent.image;
 }
 
-function storyBlocks(scent, site) {
-  return [
-    {
-      layout: "layout-one",
-      heading: t(scent.family) || ui("fragranceLabel"),
-      subheading: t(scent.name),
-      detail: `${t(scent.line)} ${t(scent.familyText)}`.trim(),
-      image: scentImage(scent, "detail"),
-    },
-    {
-      layout: "layout-two",
-      heading: ui("inspirationLabel"),
-      subheading: t(scent.sector),
-      detail: t(site.hero.mission),
-      image: scentImage(scent, "space"),
-    },
-    {
-      layout: "layout-three",
-      heading: ui("designLabel"),
-      subheading: t(site.method.title),
-      detail: t(site.method.selection) || t(site.hero.service),
-      image: scentImage(scent, "design"),
-    },
-    {
-      layout: "layout-four",
-      heading: ui("characterLabel"),
-      subheading: t(scent.sector),
-      detail: t(site.hero.service),
-      image: scentImage(scent, "character"),
-    },
-  ];
+function scentStory(block, layout) {
+  return {
+    layout,
+    heading: t(block && block.heading),
+    subheading: t(block && block.sub),
+    detail: t(block && block.detail),
+    image: (block && block.image) || "",
+    focus: block && block.focus,
+  };
+}
+
+function storyBlocks(scent) {
+  const layouts = ["layout-one", "layout-two", "layout-three"];
+  return (scent.story || []).slice(0, layouts.length).map((block, index) => scentStory(block, layouts[index]));
+}
+
+function storyMedia(block) {
+  const focus = block.focus ? ` data-focus="${block.focus}"` : "";
+  return `<span class="story-image-pan"><span class="story-image-media" data-bg="${assetUrl(block.image)}"${focus}></span></span>`;
 }
 
 function shopProducts() {
-  const byScent = {
-    "white-tea": ["p-portable-diffuser", "p-compact-diffuser", "p-venue-service"],
-    lavender: ["p-compact-diffuser", "p-room-diffuser", "p-venue-service"],
-    jasmine: ["p-portable-diffuser", "p-room-diffuser", "p-venue-service"],
-    bergamot: ["p-compact-diffuser", "p-portable-diffuser", "p-venue-service"],
-    cedar: ["p-room-diffuser", "p-compact-diffuser", "p-venue-service"],
-    "green-tea": ["p-portable-diffuser", "p-compact-diffuser", "p-venue-service"],
-    amber: ["p-room-diffuser", "p-portable-diffuser", "p-venue-service"],
-    citrus: ["p-compact-diffuser", "p-room-diffuser", "p-venue-service"],
-    vetiver: ["p-portable-diffuser", "p-room-diffuser", "p-venue-service"],
-  };
-  const preferred = byScent[state.scent && state.scent.id] || [];
+  const preferred = (state.scent && state.scent.products) || [];
   const ranked = preferred
     .map((id) => state.products.find((product) => product.id === id))
     .filter(Boolean);
@@ -403,6 +385,7 @@ function revealScentImages() {
     const nearHorizontally = rect.right >= -240 && rect.left <= window.innerWidth + 240;
     if (!nearVertically || !nearHorizontally) return;
     media.style.backgroundImage = `url('${media.dataset.bg}')`;
+    if (media.dataset.focus) media.style.backgroundPosition = media.dataset.focus;
   });
 }
 
@@ -458,21 +441,26 @@ function render() {
   `;
   startScentBanner();
   const notes = scent.notes || {};
-  const heroSubtitle = [t(notes.head), t(notes.heart), t(notes.body)].filter(Boolean).join(", ");
+  const keyNotes = t(scent.keyNotes);
+  const heroSubtitle = Array.isArray(keyNotes) && keyNotes.length
+    ? keyNotes.join(", ")
+    : [t(notes.head), t(notes.heart), t(notes.body)].filter(Boolean).join(", ");
+  const finale = scentStory(scent.finale, "layout-four");
   document.getElementById("hero-copy").innerHTML = `
     <h1><span class="hero-line">${t(scent.name)} <small>.${scent.index}</small></span></h1>
     <p><span class="hero-line">${heroSubtitle}</span></p>
+    <p class="scent-hero-scroll">${ui("scroll")}</p>
   `;
   document.getElementById("gray-copy").innerHTML = "";
   document.getElementById("scent-flow").innerHTML = `
-    ${storyBlocks(scent, site).map((block, index) => `
+    ${storyBlocks(scent).map((block, index) => `
       <section class="scent-flow-section scent-story-block ${block.layout}" data-block="${index + 1}">
         <div class="story-copy">
           <h2>${block.heading}</h2>
           <p class="story-sub">${block.subheading}</p>
           <p class="story-detail">${block.detail}</p>
         </div>
-        <figure class="story-image"><span class="story-image-pan"><span class="story-image-media" data-bg="${assetUrl(block.image)}"></span></span></figure>
+        <figure class="story-image">${storyMedia(block)}</figure>
         <p class="story-count">00${index + 1} — 004</p>
       </section>
     `).join("")}
@@ -483,11 +471,12 @@ function render() {
     </section>
     <section class="scent-flow-section scent-finale-section">
       <div class="story-copy">
-        <h2>${ui("serviceLabel")}</h2>
-        <p class="story-sub">${t(scent.name)}</p>
-        <p class="story-detail">${t(site.hero.service)}</p>
+        <h2>${finale.heading}</h2>
+        <p class="story-sub">${finale.subheading}</p>
+        <p class="story-detail">${finale.detail}</p>
       </div>
-      <figure class="story-image finale-image"><span class="story-image-pan"><span class="story-image-media" data-bg="${assetUrl(scentImage(scent, "finale"))}"></span></span></figure>
+      <figure class="story-image finale-image">${storyMedia(finale)}</figure>
+      <p class="story-count">004 — 004</p>
     </section>
     <section class="scent-flow-section scent-notes-section">
       <div class="notes-copy">
@@ -498,7 +487,7 @@ function render() {
       </div>
       <div class="notes-visual">
         <p class="notes-next">${ui("next")}</p>
-        <figure class="story-image notes-image"><span class="story-image-pan"><span class="story-image-media" data-bg="${assetUrl(scentImage(scent, "notes"))}"></span></span></figure>
+        <figure class="story-image notes-image">${storyMedia({ image: scentImage(scent, "notes") })}</figure>
         <a class="discover-more" href="${siteUrl("method.html")}" aria-label="${ui("discoverBrand")}">
           <span class="discover-more-line">${(state.site.ui[state.lang].discoverHomeLines || ["Discover", "Joy Scent"])[0]}</span>
           <span class="discover-more-line">${(state.site.ui[state.lang].discoverHomeLines || ["Discover", "Joy Scent"])[1]}</span>
@@ -585,7 +574,7 @@ window.JoyScentPage = {
 
 if (!document.getElementById("scent-list")) {
   loadScent().catch((error) => {
-    document.body.insertAdjacentHTML("afterbegin", `<p style="padding:24px;">${error.message}</p>`);
+    document.body.insertAdjacentHTML("afterbegin", `<p style="padding:24px;">Sayfa yüklenemedi. / The page could not be loaded.</p>`);
   });
 }
 })();
