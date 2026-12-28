@@ -13,7 +13,7 @@
     "Site content is loaded from JSON through the local server.",
     "Admin panel manages copy, products, optional prices, quotations, and local test orders.",
     "Payment is a local test scaffold. No real bank or live hosting.",
-    "Nine banner scents are Joy Scent names: Forest Edge, VIP 1, Siesta Time, FRZ WTR, VIP 6, Odoriferous, Fig Breeze, VIP 10, Lotus Season.",
+    "Nine banner scents are Joy Scent names: Swedish, Night Blue, VIP 2, Betty, VIP 8, KRC-FRC, VIP 4, Eraser, CO-SO.",
     "OFB is a separate system. This site will not connect to OFB.",
     "Real payment waits for the payment provider. Checkout stays a local test until then.",
     "Gamze Hanım portrait and story will be added when those materials are provided.",

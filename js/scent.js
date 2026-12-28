@@ -361,11 +361,15 @@ function startScentBanner() {
   startBannerDistort(video);
 }
 
+function nextScentHref() {
+  return siteUrl(`scent/${nextScent().id}`);
+}
+
 function nextScentLink() {
   const next = nextScent();
   const lines = state.lang === "en" ? ["Discover", t(next.name)] : ["Keşfedin", t(next.name)];
   return `
-    <a class="scent-next-link" href="${siteUrl(`scent/${next.id}`)}">
+    <a class="scent-next-link" href="${nextScentHref()}">
       <span class="scent-next-title">
         <span>${lines[0]}</span>
         <span>${lines[1]}</span>
@@ -513,13 +517,15 @@ function render() {
     </section>
     <section class="scent-flow-section scent-notes-section">
       <div class="notes-copy">
+        ${[t(scent.notes && scent.notes.head), t(scent.notes && scent.notes.heart), t(scent.notes && scent.notes.body)].some(Boolean) ? `
         <h2>${ui("notesTitle")}</h2>
         <article><h3>${ui("topNotes")}</h3><p>${t(scent.notes && scent.notes.head)}</p></article>
         <article><h3>${ui("heartNotes")}</h3><p>${t(scent.notes && scent.notes.heart)}</p></article>
         <article><h3>${ui("baseNotes")}</h3><p>${t(scent.notes && scent.notes.body)}</p></article>
+        ` : ""}
       </div>
       <div class="notes-visual">
-        <p class="notes-next">${ui("next")}</p>
+        <a class="notes-next" href="${nextScentHref()}" aria-label="${ui("next")}: ${t(nextScent().name)}">${ui("next")}</a>
         <figure class="story-image notes-image">${storyMedia({ image: scentImage(scent, "notes") })}</figure>
         <a class="discover-more" href="${siteUrl("method.html")}" aria-label="${ui("discoverBrand")}">
           <span class="discover-more-line">${(state.site.ui[state.lang].discoverHomeLines || ["Discover", "Joy Scent"])[0]}</span>
