@@ -1281,7 +1281,10 @@
       {
         "index": "01",
         "id": "analyze",
-        "code": "ANALYZE",
+        "code": {
+          "tr": "ANALİZ",
+          "en": "ANALYZE"
+        },
         "image": "assets/images/method/scene-01-analyze.jpg",
         "title": {
           "tr": "Mekân Analizi",

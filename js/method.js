@@ -176,7 +176,7 @@ function methodSlide(slide, index) {
         <p class="method-card-text">${t(slide.lead)}</p>
         <button class="method-card-cta" type="button" data-go="1">${t(slide.start)}</button>`
     : `
-        <p class="method-card-kicker"><span>${slide.index}</span>${slide.code}</p>
+        <p class="method-card-kicker"><span>${slide.index}</span>${t(slide.code)}</p>
         <h2>${t(slide.title)}</h2>
         <p class="method-card-lead">${t(slide.lead)}</p>
         <p class="method-card-text">${t(slide.blurb)}</p>
