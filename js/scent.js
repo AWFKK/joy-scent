@@ -83,8 +83,10 @@ async function loadScent(id) {
   }, ENTER_MS);
   if (state.raf) window.cancelAnimationFrame(state.raf);
   state.raf = 0;
-  if (isVerticalScent()) syncVerticalScent();
-  else tick();
+  if (isVerticalScent()) {
+    window.scrollTo(0, 0);
+    syncVerticalScent();
+  } else tick();
 }
 
 function closeScent() {
@@ -333,12 +335,43 @@ function playScentVideo(video) {
   if (video.readyState < 2) video.addEventListener("loadeddata", attempt, { once: true });
 }
 
+function nextScent() {
+  const list = (state.site && state.site.scents) || [];
+  const index = Math.max(0, list.findIndex((item) => item.id === state.scent.id));
+  return list[(index + 1) % list.length] || state.scent;
+}
+
 function startScentBanner() {
   const video = document.getElementById("banner-video");
+  const layer = document.getElementById("banner-layer-a");
+  if (isVerticalScent() && layer && state.scent) {
+    document.body.classList.remove("is-banner-video", "is-banner-distort");
+    document.body.classList.add("is-banner-images");
+    if (video) {
+      video.pause();
+      video.removeAttribute("autoplay");
+    }
+    layer.style.backgroundImage = `url("${assetUrl(state.scent.hero || scentImage(state.scent, "hero"))}")`;
+    layer.classList.add("is-visible");
+    return;
+  }
   if (!video) return;
   document.body.classList.add("is-banner-video");
   playScentVideo(video);
   startBannerDistort(video);
+}
+
+function nextScentLink() {
+  const next = nextScent();
+  const lines = state.lang === "en" ? ["Discover", t(next.name)] : ["Keşfedin", t(next.name)];
+  return `
+    <a class="scent-next-link" href="${siteUrl(`scent/${next.id}`)}">
+      <span class="scent-next-title">
+        <span>${lines[0]}</span>
+        <span>${lines[1]}</span>
+      </span>
+    </a>
+  `;
 }
 
 function escapeScentText(value) {
@@ -492,6 +525,7 @@ function render() {
           <span class="discover-more-line">${(state.site.ui[state.lang].discoverHomeLines || ["Discover", "Joy Scent"])[0]}</span>
           <span class="discover-more-line">${(state.site.ui[state.lang].discoverHomeLines || ["Discover", "Joy Scent"])[1]}</span>
         </a>
+        ${isVerticalScent() ? nextScentLink() : ""}
       </div>
     </section>
   `;

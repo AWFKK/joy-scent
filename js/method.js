@@ -9,6 +9,7 @@ const state = {
   wheelDelta: 0,
   wheelTimer: 0,
   leaveTimer: 0,
+  vapours: [],
 };
 
 function t(value) {
@@ -31,8 +32,13 @@ async function loadMethod() {
 
 function bindEvents() {
   bindSiteChrome();
+  const stage = document.querySelector(".method-stage");
+  const cards = document.querySelector(".method-cards");
+  if (stage) stage.addEventListener("scroll", resetStageScroll);
+  if (cards) cards.addEventListener("scroll", resetStageScroll);
   window.addEventListener("wheel", onWheel, { passive: false });
   window.addEventListener("keydown", onKey);
+  window.addEventListener("resize", () => state.vapours.forEach((vapour) => vapour && vapour.resize()));
   window.addEventListener("touchstart", (event) => {
     state.touchY = event.touches[0].clientY;
   }, { passive: true });
@@ -70,14 +76,19 @@ function onKey(event) {
 }
 
 function go(direction) {
-  if (state.locked) return;
-  const next = state.index + direction;
-  const last = state.site.method.steps.length - 1;
+  goTo(state.index + direction);
+}
+
+function goTo(next) {
+  if (state.locked || next === state.index) return;
+  const direction = next > state.index ? 1 : -1;
+  const last = state.site.method.steps.length;
   if (next < 0 || next > last) return;
   state.locked = true;
   const leavingIndex = state.index;
   state.index = next;
   paintCards();
+  resetStageScroll();
   window.clearTimeout(state.leaveTimer);
   document.querySelectorAll(".method-card.is-leaving").forEach((card) => {
     card.classList.remove("is-leaving");
@@ -97,7 +108,15 @@ function go(direction) {
   }
   window.setTimeout(() => {
     state.locked = false;
+    resetStageScroll();
   }, 1180);
+}
+
+function resetStageScroll() {
+  const stage = document.querySelector(".method-stage");
+  const cards = document.querySelector(".method-cards");
+  if (stage) stage.scrollTop = 0;
+  if (cards) cards.scrollTop = 0;
 }
 
 function setLanguage(lang) {
@@ -111,7 +130,7 @@ function render() {
   const method = site.method;
   document.documentElement.lang = state.lang;
   document.title = `${method.title} — Joy Scent`;
-  document.querySelector('meta[name="description"]').setAttribute("content", t(method.intro));
+  document.querySelector('meta[name="description"]').setAttribute("content", t(method.lead));
   document.getElementById("skip-link").textContent = ui("skip");
   renderBrand(site);
   document.getElementById("menu-toggle").setAttribute("aria-label", ui("menu"));
@@ -142,21 +161,62 @@ function renderMenuContact() {
   renderMenuContactPanel(state.site, state.lang);
 }
 
-function renderCards() {
-  const steps = state.site.method.steps;
-  document.getElementById("method-cards").innerHTML = steps.map((step, index) => `
-    <article class="method-card ${index % 2 ? "is-right" : "is-left"}" data-index="${index}">
-      <div class="method-card-media" data-bg="${assetUrl(step.image)}"></div>
+function slides() {
+  const method = state.site.method;
+  return [{ ...method, id: "opening", isOpening: true }, ...method.steps];
+}
+
+function methodSlide(slide, index) {
+  const last = index === state.site.method.steps.length;
+  const side = slide.isOpening ? "is-opening" : index % 2 ? "is-left" : "is-right";
+  const copy = slide.isOpening
+    ? `
+        <p class="method-card-kicker">${t(slide.kicker)}</p>
+        <h1>${t(slide.headline)}</h1>
+        <p class="method-card-text">${t(slide.lead)}</p>
+        <button class="method-card-cta" type="button" data-go="1">${t(slide.start)}</button>`
+    : `
+        <p class="method-card-kicker"><span>${slide.index}</span>${slide.code}</p>
+        <h2>${t(slide.title)}</h2>
+        <p class="method-card-lead">${t(slide.lead)}</p>
+        <p class="method-card-text">${t(slide.blurb)}</p>
+        <ul class="method-card-points">${(t(slide.points) || []).map(methodPoint).join("")}</ul>
+        ${last ? `<a class="method-card-cta" href="${siteUrl("inquiry.html")}">${t(state.site.method.cta)}</a>` : ""}`;
+  return `
+    <article class="method-card ${side}" data-index="${index}" id="method-${slide.id}">
+      <div class="method-card-media" data-bg="${assetUrl(slide.image)}" style="background-position:${(slide.focus ?? 0.5) * 100}% 50%">
+        ${slide.vapour ? '<canvas class="method-vapour" aria-hidden="true"></canvas>' : ""}
+      </div>
       <div class="method-card-veil"></div>
-      <div class="method-card-copy">
-        <p class="method-card-kicker">${step.index} — ${step.code}</p>
-        <h1>${t(step.title)}</h1>
-        <p class="method-card-text">${t(step.blurb)}</p>
-        <p class="method-card-goal">${ui("goalLabel")} · ${t(step.goal)}</p>
+      <div class="method-card-copy">${copy}
       </div>
     </article>
+  `;
+}
+
+// "Lobi · Forest Edge" is shown as a label with its value on the right.
+function methodPoint(point) {
+  const [label, value] = point.split(" · ");
+  return `<li><span>${label}</span>${value ? `<b>${value}</b>` : ""}</li>`;
+}
+
+function renderCards() {
+  const list = slides();
+  state.vapours.forEach((vapour) => vapour && vapour.stop());
+  document.getElementById("method-cards").innerHTML = list.map(methodSlide).join("");
+  document.getElementById("method-progress").innerHTML = state.site.method.steps.map((step, index) => `
+    <button type="button" data-go="${index + 1}"><span>${step.index}</span><em>${t(step.short)}</em></button>
   `).join("");
+  const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  state.vapours = list.map((slide, index) => {
+    const canvas = document.querySelector(`.method-card[data-index="${index}"] .method-vapour`);
+    return canvas && !still ? createVapour(canvas, slide.vapour, slide.focus ?? 0.5) : null;
+  });
+  document.querySelectorAll("[data-go]").forEach((button) => {
+    button.addEventListener("click", () => goTo(Number(button.dataset.go)));
+  });
   paintCards();
+  resetStageScroll();
 }
 
 function paintCards() {
@@ -165,14 +225,22 @@ function paintCards() {
     card.classList.toggle("is-active", index === state.index);
     card.classList.toggle("is-past", index < state.index);
     card.classList.toggle("is-next", index > state.index);
+    card.inert = index !== state.index;
     const media = card.querySelector(".method-card-media");
     if (media && media.dataset.bg && Math.abs(index - state.index) <= 1 && !media.style.backgroundImage) {
       media.style.backgroundImage = `url('${media.dataset.bg}')`;
     }
   });
-  const total = String(state.site.method.steps.length).padStart(2, "0");
-  const current = String(state.index + 1).padStart(2, "0");
-  document.getElementById("method-progress").textContent = `${current} / ${total}`;
+  state.vapours.forEach((vapour, index) => {
+    if (vapour) vapour[index === state.index ? "start" : "stop"]();
+  });
+  document.querySelectorAll("#method-progress button").forEach((button) => {
+    const step = Number(button.dataset.go);
+    button.classList.toggle("is-active", step === state.index);
+    button.classList.toggle("is-done", step < state.index);
+    if (step === state.index) button.setAttribute("aria-current", "step");
+    else button.removeAttribute("aria-current");
+  });
 }
 
 loadMethod().catch((error) => {

@@ -623,28 +623,126 @@ function renderSectors() {
   bindSectorPage();
 }
 
+function storyParagraphs(value) {
+  return [].concat(t(value)).map((line) => `<p>${line}</p>`).join("");
+}
+
 function renderStory() {
   const data = state.site.story;
   document.title = `${t(data.title)} — Joy Scent`;
   document.querySelector('meta[name="description"]').setAttribute("content", t(data.intro));
-  document.getElementById("page-kicker").textContent = state.site.brand.founder;
-  document.getElementById("page-title").textContent = t(data.title);
-  document.getElementById("page-intro").textContent = t(data.intro);
-  document.getElementById("story-quote").innerHTML = `${t(data.quote)}<cite>${state.site.brand.founder}</cite>`;
-  document.getElementById("story-portrait").innerHTML = data.portrait
-    ? `<img src="${assetUrl(data.portrait)}" alt="${state.site.brand.founder}" />`
-    : `<img src="${assetUrl("assets/images/logo-stacked.png")}" alt="${state.site.brand.name}" />`;
-  document.getElementById("story-timeline").innerHTML = data.timeline.map((item) => `
-    <li><strong>${typeof item.year === "string" ? item.year : t(item.year)}</strong><span>${t(item)}</span></li>
-  `).join("");
-  const why = state.site.why;
-  document.getElementById("story-why").innerHTML = `
-    <h2>${t(why.title)}</h2>
-    <p>${t(why.body)}</p>
-    <ul class="why-points">
-      ${(t(why.points) || []).map((point) => `<li>${point}</li>`).join("")}
-    </ul>
+  document.getElementById("main").innerHTML = `
+    <section class="founder-hero founder-wrap">
+      <div class="founder-hero-title">
+        <p class="founder-label">${t(data.title)}</p>
+        <h1>${t(data.hero.title)}</h1>
+      </div>
+      <figure class="founder-portrait">
+        <img src="${assetUrl(data.portrait)}" width="1000" height="1250" alt="${data.hero.name}, ${t(data.hero.role)}" />
+        <figcaption><strong>${data.hero.name}</strong><span>${t(data.hero.role)}</span></figcaption>
+      </figure>
+      <p class="founder-lead">${t(data.intro)}</p>
+    </section>
+
+    <section class="founder-beginning founder-wrap">
+      <div class="founder-split" data-reveal>
+        <h2>${t(data.beginning.title)}</h2>
+        <div class="founder-text">${storyParagraphs(data.beginning.body)}</div>
+      </div>
+      <ol class="founder-timeline" data-reveal>
+        ${data.timeline.map((item) => `<li><strong>${t(item.year)}</strong><span>${t(item)}</span></li>`).join("")}
+      </ol>
+    </section>
+
+    <section class="founder-band">
+      <img src="${assetUrl(data.luxury.image)}" alt="" loading="lazy" />
+      <div class="founder-band-copy" data-reveal>
+        <h2>${t(data.luxury.title)}</h2>
+        ${storyParagraphs(data.luxury.body)}
+      </div>
+    </section>
+
+    <section class="founder-journey">
+      <div class="founder-wrap founder-split" data-reveal>
+        <div>
+          <h2>${t(data.journey.title)}</h2>
+          <p class="founder-lead">${t(data.journey.lead)}</p>
+        </div>
+        <div>
+          <ol class="founder-steps">
+            ${data.journey.steps.map((step) => `<li>${t(step)}</li>`).join("")}
+          </ol>
+          <p class="founder-journey-close">${t(data.journey.close)}</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="founder-palette">
+      <div class="founder-wrap founder-split" data-reveal>
+        <h2>${t(data.palette.title)}</h2>
+        <div class="founder-text">
+          ${storyParagraphs(data.palette.body)}
+          <a class="founder-link" href="${siteUrl("pyramids.html")}">${t(data.palette.link)}</a>
+        </div>
+      </div>
+      <ul class="founder-notes">
+        ${data.palette.notes.map((note) => `
+          <li><img src="${assetUrl(note.image)}" alt="" loading="lazy" /><span>${t(note.name)}</span></li>
+        `).join("")}
+      </ul>
+    </section>
+
+    <section class="founder-band is-tall">
+      <img src="${assetUrl(data.whole.image)}" alt="" loading="lazy" />
+      <div class="founder-band-copy" data-reveal>
+        <h2>${t(data.whole.title)}</h2>
+        ${storyParagraphs(data.whole.body)}
+        <a class="founder-link" href="${siteUrl("method.html")}">${t(data.whole.link)}</a>
+      </div>
+    </section>
+
+    <section class="founder-trust founder-wrap" data-reveal>
+      <h2>${t(data.trust.title)}</h2>
+      <ul>
+        ${data.trust.items.map((item) => `<li><strong>${t(item.name)}</strong><span>${t(item)}</span></li>`).join("")}
+      </ul>
+    </section>
+
+    <section class="founder-identity founder-wrap">
+      <div class="founder-split" data-reveal>
+        <h2>${t(data.identity.title)}</h2>
+        <div class="founder-text">${storyParagraphs(data.identity.body)}</div>
+      </div>
+      <blockquote data-reveal>${t(data.quote)}<cite>${data.hero.name}</cite></blockquote>
+    </section>
+
+    <section class="founder-closing">
+      <img src="${assetUrl(data.closing.image)}" alt="" loading="lazy" />
+      <div data-reveal>
+        <h2>${t(data.closing.title)}</h2>
+        ${storyParagraphs(data.closing.body)}
+        <a class="sector-cta" href="${siteUrl("inquiry.html")}">${t(data.closing.cta)}</a>
+      </div>
+    </section>
   `;
+  revealStory();
+}
+
+function revealStory() {
+  const blocks = document.querySelectorAll("[data-reveal]");
+  if (!("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.remove("is-waiting");
+      observer.unobserve(entry.target);
+    });
+  }, { rootMargin: "0px 0px -8% 0px" });
+  blocks.forEach((block) => {
+    if (block.getBoundingClientRect().top < window.innerHeight) return;
+    block.classList.add("is-waiting");
+    observer.observe(block);
+  });
 }
 
 loadPage().catch((error) => {

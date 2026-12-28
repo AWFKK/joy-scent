@@ -88,7 +88,7 @@
       ],
       "pyramidsLabel": "Koku Piramitleri",
       "sectorsLabel": "Sektörler",
-      "storyLabel": "Hikâye",
+      "storyLabel": "Hikâyemiz",
       "goalLabel": "Amaç",
       "pyramidBaseNotes": "Dip notalar"
     },
@@ -160,7 +160,7 @@
       ],
       "pyramidsLabel": "Scent Pyramids",
       "sectorsLabel": "Sectors",
-      "storyLabel": "Story",
+      "storyLabel": "Our story",
       "goalLabel": "Goal",
       "pyramidBaseNotes": "Base Notes"
     }
@@ -219,8 +219,8 @@
     {
       "id": "story",
       "href": "#story",
-      "tr": "Hikâye",
-      "en": "Story"
+      "tr": "Hikâyemiz",
+      "en": "Our story"
     },
     {
       "id": "quote",
@@ -1318,14 +1318,14 @@
         "index": "01",
         "id": "analyze",
         "code": "ANALYZE",
-        "image": "assets/images/method/01-analyze.jpg",
+        "image": "assets/images/method/scene-01-analyze.jpg",
         "title": {
           "tr": "Mekân Analizi",
           "en": "Space Analysis"
         },
         "blurb": {
-          "tr": "Mimari yapı, alan büyüklüğü, hava akışı, kullanıcı profili ve marka kimliği incelenir.",
-          "en": "Architecture, area size, air flow, user profile, and brand identity are studied."
+          "tr": "Her mekân farklı nefes alır. Havanın nasıl dolaştığına, misafirinizin kim olduğuna ve markanızın ne söylediğine bakarız.",
+          "en": "Every space breathes differently. We look at how the air moves, who your guests are and what your brand says."
         },
         "goal": {
           "tr": "Mekânın karakterini anlamak.",
@@ -1333,33 +1333,42 @@
         },
         "points": {
           "tr": [
-            "Mekânın mimarisi",
-            "Her alanın ölçüsü",
+            "Mimari yapı",
+            "Alan büyüklüğü",
             "Hava akışı",
-            "Misafir ve ziyaretçi profili",
+            "Misafir profili",
             "Marka kimliği"
           ],
           "en": [
-            "Architecture of the space",
+            "Architecture",
             "Size of each area",
             "Air flow",
-            "Guest and visitor profile",
+            "Guest profile",
             "Brand identity"
           ]
+        },
+        "short": {
+          "tr": "Analiz",
+          "en": "Analyze"
+        },
+        "focus": 0.8,
+        "lead": {
+          "tr": "Önce mekânınızı tanırız.",
+          "en": "First, we get to know your space."
         }
       },
       {
         "index": "02",
         "id": "design",
         "code": "DESIGN",
-        "image": "assets/images/method/02-design.jpg",
+        "image": "assets/images/method/scene-02-design.jpg",
         "title": {
           "tr": "Olfaktif Tasarım",
           "en": "Olfactory Design"
         },
         "blurb": {
-          "tr": "Koku karakteri ve koku aileleri belirlenir, her alana ayrı bir koku planlanır. Lobi: Forest Edge · Spa: Lotus Season · Fitness: FRZ WTR.",
-          "en": "Scent character and families are set, with a separate scent planned for each area. Lobby: Forest Edge · Spa: Lotus Season · Fitness: FRZ WTR."
+          "tr": "Koku ailelerini ve karakteri seçer, alanlarınıza göre dağıtırız. Hepsi ayrı kokar, hepsi aynı markayı anlatır.",
+          "en": "We choose the scent families and character, then assign them to your areas. Each smells different, all tell the same brand story."
         },
         "goal": {
           "tr": "Mekânın koku mimarisini oluşturmak.",
@@ -1367,29 +1376,38 @@
         },
         "points": {
           "tr": [
-            "Kokunun karakteri",
-            "Koku aileleri",
-            "Alana göre koku: Lobi Forest Edge, Spa Lotus Season, Fitness FRZ WTR"
+            "Lobi · Forest Edge",
+            "Spa · Lotus Season",
+            "Fitness · FRZ WTR"
           ],
           "en": [
-            "Scent character",
-            "Scent families",
-            "Zoning: Lobby Forest Edge, Spa Lotus Season, Fitness FRZ WTR"
+            "Lobby · Forest Edge",
+            "Spa · Lotus Season",
+            "Fitness · FRZ WTR"
           ]
+        },
+        "short": {
+          "tr": "Tasarım",
+          "en": "Design"
+        },
+        "focus": 0.2,
+        "lead": {
+          "tr": "Her alana kendi kokusunu veririz.",
+          "en": "We give each area its own scent."
         }
       },
       {
         "index": "03",
         "id": "diffuse",
         "code": "DIFFUSE",
-        "image": "assets/images/method/03-diffuse.jpg",
+        "image": "assets/images/method/scene-03-diffuse.jpg",
         "title": {
           "tr": "Teknoloji ve Difüzyon",
           "en": "Technology and Diffusion"
         },
         "blurb": {
-          "tr": "Doğru difüzyon sistemi seçilir, makine yerleşim planı hazırlanır ve koku mekânın her köşesine eşit yayılır.",
-          "en": "The right diffusion system is chosen, a machine placement plan is prepared, and the scent spreads evenly through the space."
+          "tr": "Mekânınıza uygun cihaz doğru noktaya yerleşir. Koku ince bir buhar olarak yükselir ve her köşeye eşit yayılır.",
+          "en": "The right device goes in the right spot. The scent rises as a fine vapour and spreads evenly to every corner."
         },
         "goal": {
           "tr": "Kokunun dengeli yayılması.",
@@ -1397,29 +1415,64 @@
         },
         "points": {
           "tr": [
-            "Mekâna uygun difüzyon sistemi",
+            "Uygun difüzyon sistemi",
             "Makine yerleşim planı",
-            "Kokunun alana eşit yayılması"
+            "Eşit yayılım"
           ],
           "en": [
             "The right diffusion system",
             "Machine placement plan",
-            "Even spread across the area"
+            "Even spread"
           ]
-        }
+        },
+        "short": {
+          "tr": "Difüzyon",
+          "en": "Diffuse"
+        },
+        "focus": 0.83,
+        "lead": {
+          "tr": "Koku, havaya karışır.",
+          "en": "The scent joins the air."
+        },
+        "vapour": [
+          {
+            "path": [
+              [
+                0.742,
+                0.285
+              ],
+              [
+                0.7,
+                0.1
+              ],
+              [
+                0.56,
+                0.28
+              ],
+              [
+                0.02,
+                0.06
+              ]
+            ],
+            "width": [
+              0.008,
+              0.075
+            ]
+          }
+        ]
       },
       {
         "index": "04",
         "id": "calibrate",
         "code": "CALIBRATE",
-        "image": "assets/images/method/04-calibrate.jpg",
+        "image": "assets/images/method/scene-04-calibrate.jpg",
         "title": {
           "tr": "Koku Kalibrasyonu",
           "en": "Scent Calibration"
         },
         "blurb": {
-          "tr": "Yoğunluk, zamanlama ve alan ayarları yapılır. Koku ne az ne fazla, tam olması gerektiği kadar.",
-          "en": "Intensity, timing, and area settings are tuned. The scent is neither too light nor too strong."
+          "tr": "Kokunun yoğunluğunu ve çalışma saatlerini alan alan ayarlarız. Misafiriniz onu fark eder, ama asla yorulmaz.",
+          "en": "We set the intensity and running hours area by area. Your guests notice the scent, but never tire of it."
         },
         "goal": {
           "tr": "Kokunun doğru yoğunlukta algılanması.",
@@ -1436,20 +1489,55 @@
             "Timing and schedules",
             "Optimization per area"
           ]
-        }
+        },
+        "short": {
+          "tr": "Kalibrasyon",
+          "en": "Calibrate"
+        },
+        "focus": 0.2,
+        "lead": {
+          "tr": "Ne az, ne fazla.",
+          "en": "Never too little, never too much."
+        },
+        "vapour": [
+          {
+            "path": [
+              [
+                0.285,
+                0.285
+              ],
+              [
+                0.285,
+                0.18
+              ],
+              [
+                0.265,
+                0.1
+              ],
+              [
+                0.285,
+                -0.04
+              ]
+            ],
+            "width": [
+              0.006,
+              0.045
+            ]
+          }
+        ]
       },
       {
         "index": "05",
         "id": "maintain",
         "code": "MAINTAIN",
-        "image": "assets/images/method/05-maintain.jpg",
+        "image": "assets/images/method/scene-05-maintain.jpg",
         "title": {
           "tr": "Süreklilik",
           "en": "Continuity"
         },
         "blurb": {
-          "tr": "Kartuş değişimi, periyodik kontrol ve performans takibiyle deneyim her gün aynı kalır.",
-          "en": "Cartridge changes, periodic checks, and performance tracking keep the experience the same every day."
+          "tr": "Kartuşu değiştirir, cihazı düzenli olarak kontrol ederiz. Size yalnızca kokunun keyfi kalır.",
+          "en": "We replace the cartridge and check the device regularly. All that is left for you is to enjoy the scent."
         },
         "goal": {
           "tr": "Deneyimin sürekliliğini sağlamak.",
@@ -1466,13 +1554,120 @@
             "Periodic checks",
             "Performance optimization"
           ]
-        }
+        },
+        "short": {
+          "tr": "Süreklilik",
+          "en": "Maintain"
+        },
+        "focus": 0.86,
+        "lead": {
+          "tr": "İlk günkü gibi kalır.",
+          "en": "It stays as it was on day one."
+        },
+        "vapour": [
+          {
+            "path": [
+              [
+                0.803,
+                0.155
+              ],
+              [
+                0.803,
+                0.1
+              ],
+              [
+                0.82,
+                0.06
+              ],
+              [
+                0.815,
+                -0.04
+              ]
+            ],
+            "width": [
+              0.006,
+              0.035
+            ]
+          }
+        ]
       }
     ],
     "selection": {
       "tr": "Seçim; mimari, alan ölçüsü, hava akışı, misafir profili ve marka kimliğiyle başlar. Ardından koku ailesi, karakter ve alana göre kullanım belirlenir. IFRA ve IFF standartlarına uygun süreçlerle profil netleştirilir, diffüzör yerleşimi ve yoğunluk ayarlanır.",
       "en": "Selection begins with architecture, room size, air flow, guest profile, and brand identity. The scent family, character, and use by area are then set. The profile is refined through IFRA and IFF aligned processes, then diffusion and intensity are calibrated."
-    }
+    },
+    "kicker": {
+      "tr": "Joy Scent Method™",
+      "en": "Joy Scent Method™"
+    },
+    "headline": {
+      "tr": "Beş adımda, mekânınıza özel koku",
+      "en": "A scent made for your space, in five steps"
+    },
+    "lead": {
+      "tr": "Mekânınızı tanırız, kokusunu tasarlarız ve havada her gün aynı güzellikte yaşatırız.",
+      "en": "We get to know your space, design its scent and keep it just as beautiful in the air every day."
+    },
+    "image": "assets/images/method/scene-00-method.jpg",
+    "start": {
+      "tr": "Yöntemi keşfedin",
+      "en": "Explore the method"
+    },
+    "cta": {
+      "tr": "Mekânınız için görüşelim",
+      "en": "Let's talk about your space"
+    },
+    "vapour": [
+      {
+        "path": [
+          [
+            0.545,
+            0.49
+          ],
+          [
+            0.66,
+            0.52
+          ],
+          [
+            0.78,
+            0.36
+          ],
+          [
+            1.02,
+            0.36
+          ]
+        ],
+        "width": [
+          0.012,
+          0.05
+        ]
+      },
+      {
+        "path": [
+          [
+            0.455,
+            0.49
+          ],
+          [
+            0.36,
+            0.52
+          ],
+          [
+            0.32,
+            0.33
+          ],
+          [
+            0.1,
+            0.25
+          ]
+        ],
+        "width": [
+          0.012,
+          0.045
+        ]
+      }
+    ],
+    "focus": 0.5
   },
   "sectors": {
     "title": {
@@ -7356,41 +7551,253 @@
   },
   "story": {
     "title": {
-      "tr": "Hikâye",
-      "en": "Story"
+      "tr": "Hikâyemiz",
+      "en": "Our story"
     },
     "intro": {
-      "tr": "Joy Scent, lüks ve premium mekânlar için özel koku tasarımları ve kurumsal kokulandırma hizmetleri sunar. İç mimari, estetik ve duyularla bütünleşen kokularla mekânın atmosferini yeniden tanımlar. İş ortaklarından aldığı güçle, 2002’den bu yana oluşan koku ekosistemi içinde IFRA ve IFF tarafından sertifikalandırılmış süreçler ve ürün kalitesi belgelerine sahiptir. Dünyaca bilinen İtalyan ve Fransız parfümörlerin notaları, markanın talebine uygun bir koku profilinde bir araya getirilir.",
-      "en": "Joy Scent creates custom scents and corporate scenting for luxury and premium spaces. The work joins interior architecture, aesthetics, and the senses to redefine a place. With its partners, it has worked in the scent ecosystem since 2002, with IFRA and IFF certified processes and product quality documents. Notes from Italian and French perfumers are composed into a scent profile that fits the brand."
+      "tr": "Bazı insanlar bir odaya girdiğinde önce rengi görür, bazıları sesi duyar. Gamze Sayın ise önce kokuyu okur.",
+      "en": "Some people enter a room and see the colour first. Others hear the sound. Gamze Sayın reads the scent."
     },
     "quote": {
-      "tr": "Mekânlarınızı unutulmaz kılmak ve markanızı güçlendirmek için yanınızdayız.",
-      "en": "We are here to make your spaces unforgettable and to strengthen your brand."
+      "tr": "Her mekânın bir ruhu vardır. Ben onu kokusuyla hatırlatırım.",
+      "en": "Every space has a soul. I bring it back to mind through its scent."
     },
-    "portrait": "",
+    "portrait": "assets/images/story/gamze-portrait.jpg",
+    "hero": {
+      "title": {
+        "tr": "Mekânın ruhunu koklayan kadın",
+        "en": "The woman who senses the soul of a space"
+      },
+      "name": "Gamze Sayın",
+      "role": {
+        "tr": "Joy Scent kurucusu",
+        "en": "Founder of Joy Scent"
+      }
+    },
+    "beginning": {
+      "title": {
+        "tr": "Güçlü bir burun, bitmeyen bir merak",
+        "en": "A gifted nose, an endless curiosity"
+      },
+      "body": {
+        "tr": [
+          "Gamze Sayın, küçük yaşlardan itibaren mekânları ve insanları koku üzerinden çözümlemeye başladı. Bu doğal ilgi zamanla bitmeyen bir merağa dönüştü: koku ve kimlik üzerine okudu, denedi, öğrendi.",
+          "Koku ve mekânsal analiz konularında yurt içinde ve yurt dışında, online ve yüz yüze çok sayıda eğitime ve oturuma katıldı. Bu merakın yanına, sahadan gelen bir deneyim de eklendi."
+        ],
+        "en": [
+          "From an early age, Gamze Sayın began to understand spaces and people through scent. That natural interest grew into a lasting curiosity: she read, tested and learned about scent and identity.",
+          "She has attended many courses and sessions on scent and spatial analysis, in Turkey and abroad, online and in person. Experience in the field then joined that curiosity."
+        ]
+      }
+    },
     "timeline": [
       {
-        "year": "2002",
-        "tr": "İş ortaklarıyla oluşan koku ekosistemi; IFRA ve IFF sertifikalı süreçler.",
-        "en": "A scent ecosystem built with partners, with IFRA and IFF certified processes."
+        "year": {
+          "tr": "Küçük yaşlar",
+          "en": "Early years"
+        },
+        "tr": "Mekânları ve insanları kokularıyla tanımaya başladı.",
+        "en": "She began to know spaces and people by their scent."
       },
       {
         "year": {
-          "tr": "Nota",
-          "en": "Notes"
+          "tr": "11 yıl",
+          "en": "11 years"
         },
-        "tr": "İtalyan ve Fransız parfümörlerin notalarıyla mekâna özel koku profili.",
-        "en": "A scent profile for each space, composed from Italian and French perfumer notes."
+        "tr": "Turizm sektöründe çalıştı, mekân ile misafir arasındaki ilişkiyi yakından gördü.",
+        "en": "She worked in tourism and saw the bond between a space and its guest up close."
       },
       {
         "year": {
-          "tr": "Marka",
-          "en": "Brand"
+          "tr": "Haziran 2023",
+          "en": "June 2023"
         },
-        "tr": "Lüks ve premium mekânlar için özel koku tasarımı ve kurumsal kokulandırma.",
-        "en": "Custom scent design and corporate scenting for luxury and premium spaces."
+        "tr": "Kurucusu olduğu Joy Scent ile bu birikimi tek bir amaca yöneltti: kurumsal kokulandırma.",
+        "en": "With Joy Scent, the company she founded, she turned it all to one purpose: scenting for business."
       }
-    ]
+    ],
+    "luxury": {
+      "image": "assets/images/sectors/alan-otel-lounge.jpg",
+      "title": {
+        "tr": "Lüks, nefesle tamamlanır",
+        "en": "Luxury is complete with a breath"
+      },
+      "body": {
+        "tr": "Mermeri, ışığı, kumaşı herkes görür. Kapıdan girildiği an hissedilen özen ise kokudadır. Görünmez, ama mekândan geriye en çok o kalır.",
+        "en": "Everyone sees the marble, the light, the fabric. The care you feel the moment you walk in is in the scent. It cannot be seen, yet it is what stays with you."
+      }
+    },
+    "journey": {
+      "title": {
+        "tr": "Bir yolculuk tasarlamak",
+        "en": "Designing a journey"
+      },
+      "lead": {
+        "tr": "Gamze Sayın için koku tasarımı, bir koku seçmek değil bir yolculuk kurmaktır.",
+        "en": "For Gamze Sayın, scent design is not choosing a scent. It is building a journey."
+      },
+      "steps": [
+        {
+          "tr": "Önce mekânın ruhunu çözer.",
+          "en": "First, she reads the soul of the space."
+        },
+        {
+          "tr": "Sonra mekânın karar vericisine, misafirini nereye götürmek istediğini sorar.",
+          "en": "Then she asks its owner where they want to take their guest."
+        },
+        {
+          "tr": "Cevabı aldıktan sonra, misafirin mekânda geçirdiği her dakikayı mutlulukla dolduracak kokuları tasarlar.",
+          "en": "With the answer in hand, she designs the scents that fill every minute of the visit with happiness."
+        }
+      ],
+      "close": {
+        "tr": "Bir yanda mekânın ruhu, öbür yanda misafirin mutluluğu vardır. Gamze Sayın, ikisinin arasındaki yolu çizer.",
+        "en": "On one side is the soul of the space, on the other the happiness of the guest. Gamze Sayın draws the path between them."
+      }
+    },
+    "palette": {
+      "title": {
+        "tr": "Bir ressamın paleti gibi",
+        "en": "Like a painter’s palette"
+      },
+      "body": {
+        "tr": "Gamze Sayın’ın da bir paleti var, renkleri kokulardan oluşur. Erişebildiği koku kütüphanelerinde 5.000’e yakın koku bulunur; hepsinin notaları ve piramitleri her tasarıma kaynak olur. Bu zenginlik, mekâna hazır bir cevap değil, o mekâna özel bir cevap bulmak içindir.",
+        "en": "Gamze Sayın has a palette too, and its colours are scents. The scent libraries within her reach hold nearly 5,000 scents, and the notes and pyramids of each one feed every design. That wealth is there to find an answer made for one space, never a ready one."
+      },
+      "link": {
+        "tr": "Koku piramitlerini görün",
+        "en": "See the scent pyramids"
+      },
+      "notes": [
+        {
+          "image": "assets/images/pyramids/notes/vip-3-alt.jpg",
+          "name": {
+            "tr": "Amber",
+            "en": "Amber"
+          }
+        },
+        {
+          "image": "assets/images/pyramids/notes/co-so-kalp.jpg",
+          "name": {
+            "tr": "Gül",
+            "en": "Rose"
+          }
+        },
+        {
+          "image": "assets/images/pyramids/notes/forest-edge-alt.jpg",
+          "name": {
+            "tr": "Sedir",
+            "en": "Cedar"
+          }
+        },
+        {
+          "image": "assets/images/pyramids/notes/krc-frc-ust.jpg",
+          "name": {
+            "tr": "Greyfurt",
+            "en": "Grapefruit"
+          }
+        },
+        {
+          "image": "assets/images/pyramids/notes/vip-1-kalp.jpg",
+          "name": {
+            "tr": "İris",
+            "en": "Iris"
+          }
+        },
+        {
+          "image": "assets/images/pyramids/notes/odoriferous-alt.jpg",
+          "name": {
+            "tr": "Kahve",
+            "en": "Coffee"
+          }
+        },
+        {
+          "image": "assets/images/pyramids/notes/vip-13-kalp.jpg",
+          "name": {
+            "tr": "Yasemin",
+            "en": "Jasmine"
+          }
+        }
+      ]
+    },
+    "whole": {
+      "image": "assets/images/method/02-design.jpg",
+      "title": {
+        "tr": "Küçük resme değil, büyük resme bakmak",
+        "en": "Seeing the whole picture"
+      },
+      "body": {
+        "tr": [
+          "Onu farklı kılan, bütüne bakabilmesi. Kokuya olan ilgisini mimari deneyimiyle birleştirir, mekânı derinlemesine analiz eder. Bazen koku tasarımının yanında, mekânın dokusuna dokunan güncellemeler de yapılır. Çünkü bir mekânın kokusu, mimarisinden ve atmosferinden ayrı düşünülemez.",
+          "Birlikte çalıştığı OFB ailesiyle, Joy Scent Metodolojisi’ni kullanarak pek çok firmaya mekânsal koku tasarımı yaptı. Belirlenen strateji yılın 12 ayı mekânın hedefleri için çalışır. Sonuç bazen ciroya, bazen müşteri, bazen de çalışan memnuniyetine dönüşür."
+        ],
+        "en": [
+          "What sets her apart is the ability to see the whole. She joins her interest in scent with architectural experience and studies the space in depth. Sometimes the work also touches the texture of the space itself, because its scent cannot be separated from its architecture and atmosphere.",
+          "Together with the OFB family, and using the Joy Scent Method, she has designed scents for the spaces of many companies. The strategy works for the goals of the space 12 months a year. The result may show in revenue, in customer satisfaction or in employee satisfaction."
+        ]
+      },
+      "link": {
+        "tr": "Joy Scent Metodolojisi",
+        "en": "The Joy Scent Method"
+      }
+    },
+    "trust": {
+      "title": {
+        "tr": "Güven, kokunun ilk notasıdır",
+        "en": "Trust is the first note"
+      },
+      "items": [
+        {
+          "name": "IFRA",
+          "tr": "Tasarımlarda kullanılan ürünlerin tamamı uluslararası IFRA standartlarına uygun üretilir.",
+          "en": "All products used in the designs are made to international IFRA standards."
+        },
+        {
+          "name": {
+            "tr": "MSDS ve SDS",
+            "en": "MSDS and SDS"
+          },
+          "tr": "Ürünlerin güvenliği raporlarla belgelenir.",
+          "en": "Product safety is documented with reports."
+        },
+        {
+          "name": "OFB",
+          "tr": "İş ortağımız OFB, 11 sertifika ve 2 kalite belgesiyle üretim yapar.",
+          "en": "Our partner OFB manufactures with 11 certificates and 2 quality documents."
+        }
+      ]
+    },
+    "identity": {
+      "title": {
+        "tr": "Koku bir kimliktir",
+        "en": "Scent is an identity"
+      },
+      "body": {
+        "tr": [
+          "Gamze Sayın’a göre her mekânın olduğu gibi her bireyin de bir koku kimliği vardır. Bir kişinin seçtiği koku tek başına bir gösterge değildir; kıyafetinden aksesuarına, makyajından duruşuna kadar bir bütünün parçasıdır.",
+          "Kendisi de tek bir kokuya bağlı değildir. Güne, havaya ve ortama göre seçer. Bazen çiçeksi bir koku ona çok güzel gelir, bazen yoğun bir misk."
+        ],
+        "en": [
+          "For Gamze Sayın, every person has a scent identity, just as every space does. The scent someone chooses is not a sign on its own; it is part of a whole, from clothes and accessories to make-up and posture.",
+          "She is not tied to a single scent either. She chooses by the day, the weather and the setting. Sometimes a floral feels just right, sometimes a deep musk."
+        ]
+      }
+    },
+    "closing": {
+      "image": "assets/images/sectors/candle.jpg",
+      "title": {
+        "tr": "Bir an için “Joy”",
+        "en": "For a moment, “Joy”"
+      },
+      "body": {
+        "tr": "Joy Scent’in adı da buradan gelir. Her tasarımın sonunda aranan şey aynıdır: Mekânın sahibi hedefine ulaşsın, kapıdan giren herkes de bir an için “Joy” desin.",
+        "en": "This is where the name Joy Scent comes from. Every design ends with the same wish: that the owner of the space reaches their goal, and that everyone who walks in says “Joy”, if only for a moment."
+      },
+      "cta": {
+        "tr": "Mekânınızı dinleyelim",
+        "en": "Let us listen to your space"
+      }
+    }
   },
   "why": {
     "title": {
