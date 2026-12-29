@@ -5039,4 +5039,10 @@ html, body { min-height: 100%; }
     left: 0;
     right: 0;
   }
+  .founder-beginning.founder-wrap,
+  .founder-trust.founder-wrap,
+  .founder-identity.founder-wrap {
+    padding-left: 10vw;
+    padding-right: 10vw;
+  }
 }
