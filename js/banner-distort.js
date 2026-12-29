@@ -17,17 +17,32 @@ const bannerDistort = {
   mouse: { x: -1, y: -1, lastX: 0, lastY: 0, vx: 0, vy: 0, moved: false, lastTime: 0 },
 };
 
+const BANNER_REVEAL_TIME = 0.2;
+
+function bannerVideoHasPicture(video) {
+  return Boolean(video)
+    && video.readyState >= 2
+    && !video.paused
+    && video.currentTime >= BANNER_REVEAL_TIME;
+}
+
 function setBannerVideoReady(video) {
   if (!video) return;
-  const show = () => {
-    if (video.readyState >= 2) document.body.classList.add("is-banner-ready");
+  const reveal = () => {
+    if (!bannerVideoHasPicture(video)) return false;
+    document.body.classList.add("is-banner-ready");
+    return true;
   };
-  if (video.readyState >= 2) {
-    show();
-    return;
-  }
-  video.addEventListener("loadeddata", show, { once: true });
-  video.addEventListener("playing", show, { once: true });
+  if (reveal() || video.dataset.bannerWatch === "1") return;
+  video.dataset.bannerWatch = "1";
+  const watch = () => {
+    if (reveal()) return;
+    if (typeof video.requestVideoFrameCallback === "function") video.requestVideoFrameCallback(watch);
+    else window.requestAnimationFrame(watch);
+  };
+  video.addEventListener("playing", watch);
+  video.addEventListener("timeupdate", reveal);
+  watch();
 }
 
 function resetBannerVideoReady() {
@@ -228,7 +243,7 @@ function drawBannerDistort() {
   }
   const gl = bannerDistort.gl;
   const video = bannerDistort.video;
-  if (!gl || !video || video.readyState < 2 || !bannerDistort.flow) {
+  if (!gl || !video || !bannerVideoHasPicture(video) || !bannerDistort.flow) {
     bannerDistort.frame = requestAnimationFrame(drawBannerDistort);
     return;
   }

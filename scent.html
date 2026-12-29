@@ -17,6 +17,14 @@
     <link rel="preload" href="assets/fonts/InstrumentSans-Regular.ttf" as="font" type="font/ttf" crossorigin />
     <link rel="preload" href="assets/fonts/InstrumentSans-Medium.ttf" as="font" type="font/ttf" crossorigin />
     <link rel="preload" as="image" href="assets/video/index-loop-poster.jpg" />
+    <style>
+      html, body { background: #120c0a; }
+      .site-banner { position: fixed; inset: 0; background: #120c0a url("assets/video/index-loop-poster.jpg") center / cover no-repeat; }
+      .banner-poster, .banner-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+      .banner-video { opacity: 0; background: #120c0a url("assets/video/index-loop-poster.jpg") center / cover no-repeat; }
+      .is-banner-ready .banner-video { opacity: 1; }
+      .is-banner-distort.is-banner-ready .banner-video { opacity: 0; }
+    </style>
     <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body class="scent-page is-banner-video">
@@ -42,6 +50,7 @@
     </div>
 
     <div class="site-banner banner-media" id="site-banner" aria-hidden="true">
+      <img class="banner-poster" src="assets/video/index-loop-poster.jpg" alt="" />
       <video class="banner-video" id="banner-video" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="assets/video/index-loop-poster.jpg">
         <source src="assets/video/index-loop-mobile.mp4" type="video/mp4" media="(max-width: 980px)" />
         <source src="assets/video/index-loop.mp4" type="video/mp4" />

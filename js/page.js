@@ -102,6 +102,14 @@ function pyramidNoteImage(key, band) {
   return assetUrl(`assets/images/pyramids/notes/${key}${suffix}.jpg`);
 }
 
+function pyramidNoteBandPicture(key) {
+  return `
+        <picture>
+          <source media="(max-width: 980px)" srcset="${pyramidNoteImage(key)}">
+          <img src="${pyramidNoteImage(key, true)}" alt="" loading="lazy" decoding="async" style="filter:${pyramidFilter()}">
+        </picture>`;
+}
+
 function pyramidImageAlt(layer) {
   return t(layer.imageNote || layer.lead);
 }
@@ -233,7 +241,7 @@ function renderPyramidList() {
         <div class="pyramid-series-veil" aria-hidden="true"></div>
         <div class="pyramid-series-grid">
           <h2>${pyramidLabel(series.name, "en-US")}</h2>
-          <ul class="pyramid-names">${names}</ul>
+          <ul class="pyramid-names" style="--rows:${Math.ceil(series.scents.length / 2)}">${names}</ul>
         </div>
       </section>
     `;
@@ -261,7 +269,7 @@ function renderPyramidDetail(entry, prev, next) {
     const data = scent.layers[layer.key];
     return `
       <button type="button" class="pyramid-band pyramid-note-band pyramid-note-${layer.key}" data-layer="${layer.index}">
-        <img src="${pyramidNoteImage(data.image, true)}" alt="" loading="lazy" decoding="async" style="filter:${pyramidFilter()}">
+        ${pyramidNoteBandPicture(data.image)}
         <span class="pyramid-band-veil is-strong" aria-hidden="true"></span>
         <span class="pyramid-band-count">${pyramidCopy(layer.key)}</span>
         <span class="pyramid-band-line">${pyramidNoteLine(data)}</span>

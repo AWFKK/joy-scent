@@ -263,14 +263,14 @@
       "id": "swedish",
       "index": "01",
       "series": "Premium",
-      "image": "assets/images/pyramids/notes/sweetish-ust.jpg",
+      "image": "assets/images/flow/swedish-hero.jpg",
       "name": {
         "tr": "SWEETISH",
         "en": "SWEETISH"
       },
       "sector": {
-        "tr": "Seçki",
-        "en": "Selection"
+        "tr": "Butik otel",
+        "en": "Boutique hotel"
       },
       "line": {
         "tr": "Limon ve lavantayla açılan, gül ve mügeyle dinginleşen, paçuli, tonka ve vanilyayla kalan bir koku.",
@@ -297,71 +297,72 @@
       "story": [
         {
           "heading": {
-            "tr": "Lavanta",
-            "en": "Lavender"
+            "tr": "Dingin oda",
+            "en": "The quiet room"
           },
           "sub": {
-            "tr": "Açılış",
-            "en": "The opening"
+            "tr": "Limonun ışığı, lavantanın sakinliği.",
+            "en": "The light of lemon, the calm of lavender."
           },
           "detail": {
-            "tr": "Limon, Lavanta bu katmanı kurar.",
-            "en": "Lemon, Lavender set this layer."
+            "tr": "Kapı kapandığında gün dışarıda kalır. Ferah bir açılış odayı uyandırır, lavanta hemen ardından sesi kısar.",
+            "en": "When the door closes, the day stays outside. A fresh opening wakes the room, then lavender lowers its voice."
           },
-          "image": "assets/images/pyramids/notes/sweetish-ust.jpg"
+          "image": "assets/images/flow/swedish-portrait.jpg",
+          "focus": "50% 69%"
         },
         {
           "heading": {
-            "tr": "Gül",
-            "en": "Rose"
+            "tr": "Tatlı bir derinlik",
+            "en": "A sweet depth"
           },
           "sub": {
-            "tr": "Kalp",
-            "en": "The heart"
+            "tr": "Paçuli, tonka ve vanilya.",
+            "en": "Patchouli, tonka, and vanilla."
           },
           "detail": {
-            "tr": "Gül, Müge bu katmanı kurar.",
-            "en": "Rose, Lily of the Valley set this layer."
+            "tr": "Bambu çubuklar kokuyu saatlerce aynı ölçüde bırakır. Gül kaybolurken tonkanın tatlı sıcaklığı öne çıkar.",
+            "en": "Bamboo reeds release the scent evenly for hours. As the rose fades, the sweet warmth of tonka steps forward."
           },
-          "image": "assets/images/pyramids/notes/sweetish-kalp.jpg"
+          "image": "assets/images/flow/swedish-wide.jpg"
         },
         {
           "heading": {
-            "tr": "Tonka Çekirdeği",
-            "en": "Tonka Bean"
+            "tr": "Tonka çekirdeği",
+            "en": "Tonka bean"
           },
           "sub": {
-            "tr": "Dip",
-            "en": "The base"
+            "tr": "Kokunun hafızada kalan yanı.",
+            "en": "The part that stays in memory."
           },
           "detail": {
-            "tr": "Paçuli, Tonka Çekirdeği, Vanilya bu katmanı kurar.",
-            "en": "Patchouli, Tonka Bean, Vanilla set this layer."
+            "tr": "Bademi ve vanilyayı andıran bu nota kokuya yuvarlak bir bitiş verir. Mekâna sıcaklık katar, ağırlaştırmaz.",
+            "en": "Close to almond and vanilla, this note gives the scent a rounded finish. It warms the space without weighing on it."
           },
-          "image": "assets/images/pyramids/notes/sweetish-alt.jpg"
+          "image": "assets/images/flow/swedish-note.jpg"
         }
       ],
       "finale": {
         "heading": {
-          "tr": "SWEETISH",
-          "en": "SWEETISH"
+          "tr": "Koridor",
+          "en": "The corridor"
         },
         "sub": {
-          "tr": "Odunsu, aromatik",
-          "en": "Woody, aromatic"
+          "tr": "Misafir odasına varmadan dinlenir.",
+          "en": "The guest rests before reaching the room."
         },
         "detail": {
-          "tr": "Limon ve lavantayla açılan, gül ve mügeyle dinginleşen, paçuli, tonka ve vanilyayla kalan bir koku.",
-          "en": "A scent that opens with lemon and lavender, calms with rose and lily of the valley, and stays with patchouli, tonka, and vanilla."
+          "tr": "Gül ve müge ortak alanlarda ince bir iz bırakır. Dinginlik koridorda başlar.",
+          "en": "Rose and lily of the valley leave a fine trace in shared spaces. Calm begins in the corridor."
         },
-        "image": "assets/images/pyramids/notes/sweetish-kalp.jpg"
+        "image": "assets/images/flow/swedish-closing.jpg"
       },
       "products": [
         "p-room-perfume",
         "p-room-mist",
         "p-car-perfume"
       ],
-      "hero": "assets/images/pyramids/notes/sweetish-ust.jpg",
+      "hero": "assets/images/flow/swedish-hero.jpg",
       "keyNotes": {
         "tr": [
           "Lavanta",
@@ -379,14 +380,14 @@
       "id": "night-blue",
       "index": "02",
       "series": "Premium",
-      "image": "assets/images/pyramids/notes/night-blue-ust.jpg",
+      "image": "assets/images/flow/night-blue-hero.jpg",
       "name": {
         "tr": "NIGHT BLUE",
         "en": "NIGHT BLUE"
       },
       "sector": {
-        "tr": "Seçki",
-        "en": "Selection"
+        "tr": "Teras lounge",
+        "en": "Terrace lounge"
       },
       "line": {
         "tr": "Bergamot ve yeşil çayla açılan, çiçeklerle derinleşen, amber ve sedirle kalan ferah bir koku.",
@@ -413,18 +414,34 @@
       "story": [
         {
           "heading": {
-            "tr": "Bergamot",
-            "en": "Bergamot"
+            "tr": "Mavi saat",
+            "en": "The blue hour"
           },
           "sub": {
-            "tr": "Açılış",
-            "en": "The opening"
+            "tr": "Şehir ışıklarını yakarken.",
+            "en": "As the city turns on its lights."
           },
           "detail": {
-            "tr": "Bergamot, Limon, Mandalina, Yeşil Çay bu katmanı kurar.",
-            "en": "Bergamot, Lemon, Mandarin, Green Tea set this layer."
+            "tr": "Bergamot ve mandalina akşam serinliğine karışır. Yeşil çay havayı berrak tutar.",
+            "en": "Bergamot and mandarin join the evening air. Green tea keeps it clear."
           },
-          "image": "assets/images/pyramids/notes/night-blue-ust.jpg"
+          "image": "assets/images/flow/night-blue-portrait.jpg",
+          "focus": "50% 83%"
+        },
+        {
+          "heading": {
+            "tr": "Gece yolculuğu",
+            "en": "Night journey"
+          },
+          "sub": {
+            "tr": "Lacivert deri, sakin bir yol.",
+            "en": "Navy leather, a quiet road."
+          },
+          "detail": {
+            "tr": "Zambak ve yasemin kapalı alanda yumuşakça açılır. Araç, günün geri kalanından ayrı bir yere dönüşür.",
+            "en": "Lily and jasmine open softly in the closed space. The car becomes a place apart from the rest of the day."
+          },
+          "image": "assets/images/flow/night-blue-wide.jpg"
         },
         {
           "heading": {
@@ -432,52 +449,37 @@
             "en": "Jasmine"
           },
           "sub": {
-            "tr": "Kalp",
-            "en": "The heart"
+            "tr": "Geceyi bekleyen çiçek.",
+            "en": "The flower that waits for night."
           },
           "detail": {
-            "tr": "Zambak, Yasemin, Gül, Ananas bu katmanı kurar.",
-            "en": "Lily, Jasmine, Rose, Pineapple set this layer."
+            "tr": "Zambak, gül ve ananasla birlikte kokunun kalbini kurar. Çiçeksi, hafif meyvemsi ve zariftir.",
+            "en": "With lily, rose, and pineapple it forms the heart of the scent. Floral, lightly fruity, and elegant."
           },
-          "image": "assets/images/pyramids/notes/night-blue-kalp.jpg"
-        },
-        {
-          "heading": {
-            "tr": "Sandal Ağacı",
-            "en": "Sandalwood"
-          },
-          "sub": {
-            "tr": "Dip",
-            "en": "The base"
-          },
-          "detail": {
-            "tr": "Amber, Misk, Sandal Ağacı, Sedir Ağacı bu katmanı kurar.",
-            "en": "Amber, Musk, Sandalwood, Cedar set this layer."
-          },
-          "image": "assets/images/pyramids/notes/night-blue-alt.jpg"
+          "image": "assets/images/flow/night-blue-note.jpg"
         }
       ],
       "finale": {
         "heading": {
-          "tr": "NIGHT BLUE",
-          "en": "NIGHT BLUE"
+          "tr": "Gecenin izi",
+          "en": "The trace of night"
         },
         "sub": {
-          "tr": "Narenciye, aromatik",
-          "en": "Citrus, aromatic"
+          "tr": "Amber, misk ve sedir.",
+          "en": "Amber, musk, and cedar."
         },
         "detail": {
-          "tr": "Bergamot ve yeşil çayla açılan, çiçeklerle derinleşen, amber ve sedirle kalan ferah bir koku.",
-          "en": "A fresh scent that opens with bergamot and green tea, deepens with flowers, and stays with amber and cedar."
+          "tr": "Narenciye çekildiğinde odunsu bir sıcaklık kalır. Sohbet uzar, kimse saate bakmaz.",
+          "en": "When the citrus withdraws, a woody warmth remains. Conversations run long and nobody checks the time."
         },
-        "image": "assets/images/pyramids/notes/night-blue-kalp.jpg"
+        "image": "assets/images/flow/night-blue-closing.jpg"
       },
       "products": [
         "p-room-perfume",
         "p-room-mist",
         "p-car-perfume"
       ],
-      "hero": "assets/images/pyramids/notes/night-blue-ust.jpg",
+      "hero": "assets/images/flow/night-blue-hero.jpg",
       "keyNotes": {
         "tr": [
           "Bergamot",
@@ -495,14 +497,14 @@
       "id": "vip-2",
       "index": "03",
       "series": "VIP",
-      "image": "assets/images/pyramids/notes/vip-2-ust.jpg",
+      "image": "assets/images/flow/vip-2-hero.jpg",
       "name": {
         "tr": "VIP 2",
         "en": "VIP 2"
       },
       "sector": {
-        "tr": "VIP",
-        "en": "VIP"
+        "tr": "Süit",
+        "en": "Suite"
       },
       "line": {
         "tr": "Bergamot ve yeşil notalarla açılan, iris ve gülle derinleşen, yasemin ve kedi otu çiçeğiyle kalan bir koku.",
@@ -514,8 +516,8 @@
       },
       "notes": {
         "head": {
-          "tr": "Bergamot, Yeşil",
-          "en": "Bergamot, Green"
+          "tr": "Bergamot, Yeşil Notalar",
+          "en": "Bergamot, Green Notes"
         },
         "heart": {
           "tr": "İris, Müge, Gül",
@@ -529,71 +531,72 @@
       "story": [
         {
           "heading": {
+            "tr": "Süitte ilk an",
+            "en": "First moment in the suite"
+          },
+          "sub": {
+            "tr": "İris, camdan gelen akşam ışığı.",
+            "en": "Iris, evening light through the window."
+          },
+          "detail": {
+            "tr": "Bergamotun canlılığı yerini irise bırakır. Süit, misafirini adıyla karşılar gibi kokar.",
+            "en": "The brightness of bergamot gives way to iris. The suite smells as if it greets its guest by name."
+          },
+          "image": "assets/images/flow/vip-2-portrait.jpg",
+          "focus": "50% 78%"
+        },
+        {
+          "heading": {
+            "tr": "Gül ve iris",
+            "en": "Rose and iris"
+          },
+          "sub": {
+            "tr": "Çiçeklerin en zarif hâli.",
+            "en": "Flowers at their most elegant."
+          },
+          "detail": {
+            "tr": "Bambu çubuklar kokuyu odaya damla damla bırakır. Gül açılır, müge onu hafifletir.",
+            "en": "Bamboo reeds release the scent drop by drop. Rose opens and lily of the valley lightens it."
+          },
+          "image": "assets/images/flow/vip-2-wide.jpg"
+        },
+        {
+          "heading": {
             "tr": "Bergamot",
             "en": "Bergamot"
           },
           "sub": {
-            "tr": "Açılış",
-            "en": "The opening"
+            "tr": "Yeşil notalarla gelen ferahlık.",
+            "en": "Freshness carried by green notes."
           },
           "detail": {
-            "tr": "Bergamot, Yeşil bu katmanı kurar.",
-            "en": "Bergamot, Green set this layer."
+            "tr": "İlk nefes canlı ve doğaldır. Çiçeklere yer açar, sonra sessizce geri çekilir.",
+            "en": "The first breath is lively and natural. It makes room for the flowers, then quietly withdraws."
           },
-          "image": "assets/images/pyramids/notes/vip-2-ust.jpg"
-        },
-        {
-          "heading": {
-            "tr": "İris",
-            "en": "Iris"
-          },
-          "sub": {
-            "tr": "Kalp",
-            "en": "The heart"
-          },
-          "detail": {
-            "tr": "İris, Müge, Gül bu katmanı kurar.",
-            "en": "Iris, Lily of the Valley, Rose set this layer."
-          },
-          "image": "assets/images/pyramids/notes/vip-2-kalp.jpg"
-        },
-        {
-          "heading": {
-            "tr": "Yasemin",
-            "en": "Jasmine"
-          },
-          "sub": {
-            "tr": "Dip",
-            "en": "The base"
-          },
-          "detail": {
-            "tr": "Yasemin, Kedi Otu Çiçeği bu katmanı kurar.",
-            "en": "Jasmine, Valerian Flower set this layer."
-          },
-          "image": "assets/images/pyramids/notes/vip-2-alt.jpg"
+          "image": "assets/images/flow/vip-2-note.jpg"
         }
       ],
       "finale": {
         "heading": {
-          "tr": "VIP 2",
-          "en": "VIP 2"
+          "tr": "Yatak başı",
+          "en": "The bedside"
         },
         "sub": {
-          "tr": "Çiçeksi",
-          "en": "Floral"
+          "tr": "Taze çarşaf, beyaz çiçekler.",
+          "en": "Fresh linen, white flowers."
         },
         "detail": {
-          "tr": "Bergamot ve yeşil notalarla açılan, iris ve gülle derinleşen, yasemin ve kedi otu çiçeğiyle kalan bir koku.",
-          "en": "A scent that opens with bergamot and green notes, deepens with iris and rose, and stays with jasmine and valerian flower."
+          "tr": "Yasemin ve kedi otu çiçeği odada kalır. Misafir bakımı görmeden önce koklar.",
+          "en": "Jasmine and valerian flower remain in the room. The guest smells the care before seeing it."
         },
-        "image": "assets/images/pyramids/notes/vip-2-kalp.jpg"
+        "image": "assets/images/flow/vip-2-closing.jpg"
       },
       "products": [
         "p-room-perfume",
         "p-room-mist",
         "p-car-perfume"
       ],
-      "hero": "assets/images/pyramids/notes/vip-2-ust.jpg",
+      "hero": "assets/images/flow/vip-2-hero.jpg",
       "keyNotes": {
         "tr": [
           "Bergamot",
@@ -611,14 +614,14 @@
       "id": "betty",
       "index": "04",
       "series": "Premium",
-      "image": "assets/images/pyramids/notes/betty-ust.jpg",
+      "image": "assets/images/flow/betty-hero.jpg",
       "name": {
         "tr": "BETTY",
         "en": "BETTY"
       },
       "sector": {
-        "tr": "Seçki",
-        "en": "Selection"
+        "tr": "Pastane ve kafe",
+        "en": "Patisserie and cafe"
       },
       "line": {
         "tr": "Portakal, ahududu ve şeftaliyle açılan, yaseminle zarifleşen, vanilya ve beyaz miskle kalan neşeli bir koku.",
@@ -645,71 +648,72 @@
       "story": [
         {
           "heading": {
-            "tr": "Şeftali",
-            "en": "Peach"
+            "tr": "Neşeli bir masa",
+            "en": "A joyful table"
           },
           "sub": {
-            "tr": "Açılış",
-            "en": "The opening"
+            "tr": "Şeftali, ahududu, bir dal yasemin.",
+            "en": "Peach, raspberry, a sprig of jasmine."
           },
           "detail": {
-            "tr": "Portakal, Ahududu, Şeftali bu katmanı kurar.",
-            "en": "Orange, Raspberry, Peach set this layer."
+            "tr": "Portakal ortamı uyandırır, meyveler gülümsetir. İçeri giren herkes bir şey daha söylemek ister.",
+            "en": "Orange wakes the room and the fruit makes it smile. Everyone who comes in wants to order one more thing."
           },
-          "image": "assets/images/pyramids/notes/betty-ust.jpg"
+          "image": "assets/images/flow/betty-portrait.jpg",
+          "focus": "50% 72%"
         },
         {
           "heading": {
-            "tr": "Yasemin",
-            "en": "Jasmine"
+            "tr": "Meyve ve çiçek",
+            "en": "Fruit and flower"
           },
           "sub": {
-            "tr": "Kalp",
-            "en": "The heart"
+            "tr": "Tatlı ama hafif.",
+            "en": "Sweet, yet light."
           },
           "detail": {
-            "tr": "Yasemin, Müge bu katmanı kurar.",
-            "en": "Jasmine, Lily of the Valley set this layer."
+            "tr": "Yasemin ve müge meyvenin şekerini inceltir. Bambu çubuklar bu dengeyi gün boyu korur.",
+            "en": "Jasmine and lily of the valley refine the sweetness of the fruit. Bamboo reeds keep the balance all day."
           },
-          "image": "assets/images/pyramids/notes/betty-kalp.jpg"
+          "image": "assets/images/flow/betty-wide.jpg"
         },
         {
           "heading": {
-            "tr": "Vanilya",
-            "en": "Vanilla"
+            "tr": "Ahududu",
+            "en": "Raspberry"
           },
           "sub": {
-            "tr": "Dip",
-            "en": "The base"
+            "tr": "Kokunun en canlı rengi.",
+            "en": "The brightest colour of the scent."
           },
           "detail": {
-            "tr": "Vanilya, Beyaz Misk bu katmanı kurar.",
-            "en": "Vanilla, White Musk set this layer."
+            "tr": "Portakal ve şeftaliyle birlikte ilk karşılamayı yapar. Taze, sulu ve neşelidir.",
+            "en": "With orange and peach it gives the first welcome. Fresh, juicy, and joyful."
           },
-          "image": "assets/images/pyramids/notes/betty-alt.jpg"
+          "image": "assets/images/flow/betty-note.jpg"
         }
       ],
       "finale": {
         "heading": {
-          "tr": "BETTY",
-          "en": "BETTY"
+          "tr": "Günbatımı",
+          "en": "Sunset"
         },
         "sub": {
-          "tr": "Meyveli, çiçeksi",
-          "en": "Fruity, floral"
+          "tr": "Tavan açık, yol uzun.",
+          "en": "The roof is open, the road is long."
         },
         "detail": {
-          "tr": "Portakal, ahududu ve şeftaliyle açılan, yaseminle zarifleşen, vanilya ve beyaz miskle kalan neşeli bir koku.",
-          "en": "A joyful scent that opens with orange, raspberry, and peach, turns elegant with jasmine, and stays with vanilla and white musk."
+          "tr": "Vanilya ve beyaz misk akşam ışığında ısınır. Neşe yumuşar, ama bitmez.",
+          "en": "Vanilla and white musk grow warm in the evening light. The joy softens, but it does not end."
         },
-        "image": "assets/images/pyramids/notes/betty-kalp.jpg"
+        "image": "assets/images/flow/betty-closing.jpg"
       },
       "products": [
         "p-room-perfume",
         "p-room-mist",
         "p-car-perfume"
       ],
-      "hero": "assets/images/pyramids/notes/betty-ust.jpg",
+      "hero": "assets/images/flow/betty-hero.jpg",
       "keyNotes": {
         "tr": [
           "Şeftali",
@@ -727,14 +731,14 @@
       "id": "vip-8",
       "index": "05",
       "series": "VIP",
-      "image": "assets/images/pyramids/notes/vip-8-ust.jpg",
+      "image": "assets/images/flow/vip-8-hero.jpg",
       "name": {
         "tr": "VIP 8",
         "en": "VIP 8"
       },
       "sector": {
-        "tr": "VIP",
-        "en": "VIP"
+        "tr": "Otel lobisi",
+        "en": "Hotel lobby"
       },
       "line": {
         "tr": "Mügeyle açılan, sandal ağacı ve sedirle derinleşen, amber, misk ve vanilyayla kalan sıcak bir odunsu koku.",
@@ -761,71 +765,72 @@
       "story": [
         {
           "heading": {
+            "tr": "Şömine başı",
+            "en": "By the fireplace"
+          },
+          "sub": {
+            "tr": "Ahşap, deri ve ağır akan bir akşam.",
+            "en": "Wood, leather, and a slow evening."
+          },
+          "detail": {
+            "tr": "Sandal ağacı ve sedir odayı sarar. Koltuğa oturan kalkmak istemez.",
+            "en": "Sandalwood and cedar wrap the room. Whoever sits down does not want to get up."
+          },
+          "image": "assets/images/flow/vip-8-portrait.jpg",
+          "focus": "50% 96%"
+        },
+        {
+          "heading": {
+            "tr": "Koyu yeşil",
+            "en": "Deep green"
+          },
+          "sub": {
+            "tr": "Yolun üstünde sakin bir orman.",
+            "en": "A quiet forest along the road."
+          },
+          "detail": {
+            "tr": "Paçuli ve sedir, deri kokusunun arasından yükselir. Yolculuk sessiz ve güvenli hissettirir.",
+            "en": "Patchouli and cedar rise through the leather. The ride feels quiet and safe."
+          },
+          "image": "assets/images/flow/vip-8-wide.jpg"
+        },
+        {
+          "heading": {
             "tr": "Müge",
-            "en": "Lily of the Valley"
+            "en": "Lily of the valley"
           },
           "sub": {
-            "tr": "Açılış",
-            "en": "The opening"
+            "tr": "Ahşabın içindeki ışık.",
+            "en": "The light inside the wood."
           },
           "detail": {
-            "tr": "Müge bu katmanı kurar.",
-            "en": "Lily of the Valley set this layer."
+            "tr": "Koku yumuşak bir çiçekle açılır. Bu parlaklık, odunsu kalbe incelik katar.",
+            "en": "The scent opens with a soft flower. Its brightness brings finesse to the woody heart."
           },
-          "image": "assets/images/pyramids/notes/vip-8-ust.jpg"
-        },
-        {
-          "heading": {
-            "tr": "Sandal Ağacı",
-            "en": "Sandalwood"
-          },
-          "sub": {
-            "tr": "Kalp",
-            "en": "The heart"
-          },
-          "detail": {
-            "tr": "Sandal Ağacı, Paçuli, Sedir Ağacı bu katmanı kurar.",
-            "en": "Sandalwood, Patchouli, Cedar set this layer."
-          },
-          "image": "assets/images/pyramids/notes/vip-8-kalp.jpg"
-        },
-        {
-          "heading": {
-            "tr": "Amber",
-            "en": "Amber"
-          },
-          "sub": {
-            "tr": "Dip",
-            "en": "The base"
-          },
-          "detail": {
-            "tr": "Amber, Misk, Vanilya bu katmanı kurar.",
-            "en": "Amber, Musk, Vanilla set this layer."
-          },
-          "image": "assets/images/pyramids/notes/vip-8-alt.jpg"
+          "image": "assets/images/flow/vip-8-note.jpg"
         }
       ],
       "finale": {
         "heading": {
-          "tr": "VIP 8",
-          "en": "VIP 8"
+          "tr": "Lobi",
+          "en": "The lobby"
         },
         "sub": {
-          "tr": "Odunsu",
-          "en": "Woody"
+          "tr": "İlk izlenim, resepsiyona varmadan başlar.",
+          "en": "The first impression begins before the front desk."
         },
         "detail": {
-          "tr": "Mügeyle açılan, sandal ağacı ve sedirle derinleşen, amber, misk ve vanilyayla kalan sıcak bir odunsu koku.",
-          "en": "A warm woody scent that opens with lily of the valley, deepens with sandalwood and cedar, and stays with amber, musk, and vanilla."
+          "tr": "Amber, misk ve vanilya girişte sıcak bir iz bırakır. Sistem arka planda çalışır, akılda kalan histir.",
+          "en": "Amber, musk, and vanilla leave a warm trace at the entrance. The system works in the background and the feeling stays."
         },
-        "image": "assets/images/pyramids/notes/vip-8-kalp.jpg"
+        "image": "assets/images/flow/vip-8-closing.jpg"
       },
       "products": [
         "p-room-perfume",
         "p-room-mist",
         "p-car-perfume"
       ],
-      "hero": "assets/images/pyramids/notes/vip-8-ust.jpg",
+      "hero": "assets/images/flow/vip-8-hero.jpg",
       "keyNotes": {
         "tr": [
           "Müge",
@@ -843,7 +848,7 @@
       "id": "krc-frc",
       "index": "06",
       "series": "Premium",
-      "image": "assets/images/pyramids/notes/krc-frc-ust.jpg",
+      "image": "assets/images/flow/krc-frc-hero.jpg",
       "name": {
         "tr": "KRC-FRC",
         "en": "KRC-FRC"
@@ -877,18 +882,34 @@
       "story": [
         {
           "heading": {
-            "tr": "Greyfurt",
-            "en": "Grapefruit"
+            "tr": "Parlak bir merhaba",
+            "en": "A bright hello"
           },
           "sub": {
-            "tr": "Açılış",
-            "en": "The opening"
+            "tr": "Limon ve greyfurt kapıda karşılar.",
+            "en": "Lemon and grapefruit greet you at the door."
           },
           "detail": {
-            "tr": "Limon, Greyfurt bu katmanı kurar.",
-            "en": "Lemon, Grapefruit set this layer."
+            "tr": "İlk nefes ışıltılıdır. Vitrine bakan içeri girer, içeri giren biraz daha kalır.",
+            "en": "The first breath sparkles. Those who look at the window come in, and those who come in stay a little longer."
           },
-          "image": "assets/images/pyramids/notes/krc-frc-ust.jpg"
+          "image": "assets/images/flow/krc-frc-portrait.jpg",
+          "focus": "50% 69%"
+        },
+        {
+          "heading": {
+            "tr": "Pudralı buket",
+            "en": "A powdery bouquet"
+          },
+          "sub": {
+            "tr": "Gül, zambak ve beyaz çiçekler.",
+            "en": "Rose, lily, and white flowers."
+          },
+          "detail": {
+            "tr": "Çiçekler ince bir pudrayla buluşur. Bambu çubuklar bu zarafeti mekâna eşit dağıtır.",
+            "en": "Flowers meet a fine powder. Bamboo reeds spread that elegance evenly through the space."
+          },
+          "image": "assets/images/flow/krc-frc-wide.jpg"
         },
         {
           "heading": {
@@ -896,52 +917,37 @@
             "en": "Lily"
           },
           "sub": {
-            "tr": "Kalp",
-            "en": "The heart"
+            "tr": "Kokunun kalbindeki zarafet.",
+            "en": "The elegance at the heart of the scent."
           },
           "detail": {
-            "tr": "Gül, Beyaz Çiçekler, Yasemin, Zambak, Pudralı Notalar bu katmanı kurar.",
-            "en": "Rose, White Flowers, Jasmine, Lily, Powdery Notes set this layer."
+            "tr": "Gül ve yaseminle yan yana durur. Temiz, çiçeksi ve hafif pudralıdır.",
+            "en": "It stands beside rose and jasmine. Clean, floral, and lightly powdered."
           },
-          "image": "assets/images/pyramids/notes/krc-frc-kalp.jpg"
-        },
-        {
-          "heading": {
-            "tr": "Beyaz Misk",
-            "en": "White Musk"
-          },
-          "sub": {
-            "tr": "Dip",
-            "en": "The base"
-          },
-          "detail": {
-            "tr": "Sedir Ağacı, Beyaz Misk bu katmanı kurar.",
-            "en": "Cedar, White Musk set this layer."
-          },
-          "image": "assets/images/pyramids/notes/krc-frc-alt.jpg"
+          "image": "assets/images/flow/krc-frc-note.jpg"
         }
       ],
       "finale": {
         "heading": {
-          "tr": "KRC-FRC",
-          "en": "KRC-FRC"
+          "tr": "Rafine bir iz",
+          "en": "A refined trace"
         },
         "sub": {
-          "tr": "Çiçeksi, narenciye",
-          "en": "Floral, citrus"
+          "tr": "Kuru sedir, yumuşak beyaz misk.",
+          "en": "Dry cedar, soft white musk."
         },
         "detail": {
-          "tr": "Limon ve greyfurtla açılan, beyaz çiçekler ve pudrayla zarifleşen, sedir ve beyaz miskle kalan bir koku.",
-          "en": "A scent that opens with lemon and grapefruit, turns elegant with white flowers and powder, and stays with cedar and white musk."
+          "tr": "Narenciye geçer, odunsu bir temizlik kalır. Mağazadan çıkan bu kokuyu yanında götürür.",
+          "en": "The citrus passes and a woody cleanness remains. Whoever leaves the store takes it along."
         },
-        "image": "assets/images/pyramids/notes/krc-frc-kalp.jpg"
+        "image": "assets/images/flow/krc-frc-closing.jpg"
       },
       "products": [
         "p-room-perfume",
         "p-room-mist",
         "p-car-perfume"
       ],
-      "hero": "assets/images/pyramids/notes/krc-frc-ust.jpg",
+      "hero": "assets/images/flow/krc-frc-hero.jpg",
       "keyNotes": {
         "tr": [
           "Greyfurt",
@@ -959,7 +965,7 @@
       "id": "vip-4",
       "index": "07",
       "series": "VIP",
-      "image": "assets/images/pyramids/notes/vip-4-ust.jpg",
+      "image": "assets/images/flow/vip-4-hero.jpg",
       "name": {
         "tr": "VIP 4",
         "en": "VIP 4"
@@ -969,7 +975,7 @@
         "en": "Clinic waiting room"
       },
       "line": {
-        "tr": "Şeftali, hindistan cevizi ve narenciyle açılan, müge ve yaseminle zarifleşen, amber ve sandal ağacıyla kalan bir koku.",
+        "tr": "Şeftali, hindistan cevizi ve narenciyeyle açılan, müge ve yaseminle zarifleşen, amber ve sandal ağacıyla kalan bir koku.",
         "en": "A scent that opens with peach, coconut, and citrus, turns elegant with lily of the valley and jasmine, and stays with amber and sandalwood."
       },
       "family": {
@@ -993,71 +999,72 @@
       "story": [
         {
           "heading": {
-            "tr": "Şeftali",
-            "en": "Peach"
+            "tr": "Bekleyişin rahatlığı",
+            "en": "Ease while waiting"
           },
           "sub": {
-            "tr": "Açılış",
-            "en": "The opening"
+            "tr": "Şeftali, hindistan cevizi, taze portakal.",
+            "en": "Peach, coconut, fresh orange."
           },
           "detail": {
-            "tr": "Şeftali, Hindistan Cevizi, Limon, Portakal bu katmanı kurar.",
-            "en": "Peach, Coconut, Lemon, Orange set this layer."
+            "tr": "Aydınlık bir açılış bekleme salonunun gerginliğini alır. Misafir kendini bakımda değil, evinde hisseder.",
+            "en": "A bright opening takes the tension out of the waiting room. The guest feels at home rather than in care."
           },
-          "image": "assets/images/pyramids/notes/vip-4-ust.jpg"
+          "image": "assets/images/flow/vip-4-portrait.jpg",
+          "focus": "50% 79%"
         },
         {
           "heading": {
-            "tr": "Yasemin",
-            "en": "Jasmine"
+            "tr": "Klasik buket",
+            "en": "A classic bouquet"
           },
           "sub": {
-            "tr": "Kalp",
-            "en": "The heart"
+            "tr": "Müge, yasemin, gül ve menekşe.",
+            "en": "Lily of the valley, jasmine, rose, and violet."
           },
           "detail": {
-            "tr": "Müge, Yasemin, Gül, Menekşe bu katmanı kurar.",
-            "en": "Lily of the Valley, Jasmine, Rose, Violet set this layer."
+            "tr": "Çiçekler mekâna davetkâr bir yumuşaklık verir. Bambu çubuklar kokuyu hiç yükseltmeden sürdürür.",
+            "en": "Flowers give the space an inviting softness. Bamboo reeds keep the scent going without ever raising it."
           },
-          "image": "assets/images/pyramids/notes/vip-4-kalp.jpg"
+          "image": "assets/images/flow/vip-4-wide.jpg"
         },
         {
           "heading": {
-            "tr": "Sandal Ağacı",
-            "en": "Sandalwood"
+            "tr": "Hindistan cevizi",
+            "en": "Coconut"
           },
           "sub": {
-            "tr": "Dip",
-            "en": "The base"
+            "tr": "Narenciyenin kremsi yanı.",
+            "en": "The creamy side of citrus."
           },
           "detail": {
-            "tr": "Amber, Misk, Sandal Ağacı, Paçuli, Tonka Çekirdeği bu katmanı kurar.",
-            "en": "Amber, Musk, Sandalwood, Patchouli, Tonka Bean set this layer."
+            "tr": "Limonun canlılığını yumuşatır. Açılış ferah kalır, ama hiç keskinleşmez.",
+            "en": "It softens the brightness of lemon. The opening stays fresh and never turns sharp."
           },
-          "image": "assets/images/pyramids/notes/vip-4-alt.jpg"
+          "image": "assets/images/flow/vip-4-note.jpg"
         }
       ],
       "finale": {
         "heading": {
-          "tr": "VIP 4",
-          "en": "VIP 4"
+          "tr": "Uzun süren rahatlık",
+          "en": "Lasting comfort"
         },
         "sub": {
-          "tr": "Çiçeksi",
-          "en": "Floral"
+          "tr": "Amber, sandal ağacı ve tonka.",
+          "en": "Amber, sandalwood, and tonka."
         },
         "detail": {
-          "tr": "Şeftali, hindistan cevizi ve narenciyle açılan, müge ve yaseminle zarifleşen, amber ve sandal ağacıyla kalan bir koku.",
-          "en": "A scent that opens with peach, coconut, and citrus, turns elegant with lily of the valley and jasmine, and stays with amber and sandalwood."
+          "tr": "Sıcak alt notalar gün boyu mekânda kalır. Bir sonraki ziyaret bu kokuyla hatırlanır.",
+          "en": "Warm base notes stay in the space all day. The next visit is remembered by this scent."
         },
-        "image": "assets/images/pyramids/notes/vip-4-kalp.jpg"
+        "image": "assets/images/flow/vip-4-closing.jpg"
       },
       "products": [
         "p-room-perfume",
         "p-room-mist",
         "p-car-perfume"
       ],
-      "hero": "assets/images/pyramids/notes/vip-4-ust.jpg",
+      "hero": "assets/images/flow/vip-4-hero.jpg",
       "keyNotes": {
         "tr": [
           "Şeftali",
@@ -1075,14 +1082,14 @@
       "id": "eraser",
       "index": "08",
       "series": "Premium",
-      "image": "assets/images/pyramids/notes/eraser-ust.jpg",
+      "image": "assets/images/flow/eraser-hero.jpg",
       "name": {
         "tr": "ERASER",
         "en": "ERASER"
       },
       "sector": {
-        "tr": "Seçki",
-        "en": "Selection"
+        "tr": "Restoran",
+        "en": "Restaurant"
       },
       "line": {
         "tr": "Yeşil yapraklar ve lavantayla açılan, iris ve yaseminle yumuşayan, kahve ve amberle kalan derin bir koku.",
@@ -1109,18 +1116,34 @@
       "story": [
         {
           "heading": {
-            "tr": "Lavanta",
-            "en": "Lavender"
+            "tr": "Gecenin sıcaklığı",
+            "en": "Warmth of the night"
           },
           "sub": {
-            "tr": "Açılış",
-            "en": "The opening"
+            "tr": "Mumlar yanarken masaya eşlik eden koku.",
+            "en": "A scent that joins the table by candlelight."
           },
           "detail": {
-            "tr": "Yeşil Yapraklar, Bergamot, Artemisia, Lavanta bu katmanı kurar.",
-            "en": "Green Leaves, Bergamot, Artemisia, Lavender set this layer."
+            "tr": "Lavanta ve bergamotla açılır, kahve ve vanilyayla koyulaşır. Akşamı uzatan bir sıcaklıktır.",
+            "en": "It opens with lavender and bergamot and deepens with coffee and vanilla. A warmth that prolongs the evening."
           },
-          "image": "assets/images/pyramids/notes/eraser-ust.jpg"
+          "image": "assets/images/flow/eraser-portrait.jpg",
+          "focus": "50% 77%"
+        },
+        {
+          "heading": {
+            "tr": "Koyu ve sıcak",
+            "en": "Dark and warm"
+          },
+          "sub": {
+            "tr": "Kahve çekirdeği, vanilya, bir tutam lavanta.",
+            "en": "Coffee bean, vanilla, a touch of lavender."
+          },
+          "detail": {
+            "tr": "Bambu çubuklar masaların arasına ince bir sıcaklık bırakır. Yemeğin kokusunu örtmez, geceyi tamamlar.",
+            "en": "Bamboo reeds leave a fine warmth between the tables. It never covers the food, it completes the night."
+          },
+          "image": "assets/images/flow/eraser-wide.jpg"
         },
         {
           "heading": {
@@ -1128,52 +1151,37 @@
             "en": "Iris"
           },
           "sub": {
-            "tr": "Kalp",
-            "en": "The heart"
+            "tr": "Sütle yumuşayan bir çiçek.",
+            "en": "A flower softened by milk."
           },
           "detail": {
-            "tr": "Yasemin, Zambak, Süt, Orris bu katmanı kurar.",
-            "en": "Jasmine, Lily, Milk, Orris set this layer."
+            "tr": "Yasemin ve zambakla kremsi bir kalp kurar. Koku burada derinleşir, sesini yükseltmez.",
+            "en": "With jasmine and lily it builds a creamy heart. The scent deepens here without raising its voice."
           },
-          "image": "assets/images/pyramids/notes/eraser-kalp.jpg"
-        },
-        {
-          "heading": {
-            "tr": "Kahve",
-            "en": "Coffee"
-          },
-          "sub": {
-            "tr": "Dip",
-            "en": "The base"
-          },
-          "detail": {
-            "tr": "Kahve, Amber, Sandal Ağacı, Vanilya bu katmanı kurar.",
-            "en": "Coffee, Amber, Sandalwood, Vanilla set this layer."
-          },
-          "image": "assets/images/pyramids/notes/eraser-alt.jpg"
+          "image": "assets/images/flow/eraser-note.jpg"
         }
       ],
       "finale": {
         "heading": {
-          "tr": "ERASER",
-          "en": "ERASER"
+          "tr": "Restoran",
+          "en": "The restaurant"
         },
         "sub": {
-          "tr": "Odunsu, oryantal",
-          "en": "Woody, oriental"
+          "tr": "Karşılama, kapıda başlar.",
+          "en": "The welcome begins at the door."
         },
         "detail": {
-          "tr": "Yeşil yapraklar ve lavantayla açılan, iris ve yaseminle yumuşayan, kahve ve amberle kalan derin bir koku.",
-          "en": "A deep scent that opens with green leaves and lavender, softens with iris and jasmine, and stays with coffee and amber."
+          "tr": "Amber ve sandal ağacı misafire masaya kadar eşlik eder. Yoğunluğu akşamın saatine göre ayarlanır.",
+          "en": "Amber and sandalwood walk the guest to the table. Its strength is set to the hour of the evening."
         },
-        "image": "assets/images/pyramids/notes/eraser-kalp.jpg"
+        "image": "assets/images/flow/eraser-closing.jpg"
       },
       "products": [
         "p-room-perfume",
         "p-room-mist",
         "p-car-perfume"
       ],
-      "hero": "assets/images/pyramids/notes/eraser-ust.jpg",
+      "hero": "assets/images/flow/eraser-hero.jpg",
       "keyNotes": {
         "tr": [
           "Lavanta",
@@ -1191,7 +1199,7 @@
       "id": "co-so",
       "index": "09",
       "series": "Premium",
-      "image": "assets/images/pyramids/notes/co-so-ust.jpg",
+      "image": "assets/images/flow/co-so-hero.jpg",
       "name": {
         "tr": "CO-SO",
         "en": "CO-SO"
@@ -1225,71 +1233,72 @@
       "story": [
         {
           "heading": {
-            "tr": "Portakal",
-            "en": "Orange"
+            "tr": "Öğleden sonra",
+            "en": "The afternoon"
           },
           "sub": {
-            "tr": "Açılış",
-            "en": "The opening"
+            "tr": "Portakal dilimi, eğik gelen güneş.",
+            "en": "A slice of orange, slanting sun."
           },
           "detail": {
-            "tr": "Portakal, Kimyon bu katmanı kurar.",
-            "en": "Orange, Cumin set this layer."
+            "tr": "Portakalın enerjisi kimyonun sıcaklığıyla dengelenir. Lounge, saatin unutulduğu bir yere dönüşür.",
+            "en": "The energy of orange is balanced by the warmth of cumin. The lounge becomes a place where time is forgotten."
           },
-          "image": "assets/images/pyramids/notes/co-so-ust.jpg"
+          "image": "assets/images/flow/co-so-portrait.jpg",
+          "focus": "50% 78%"
         },
         {
           "heading": {
-            "tr": "Gül",
-            "en": "Rose"
+            "tr": "Arka koltuk",
+            "en": "The back seat"
           },
           "sub": {
-            "tr": "Kalp",
-            "en": "The heart"
+            "tr": "Güneş, deri ve baharat.",
+            "en": "Sun, leather, and spice."
           },
           "detail": {
-            "tr": "Karanfil, Yasemin, Gül bu katmanı kurar.",
-            "en": "Carnation, Jasmine, Rose set this layer."
+            "tr": "Amber ve sandal ağacı derinin içinde ısınır. Yolculuk, varılacak yer kadar güzel olur.",
+            "en": "Amber and sandalwood grow warm in the leather. The journey becomes as good as the destination."
           },
-          "image": "assets/images/pyramids/notes/co-so-kalp.jpg"
+          "image": "assets/images/flow/co-so-wide.jpg"
         },
         {
           "heading": {
-            "tr": "Sandal Ağacı",
-            "en": "Sandalwood"
+            "tr": "Karanfil",
+            "en": "Carnation"
           },
           "sub": {
-            "tr": "Dip",
-            "en": "The base"
+            "tr": "Çiçeğin baharatlı yüzü.",
+            "en": "The spicy face of a flower."
           },
           "detail": {
-            "tr": "Amber, Misk, Sandal Ağacı, Vanilya, Paçuli bu katmanı kurar.",
-            "en": "Amber, Musk, Sandalwood, Vanilla, Patchouli set this layer."
+            "tr": "Yasemin ve gülle birlikte kokunun kalbini kurar. Kokuya tutku ve derinlik verir.",
+            "en": "With jasmine and rose it forms the heart of the scent. It brings passion and depth."
           },
-          "image": "assets/images/pyramids/notes/co-so-alt.jpg"
+          "image": "assets/images/flow/co-so-note.jpg"
         }
       ],
       "finale": {
         "heading": {
-          "tr": "CO-SO",
-          "en": "CO-SO"
+          "tr": "Baharat yolu",
+          "en": "The spice route"
         },
         "sub": {
-          "tr": "Odunsu, aromatik",
-          "en": "Woody, aromatic"
+          "tr": "Portakal, kimyon, amber.",
+          "en": "Orange, cumin, amber."
         },
         "detail": {
-          "tr": "Portakal ve kimyonla açılan, gül ve yaseminle derinleşen, amber ve sandal ağacıyla kalan sıcak bir koku.",
-          "en": "A warm scent that opens with orange and cumin, deepens with rose and jasmine, and stays with amber and sandalwood."
+          "tr": "Vanilya ve paçuli baharatı yumuşatır. Geriye sofistike, unutulmaz bir sıcaklık kalır.",
+          "en": "Vanilla and patchouli soften the spice. What remains is a sophisticated, unforgettable warmth."
         },
-        "image": "assets/images/pyramids/notes/co-so-kalp.jpg"
+        "image": "assets/images/flow/co-so-closing.jpg"
       },
       "products": [
         "p-room-perfume",
         "p-room-mist",
         "p-car-perfume"
       ],
-      "hero": "assets/images/pyramids/notes/co-so-ust.jpg",
+      "hero": "assets/images/flow/co-so-hero.jpg",
       "keyNotes": {
         "tr": [
           "Portakal",
@@ -3204,12 +3213,12 @@
     },
     "images": {
       "premium": {
-        "band": "assets/images/pyramids/notes/co-so-alt-b.jpg",
-        "background": "assets/images/pyramids/notes/co-so-alt.jpg"
+        "band": "assets/images/pyramids/series-premium-band.jpg",
+        "background": "assets/images/pyramids/series-premium.jpg"
       },
       "vip": {
-        "band": "assets/images/pyramids/notes/co-so-kalp-b.jpg",
-        "background": "assets/images/pyramids/notes/co-so-kalp.jpg"
+        "band": "assets/images/pyramids/series-vip-band.jpg",
+        "background": "assets/images/pyramids/series-vip.jpg"
       },
       "regular": {
         "band": "assets/images/pyramids/notes/frz-wtr-ust-b.jpg",
@@ -3258,8 +3267,8 @@
                   }
                 ],
                 "imageNote": {
-                  "tr": "Bergamot",
-                  "en": "Bergamot"
+                  "tr": "Limon",
+                  "en": "Lemon"
                 }
               },
               "heart": {
@@ -3287,8 +3296,8 @@
                   }
                 ],
                 "imageNote": {
-                  "tr": "Yasemin",
-                  "en": "Jasmine"
+                  "tr": "Zambak",
+                  "en": "Lily"
                 }
               },
               "base": {
@@ -3316,8 +3325,8 @@
                   }
                 ],
                 "imageNote": {
-                  "tr": "Gül",
-                  "en": "Rose"
+                  "tr": "Sedir Ağacı",
+                  "en": "Cedar"
                 }
               }
             },
@@ -3369,8 +3378,8 @@
                   }
                 ],
                 "imageNote": {
-                  "tr": "Şeftali",
-                  "en": "Peach"
+                  "tr": "Portakal",
+                  "en": "Orange"
                 }
               },
               "heart": {
@@ -3411,8 +3420,8 @@
                   }
                 ],
                 "imageNote": {
-                  "tr": "Ahududu",
-                  "en": "Raspberry"
+                  "tr": "Beyaz Misk",
+                  "en": "White Musk"
                 }
               }
             },
@@ -3481,8 +3490,8 @@
                   }
                 ],
                 "imageNote": {
-                  "tr": "Yeşil yapraklar",
-                  "en": "Green leaves"
+                  "tr": "Gül",
+                  "en": "Rose"
                 }
               },
               "base": {
@@ -3506,8 +3515,8 @@
                   }
                 ],
                 "imageNote": {
-                  "tr": "Tonka Çekirdeği",
-                  "en": "Tonka Bean"
+                  "tr": "Paçuli",
+                  "en": "Patchouli"
                 }
               }
             },
@@ -3592,8 +3601,8 @@
                   }
                 ],
                 "imageNote": {
-                  "tr": "İris",
-                  "en": "Iris"
+                  "tr": "Orris",
+                  "en": "Orris"
                 }
               },
               "base": {
@@ -3724,8 +3733,8 @@
                   }
                 ],
                 "imageNote": {
-                  "tr": "Gül",
-                  "en": "Rose"
+                  "tr": "Beyaz Misk",
+                  "en": "White Musk"
                 }
               }
             },
@@ -3831,8 +3840,8 @@
                   }
                 ],
                 "imageNote": {
-                  "tr": "Karanfil",
-                  "en": "Carnation"
+                  "tr": "Sandal Ağacı",
+                  "en": "Sandalwood"
                 }
               }
             },
@@ -5145,13 +5154,13 @@
                     "en": "Bergamot"
                   },
                   {
-                    "tr": "Yeşil",
-                    "en": "Green"
+                    "tr": "Yeşil Notalar",
+                    "en": "Green Notes"
                   }
                 ],
                 "imageNote": {
-                  "tr": "Bergamot",
-                  "en": "Bergamot"
+                  "tr": "Yeşil Notalar",
+                  "en": "Green Notes"
                 }
               },
               "heart": {
@@ -5175,8 +5184,8 @@
                   }
                 ],
                 "imageNote": {
-                  "tr": "İris",
-                  "en": "Iris"
+                  "tr": "Müge",
+                  "en": "Lily of the Valley"
                 }
               },
               "base": {
@@ -5196,8 +5205,8 @@
                   }
                 ],
                 "imageNote": {
-                  "tr": "Kedi Otu Çiçeği",
-                  "en": "Valerian Flower"
+                  "tr": "Yasemin",
+                  "en": "Jasmine"
                 }
               }
             },
@@ -5224,7 +5233,7 @@
               "en": "Floral"
             },
             "tag": {
-              "tr": "Şeftali, hindistan cevizi ve narenciyle açılan, müge ve yaseminle zarifleşen, amber ve sandal ağacıyla kalan bir koku.",
+              "tr": "Şeftali, hindistan cevizi ve narenciyeyle açılan, müge ve yaseminle zarifleşen, amber ve sandal ağacıyla kalan bir koku.",
               "en": "A scent that opens with peach, coconut, and citrus, turns elegant with lily of the valley and jasmine, and stays with amber and sandalwood."
             },
             "layers": {
@@ -5253,8 +5262,8 @@
                   }
                 ],
                 "imageNote": {
-                  "tr": "Müge",
-                  "en": "Lily of the Valley"
+                  "tr": "Limon",
+                  "en": "Lemon"
                 }
               },
               "heart": {
@@ -5315,8 +5324,8 @@
                   }
                 ],
                 "imageNote": {
-                  "tr": "Beyaz çiçekler",
-                  "en": "White flowers"
+                  "tr": "Amber",
+                  "en": "Amber"
                 }
               }
             },
@@ -5410,8 +5419,8 @@
                   }
                 ],
                 "imageNote": {
-                  "tr": "Yeşil yapraklar",
-                  "en": "Green leaves"
+                  "tr": "Amber",
+                  "en": "Amber"
                 }
               }
             },

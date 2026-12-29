@@ -233,7 +233,6 @@ img { max-width: 100%; display: block; }
   object-fit: cover;
   object-position: center center;
   opacity: 0;
-  visibility: hidden;
   pointer-events: none;
   background: #120c0a url("../assets/video/index-loop-poster.jpg") center / cover no-repeat;
   transform: translateZ(0);
@@ -254,7 +253,6 @@ img { max-width: 100%; display: block; }
 .index-page.is-banner-video.is-banner-ready .banner-video,
 .scent-page.is-banner-video.is-banner-ready .banner-video {
   opacity: 1;
-  visibility: visible;
 }
 .index-page.is-banner-distort.is-banner-video .banner-video,
 .scent-page.is-banner-distort.is-banner-video .banner-video {
@@ -2603,6 +2601,11 @@ html, body { min-height: 100%; }
 .pyramid-note-top { width: 44%; }
 .pyramid-note-heart { width: 72%; }
 .pyramid-note-base { width: 100%; }
+.pyramid-band picture {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
 .pyramid-band img {
   position: absolute;
   inset: 0;
@@ -2672,7 +2675,7 @@ html, body { min-height: 100%; }
   list-style: none;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  grid-template-rows: repeat(7, auto);
+  grid-template-rows: repeat(var(--rows, 7), auto);
   grid-auto-flow: column;
   column-gap: 4vw;
   row-gap: 26px;
@@ -4045,7 +4048,6 @@ html, body { min-height: 100%; }
   .index-page.is-banner-distort.is-banner-video.is-banner-ready .banner-video,
   .index-page.is-banner-video.is-banner-ready .banner-video {
     opacity: 1;
-    visibility: visible;
   }
   .index-page.is-banner-distort #banner-distort,
   .index-page #banner-distort {
@@ -4060,7 +4062,6 @@ html, body { min-height: 100%; }
   .scent-page.is-banner-distort.is-banner-video.is-banner-ready .banner-video,
   .scent-page.is-banner-video.is-banner-ready .banner-video {
     opacity: 1;
-    visibility: visible;
   }
   .scent-page.is-banner-distort #banner-distort,
   .scent-page #banner-distort {
@@ -4768,6 +4769,13 @@ html, body { min-height: 100%; }
     left: -30%;
     right: auto;
     object-fit: cover;
+  }
+  .pyramid-note-band img {
+    width: 100%;
+    max-width: none;
+    left: 0;
+    right: 0;
+    object-position: 74% 50%;
   }
   .pyramid-band-name {
     font-size: 21px;
