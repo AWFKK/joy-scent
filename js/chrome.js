@@ -12,7 +12,7 @@ function renderBrand(site) {
   const brand = document.getElementById("brand-name");
   if (!brand) return;
   brand.setAttribute("aria-label", site.brand.name);
-  brand.innerHTML = `<img src="${assetUrl("assets/images/logo-horizontal.png")}" alt="${site.brand.name}" />`;
+  brand.innerHTML = `<img src="${imageUrl("assets/images/logo-horizontal.png")}" alt="${site.brand.name}" />`;
 }
 
 function siteNavItems(site, lang) {

@@ -463,7 +463,7 @@ function renderResults() {
 
   const cards = state.results.map((entry, index) => {
     const { scent, series, reasons } = entry;
-    const image = assetUrl(`assets/images/pyramids/notes/${scent.layers.top.image}.jpg`);
+    const image = imageUrl(`assets/images/pyramids/notes/${scent.layers.top.image}.jpg`);
     return `
       <article class="finder-card">
         <img src="${image}" alt="${escapeHtml(t(scent.layers.top.imageNote || scent.layers.top.lead))}" loading="lazy" decoding="async">

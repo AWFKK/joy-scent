@@ -305,7 +305,7 @@ function storyBlocks(scent) {
 
 function storyMedia(block) {
   const focus = block.focus ? ` data-focus="${block.focus}"` : "";
-  return `<span class="story-image-pan"><span class="story-image-media" data-bg="${assetUrl(block.image)}"${focus}></span></span>`;
+  return `<span class="story-image-pan"><span class="story-image-media" data-bg="${imageUrl(block.image)}"${focus}></span></span>`;
 }
 
 function shopProducts() {
@@ -568,7 +568,7 @@ function productCard(product) {
   return `
     <article class="product-reveal" tabindex="0">
       <div class="product-reveal-face">
-        ${image ? `<img src="${assetUrl(image)}" alt="${t(product.name)}" loading="lazy" decoding="async" />` : ""}
+        ${image ? `<img src="${imageUrl(image)}" alt="${t(product.name)}" loading="lazy" decoding="async" />` : ""}
         <strong>${t(product.name)}</strong>
       </div>
       <button class="product-reveal-buy" type="button" data-product="${product.id}" data-buy="${canBuy ? "1" : "0"}">${action}</button>

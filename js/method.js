@@ -184,7 +184,7 @@ function methodSlide(slide, index) {
         ${last ? `<a class="method-card-cta" href="${siteUrl("inquiry.html")}">${t(state.site.method.cta)}</a>` : ""}`;
   return `
     <article class="method-card ${side}" data-index="${index}" id="method-${slide.id}">
-      <div class="method-card-media" data-bg="${assetUrl(slide.image)}" style="background-position:${(slide.focus ?? 0.5) * 100}% 50%">
+      <div class="method-card-media" data-bg="${imageUrl(slide.image)}" style="background-position:${(slide.focus ?? 0.5) * 100}% 50%">
         ${slide.vapour ? '<canvas class="method-vapour" aria-hidden="true"></canvas>' : ""}
       </div>
       <div class="method-card-veil"></div>

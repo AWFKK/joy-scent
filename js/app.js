@@ -182,7 +182,7 @@ function setBannerImage(src, animate) {
   const layerB = document.getElementById("banner-layer-b");
   const incoming = state.visibleLayer === "a" ? layerB : layerA;
   const outgoing = state.visibleLayer === "a" ? layerA : layerB;
-  incoming.style.backgroundImage = `url("${assetUrl(src)}")`;
+  incoming.style.backgroundImage = `url("${imageUrl(src)}")`;
   incoming.classList.add("is-visible");
   outgoing.classList.remove("is-visible");
   state.visibleLayer = state.visibleLayer === "a" ? "b" : "a";

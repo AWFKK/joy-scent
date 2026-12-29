@@ -99,7 +99,7 @@ function pyramidScents() {
 
 function pyramidNoteImage(key, band) {
   const suffix = band ? "-b" : "";
-  return assetUrl(`assets/images/pyramids/notes/${key}${suffix}.jpg`);
+  return imageUrl(`assets/images/pyramids/notes/${key}${suffix}.jpg`);
 }
 
 function pyramidNoteBandPicture(key) {
@@ -212,11 +212,15 @@ function armPyramidScenes() {
   });
 }
 
+function pyramidCanHover() {
+  return window.matchMedia("(hover: hover) and (pointer: fine) and (min-width: 981px)").matches;
+}
+
 function renderPyramidList() {
   const data = state.site.pyramids;
   const bands = data.series.map((series) => `
     <button type="button" class="pyramid-band pyramid-band-${series.id}" data-jump="${series.id}">
-      <img src="${assetUrl(data.images[series.id].band)}" alt="" decoding="async" style="filter:${pyramidFilter()}">
+      <img src="${imageUrl(data.images[series.id].band)}" alt="" decoding="async" style="filter:${pyramidFilter()}">
       <span class="pyramid-band-veil" aria-hidden="true"></span>
       <span class="pyramid-band-name">${pyramidLabel(series.name, "en-US")}</span>
       <span class="pyramid-band-count">${series.scents.length} ${pyramidCopy("count")}</span>
@@ -235,9 +239,10 @@ function renderPyramidList() {
     `).join("");
     return `
       <section class="pyramid-series" data-series="${series.id}">
-        <img src="${assetUrl(data.images[series.id].background)}" alt="" loading="lazy" decoding="async" style="filter:${pyramidFilter()}">
-        <img data-hover="a" src="${bg.a || assetUrl(data.images[series.id].background)}" alt="" class="pyramid-hover" loading="lazy" decoding="async" style="filter:${pyramidFilter()};opacity:${bg.front === "a" ? 1 : 0}">
-        <img data-hover="b" src="${bg.b || assetUrl(data.images[series.id].background)}" alt="" class="pyramid-hover" loading="lazy" decoding="async" style="filter:${pyramidFilter()};opacity:${bg.front === "b" ? 1 : 0}">
+        <img src="${imageUrl(data.images[series.id].background)}" alt="" loading="lazy" decoding="async" style="filter:${pyramidFilter()}">
+        ${pyramidCanHover() ? `
+        <img data-hover="a" src="${bg.a || imageUrl(data.images[series.id].background)}" alt="" class="pyramid-hover" loading="lazy" decoding="async" style="filter:${pyramidFilter()};opacity:${bg.front === "a" ? 1 : 0}">
+        <img data-hover="b" src="${bg.b || imageUrl(data.images[series.id].background)}" alt="" class="pyramid-hover" loading="lazy" decoding="async" style="filter:${pyramidFilter()};opacity:${bg.front === "b" ? 1 : 0}">` : ""}
         <div class="pyramid-series-veil" aria-hidden="true"></div>
         <div class="pyramid-series-grid">
           <h2>${pyramidLabel(series.name, "en-US")}</h2>
@@ -329,9 +334,11 @@ function bindPyramidPage() {
     button.addEventListener("click", () => jumpPyramid(`[data-series="${button.dataset.jump}"]`));
   });
   document.querySelectorAll("[data-slug]").forEach((button) => {
-    const show = () => showPyramidHover(button.dataset.series, button.dataset.hoverSrc);
-    button.addEventListener("mouseenter", show);
-    button.addEventListener("focus", show);
+    if (pyramidCanHover()) {
+      const show = () => showPyramidHover(button.dataset.series, button.dataset.hoverSrc);
+      button.addEventListener("mouseenter", show);
+      button.addEventListener("focus", show);
+    }
     button.addEventListener("click", () => openPyramidScent(button.dataset.slug));
   });
   document.querySelectorAll("[data-layer]").forEach((button) => {
@@ -418,7 +425,7 @@ function sectorTile(item, options) {
   const near = options && options.near;
   return `
     <button type="button" class="sector-tile${near ? " is-near" : ""}" data-sector="${item.id}">
-      <img src="${assetUrl(item.image)}" alt="" loading="lazy" decoding="async" style="filter:${sectorFilter()}">
+      <img src="${imageUrl(item.image)}" alt="" loading="lazy" decoding="async" style="filter:${sectorFilter()}">
       <span class="sector-tile-veil" aria-hidden="true"></span>
       ${near ? `<span class="sector-tile-dir">${sectorEscape(options.dir)}</span>` : ""}
       <span class="sector-tile-name">${sectorEscape(t(item.name))}</span>
@@ -469,7 +476,7 @@ function renderSectorList() {
       </div>
     </section>
     <section class="sector-memory">
-      <img src="${assetUrl("assets/images/sectors/candle.jpg")}" alt="${sectorEscape(t(copy.memoryAlt))}" loading="lazy" decoding="async" style="filter:${sectorFilter()}">
+      <img src="${imageUrl("assets/images/sectors/candle.jpg")}" alt="${sectorEscape(t(copy.memoryAlt))}" loading="lazy" decoding="async" style="filter:${sectorFilter()}">
       <div class="sector-memory-veil" aria-hidden="true"></div>
       <div class="sector-memory-copy">
         <h2>${sectorEscape(t(copy.memoryTitle))}</h2>
@@ -518,7 +525,7 @@ function renderSectorDetail(item, prev, next) {
   ` : "";
   return `
     <section class="sector-detail-hero">
-      <img src="${assetUrl(item.image)}" alt="${sectorEscape(t(item.imageAlt))}" style="filter:${sectorFilter()}">
+      <img src="${imageUrl(item.image)}" alt="${sectorEscape(t(item.imageAlt))}" style="filter:${sectorFilter()}">
       <div class="sector-detail-veil" aria-hidden="true"></div>
       <button type="button" class="sector-back" id="sector-back">${sectorEscape(sectorCopy("all"))}</button>
       <div class="sector-detail-copy">
@@ -553,7 +560,7 @@ function renderSectorDetail(item, prev, next) {
       <div class="sector-zones">
         ${item.zones.map((zone) => `
           <article class="sector-zone">
-            <img src="${assetUrl(zone.image)}" alt="${sectorEscape(t(zone.imageAlt))}" loading="lazy" decoding="async" style="filter:${sectorZoneFilter()};object-position:${sectorEscape(zone.imagePos || "50% 50%")}">
+            <img src="${imageUrl(zone.image)}" alt="${sectorEscape(t(zone.imageAlt))}" loading="lazy" decoding="async" style="filter:${sectorZoneFilter()};object-position:${sectorEscape(zone.imagePos || "50% 50%")}">
             <div class="sector-zone-veil" aria-hidden="true"></div>
             <div>
               <h3>${sectorEscape(t(zone.area))}</h3>
@@ -647,7 +654,7 @@ function renderStory() {
         <h1>${t(data.hero.title)}</h1>
       </div>
       <figure class="founder-portrait">
-        <img src="${assetUrl(data.portrait)}" width="1135" height="1409" alt="${data.hero.name}, ${t(data.hero.role)}" />
+        <img src="${imageUrl(data.portrait)}" width="1135" height="1409" alt="${data.hero.name}, ${t(data.hero.role)}" />
         <figcaption><strong>${data.hero.name}</strong><span>${t(data.hero.role)}</span></figcaption>
       </figure>
       <p class="founder-lead">${t(data.intro)}</p>
@@ -664,7 +671,7 @@ function renderStory() {
     </section>
 
     <section class="founder-band">
-      <img src="${assetUrl(data.luxury.image)}" alt="" loading="lazy" />
+      <img src="${imageUrl(data.luxury.image)}" alt="" loading="lazy" />
       <div class="founder-band-copy" data-reveal>
         <h2>${t(data.luxury.title)}</h2>
         ${storyParagraphs(data.luxury.body)}
@@ -696,13 +703,13 @@ function renderStory() {
       </div>
       <ul class="founder-notes">
         ${data.palette.notes.map((note) => `
-          <li><img src="${assetUrl(note.image)}" alt="" loading="lazy" /><span>${t(note.name)}</span></li>
+          <li><img src="${imageUrl(note.image)}" alt="" loading="lazy" /><span>${t(note.name)}</span></li>
         `).join("")}
       </ul>
     </section>
 
     <section class="founder-band is-tall">
-      <img src="${assetUrl(data.whole.image)}" alt="" loading="lazy" />
+      <img src="${imageUrl(data.whole.image)}" alt="" loading="lazy" />
       <div class="founder-band-copy" data-reveal>
         <h2>${t(data.whole.title)}</h2>
         ${storyParagraphs(data.whole.body)}
@@ -726,7 +733,7 @@ function renderStory() {
     </section>
 
     <section class="founder-closing">
-      <img src="${assetUrl(data.closing.image)}" alt="" loading="lazy" />
+      <img src="${imageUrl(data.closing.image)}" alt="" loading="lazy" />
       <div data-reveal>
         <h2>${t(data.closing.title)}</h2>
         ${storyParagraphs(data.closing.body)}

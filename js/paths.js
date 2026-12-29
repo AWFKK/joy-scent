@@ -18,6 +18,46 @@ function assetUrl(path) {
   return siteUrl(path);
 }
 
+const mobileWebp = new Set();
+let mobileWebpLoaded = false;
+
+function mobileImagesWanted() {
+  return window.matchMedia("(max-width: 980px)").matches;
+}
+
+function webpSupported() {
+  try {
+    const canvas = document.createElement("canvas");
+    return canvas.toDataURL("image/webp").indexOf("data:image/webp") === 0;
+  } catch (error) {
+    return false;
+  }
+}
+
+async function loadMobileImages() {
+  if (mobileWebpLoaded) return;
+  mobileWebpLoaded = true;
+  if (!mobileImagesWanted() || !webpSupported()) return;
+  try {
+    const response = await fetch(siteUrl("data/mobile-webp.json"));
+    if (!response.ok) return;
+    const list = await response.json();
+    if (Array.isArray(list)) list.forEach((path) => mobileWebp.add(path));
+  } catch (error) {
+    // Keep the original photos if the mobile image list is unavailable.
+  }
+}
+
+function imageUrl(path) {
+  if (!path) return "";
+  if (/^https?:\/\//.test(path) || path.startsWith("data:") || path.startsWith("blob:")) return path;
+  const clean = String(path).replace(/^\//, "");
+  if (mobileImagesWanted() && mobileWebp.has(clean)) {
+    return siteUrl(clean.replace(/\.(jpe?g|png)$/i, ".webp"));
+  }
+  return siteUrl(clean);
+}
+
 function publicProduct(product) {
   const price = product.price;
   const hasPrice = typeof price === "number";
@@ -35,10 +75,14 @@ function publicProduct(product) {
 }
 
 async function loadBootstrap() {
+  const mobileImages = loadMobileImages();
   try {
     const response = await fetch(siteUrl("api/bootstrap"));
     const type = response.headers.get("content-type") || "";
-    if (response.ok && type.includes("application/json")) return response.json();
+    if (response.ok && type.includes("application/json")) {
+      await mobileImages;
+      return response.json();
+    }
   } catch (error) {
     // GitHub Pages has no local API, so the demo reads the JSON files directly.
   }
@@ -46,6 +90,7 @@ async function loadBootstrap() {
   const [siteResponse, productsResponse] = await Promise.all([
     fetch(siteUrl("data/site.json")),
     fetch(siteUrl("data/products.json")),
+    mobileImages,
   ]);
   if (!siteResponse.ok || !productsResponse.ok) {
     throw new Error("Could not load site data");
