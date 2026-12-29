@@ -1708,15 +1708,24 @@ body.is-entered .scent-hero-copy .hero-line {
   text-transform: uppercase;
   background: rgba(18, 18, 18, 0.92);
 }
-.product-reveal:hover .product-reveal-face,
-.product-reveal:focus-within .product-reveal-face {
-  opacity: 0;
+@media (hover: hover) and (pointer: fine) {
+  .product-reveal:hover .product-reveal-face,
+  .product-reveal:focus-within .product-reveal-face {
+    opacity: 0;
+  }
+  .product-reveal:hover .product-reveal-buy,
+  .product-reveal:focus-within .product-reveal-buy {
+    opacity: 1;
+    transform: translateX(0);
+    pointer-events: auto;
+  }
 }
-.product-reveal:hover .product-reveal-buy,
-.product-reveal:focus-within .product-reveal-buy {
-  opacity: 1;
-  transform: translateX(0);
-  pointer-events: auto;
+@media (hover: none), (pointer: coarse) {
+  .product-reveal:hover .product-reveal-face,
+  .product-reveal:focus-within .product-reveal-face,
+  .product-reveal:active .product-reveal-face {
+    opacity: 1;
+  }
 }
 
 @media (max-width: 980px) {
