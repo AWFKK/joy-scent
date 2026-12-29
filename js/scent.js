@@ -153,6 +153,8 @@ function syncVerticalScent() {
   if (!document.body.classList.contains("scent-page") || !isVerticalScent()) return;
   document.body.classList.add("is-scent-vertical", "is-panel-open");
   document.body.classList.remove("is-panel-full");
+  const header = document.querySelector(".site-header");
+  if (header) header.classList.toggle("is-scrolled", window.scrollY > 24);
   const flow = document.getElementById("scent-flow");
   if (flow) flow.style.transform = "none";
   const panel = document.getElementById("gray-panel");
@@ -344,16 +346,10 @@ function nextScent() {
 function startScentBanner() {
   const video = document.getElementById("banner-video");
   const layer = document.getElementById("banner-layer-a");
-  if (isVerticalScent() && layer && state.scent) {
-    document.body.classList.remove("is-banner-video", "is-banner-distort");
-    document.body.classList.add("is-banner-images");
-    if (video) {
-      video.pause();
-      video.removeAttribute("autoplay");
-    }
-    layer.style.backgroundImage = `url("${assetUrl(state.scent.hero || scentImage(state.scent, "hero"))}")`;
-    layer.classList.add("is-visible");
-    return;
+  document.body.classList.remove("is-banner-images");
+  if (layer) {
+    layer.style.backgroundImage = "";
+    layer.classList.remove("is-visible");
   }
   if (!video) return;
   document.body.classList.add("is-banner-video");

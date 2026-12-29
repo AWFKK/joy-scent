@@ -4042,6 +4042,35 @@ html, body { min-height: 100%; }
       linear-gradient(180deg, rgba(0, 0, 0, 0.28), transparent 26%),
       linear-gradient(to top, rgba(0, 0, 0, 0.38), transparent 42%);
   }
+  .scent-page.is-banner-distort.is-banner-video .banner-video,
+  .scent-page.is-banner-video .banner-video {
+    opacity: 1;
+    visibility: visible;
+  }
+  .scent-page.is-banner-distort #banner-distort,
+  .scent-page #banner-distort {
+    opacity: 0;
+    visibility: hidden;
+  }
+  .scent-page.is-banner-video .banner-veil {
+    background:
+      linear-gradient(180deg, rgba(0, 0, 0, 0.28), transparent 26%),
+      linear-gradient(to top, rgba(0, 0, 0, 0.38), transparent 42%);
+  }
+  .scent-flow-section.is-in .reveal-title > span {
+    animation-duration: 900ms;
+    animation-delay: calc(var(--line, 0) * 80ms);
+  }
+  .scent-flow-section.is-in .reveal-paragraph > span {
+    animation-duration: 800ms;
+    animation-delay: calc(750ms + var(--line, 0) * 80ms);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .scent-flow-section.is-in .reveal-title > span,
+    .scent-flow-section.is-in .reveal-paragraph > span {
+      animation: none;
+    }
+  }
   .scent-page.is-banner-images .banner-video,
   .scent-page.is-banner-images #banner-distort {
     opacity: 0;
@@ -4073,7 +4102,7 @@ html, body { min-height: 100%; }
   .scent-page .scent-story-block .story-copy,
   .scent-page .scent-finale-section .story-copy,
   .scent-page .scent-notes-section .notes-copy {
-    padding: 0 10vw 0;
+    padding: 0 10vw 26vw;
   }
   .scent-page .story-copy h2,
   .scent-page .notes-copy h2 {
@@ -4119,7 +4148,7 @@ html, body { min-height: 100%; }
   .scent-page .notes-copy {
     order: 0;
     padding-top: 0;
-    padding-bottom: 48px;
+    padding-bottom: 26vw;
   }
   .scent-page .notes-visual {
     order: 1;
@@ -4541,6 +4570,10 @@ html, body { min-height: 100%; }
     border-bottom: 0;
   }
   .brand img { height: 32px; }
+  .scent-page .brand img { height: 54px; }
+  .scent-page .site-header.is-scrolled {
+    background: #1c1b1b;
+  }
 
   .index-page .index-footer {
     left: 24px;
