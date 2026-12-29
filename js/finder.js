@@ -229,6 +229,7 @@ const state = {
   families: [],
   results: null,
 };
+let finderReady = false;
 
 function copy() {
   return FINDER_COPY[state.lang] || FINDER_COPY.tr;
@@ -551,12 +552,22 @@ function bindResults() {
   });
 }
 
+function scrollFinderTop() {
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+}
+
 function render() {
   renderChrome();
   const root = document.getElementById("finder-root");
+  const quizStep = !state.results;
   root.innerHTML = state.results ? renderResults() : renderQuiz();
   if (state.results) bindResults();
-  else bindQuiz();
+  else {
+    bindQuiz();
+    if (quizStep && finderReady) scrollFinderTop();
+  }
+  finderReady = true;
 }
 
 async function loadFinder() {

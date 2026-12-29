@@ -3434,6 +3434,11 @@ html, body { min-height: 100%; }
   width: min(980px, calc(100% - 48px));
   margin: 0 auto;
   padding: 12px 0 40px;
+  animation: finder-step-in 320ms var(--ease) both;
+}
+@keyframes finder-step-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
 }
 .finder-progress {
   height: 1px;
@@ -3444,6 +3449,7 @@ html, body { min-height: 100%; }
   display: block;
   height: 100%;
   background: var(--gold);
+  transition: width 280ms var(--ease);
 }
 .finder-quiz h2 {
   margin-top: 14px;
@@ -3478,6 +3484,7 @@ html, body { min-height: 100%; }
   flex-direction: column;
   justify-content: flex-end;
   gap: 8px;
+  transition: border-color 180ms var(--ease), color 180ms var(--ease), background 180ms var(--ease);
 }
 .finder-option.has-icon {
   justify-content: flex-start;
@@ -3499,11 +3506,16 @@ html, body { min-height: 100%; }
   font-size: 14px;
   line-height: 1.45;
 }
-.finder-option:hover,
 .finder-option:focus-visible,
 .finder-option.is-selected {
   border-color: var(--gold);
   color: var(--gold);
+}
+@media (hover: hover) {
+  .finder-option:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+  }
 }
 .finder-quiz .finder-actions {
   justify-content: flex-start;
@@ -3682,9 +3694,6 @@ html, body { min-height: 100%; }
   }
 }
 @media (max-width: 600px) {
-  .finder-quiz {
-    width: calc(100% - 32px);
-  }
   .finder-options-places,
   .finder-options-notes,
   .finder-options-moods {
@@ -3702,6 +3711,14 @@ html, body { min-height: 100%; }
   .finder-pyramid div {
     grid-template-columns: 1fr;
     gap: 4px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .finder-quiz,
+  .finder-progress span,
+  .finder-option {
+    animation: none;
+    transition: none;
   }
 }
 
@@ -4608,7 +4625,7 @@ html, body { min-height: 100%; }
     color: #f9f9f9;
     font-size: 21px;
     font-weight: 500;
-    line-height: 22px;
+    line-height: 26px;
     letter-spacing: 0;
     text-align: left;
   }
@@ -4914,7 +4931,10 @@ html, body { min-height: 100%; }
     background-size: cover;
   }
 
-  .finder-quiz,
+  .finder-quiz {
+    width: 100%;
+    padding: 12px 10vw 40px;
+  }
   .finder-how,
   .finder-results,
   .finder-close { padding-left: 10vw; padding-right: 10vw; text-align: left; }
