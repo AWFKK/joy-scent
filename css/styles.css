@@ -4976,3 +4976,17 @@ html, body { min-height: 100%; }
   .finder-how,
   .finder-close { text-align: left; }
 }
+
+/* Phone-only homepage logo scale and controlled scent-detail image size. */
+@media (max-width: 767px) {
+  .index-page .brand img { height: 54px; }
+  .scent-page .story-image,
+  .scent-page .layout-one .story-image,
+  .scent-page .layout-two .story-image,
+  .scent-page .layout-three .story-image,
+  .scent-page .layout-four .story-image,
+  .scent-page .scent-finale-section .finale-image {
+    height: 46vh;
+    max-height: 400px;
+  }
+}
