@@ -4503,3 +4503,421 @@ html, body { min-height: 100%; }
     margin: 14px 0 0;
   }
 }
+
+/* Phone presentation matched to Anna Twelve. Content and images stay Joy Scent. */
+@media (max-width: 980px) {
+  :root { --header-h: 86px; }
+
+  .site-header,
+  .index-page .site-header,
+  .scent-page .site-header,
+  .inner-page .site-header,
+  .method-page .site-header,
+  .founder-page .site-header,
+  .sectors-page .site-header,
+  .finder-page .site-header,
+  .site-header.is-scrolled {
+    height: calc(86px + env(safe-area-inset-top));
+    padding: env(safe-area-inset-top) 24px 0;
+    background: linear-gradient(to bottom, rgba(18, 18, 18, 0.42), transparent);
+    border-bottom: 0;
+  }
+  .brand img { height: 32px; }
+
+  .index-page .index-footer {
+    left: 24px;
+    right: 24px;
+    bottom: calc(24px + env(safe-area-inset-bottom));
+  }
+  .index-page .discover-brand {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #787878;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    backdrop-filter: none;
+    box-shadow: none;
+  }
+  .index-page .discover-brand:hover,
+  .index-page .discover-brand:focus-visible {
+    border: 0;
+    background: transparent;
+    color: #b9b9b9;
+  }
+
+  .scent-page .story-image,
+  .scent-page .layout-two .story-image,
+  .scent-page .layout-three .story-image,
+  .scent-page .layout-four .story-image,
+  .scent-page .scent-finale-section .finale-image,
+  .scent-page .scent-notes-section .notes-image {
+    width: 100%;
+    overflow: hidden;
+  }
+  .scent-page .story-image-media,
+  .scent-page .notes-image-media,
+  .scent-page .finale-image-media {
+    width: 160%;
+    max-width: none;
+    margin-left: -30%;
+    object-fit: cover;
+    transform: none;
+  }
+
+  .inner-main,
+  .checkout-main {
+    width: calc(100% - 20vw);
+    padding: calc(var(--header-h) + 48px) 0 88px;
+  }
+  .inner-main h1,
+  .checkout-main h1,
+  .pyramid-hero h1,
+  .pyramid-detail-hero h1,
+  .sector-hero h1,
+  .sector-detail-copy h1,
+  .finder-hero h1,
+  .finder-results h1,
+  .founder-main h1 {
+    color: #f9f9f9;
+    font-size: 35.6522px;
+    font-weight: 500;
+    line-height: 40.7551px;
+    letter-spacing: 0;
+    text-align: left;
+    text-transform: uppercase;
+  }
+  .inner-main h2,
+  .pyramid-series h2,
+  .pyramid-scene h2,
+  .sector-research h2,
+  .sector-memory h2,
+  .sector-ask h2,
+  .sector-plan h2,
+  .founder-main h2,
+  .method-page .method-card-copy h1,
+  .method-page .method-card-copy h2,
+  .method-page .is-opening .method-card-copy h1,
+  .finder-quiz h2 {
+    color: #f9f9f9;
+    font-size: 21px;
+    font-weight: 500;
+    line-height: 22px;
+    letter-spacing: 0;
+    text-align: left;
+  }
+  .method-page .is-opening .method-card-copy h1 {
+    font-size: 35.6522px;
+    line-height: 40.7551px;
+  }
+  .method-page .is-opening .method-card-copy,
+  .method-page .method-card.is-opening .method-card-copy {
+    align-items: flex-start;
+    text-align: left;
+  }
+  .method-card-cta,
+  .method-page .method-card-copy > .method-card-cta,
+  .method-page .is-opening .method-card-copy > .method-card-cta {
+    align-self: flex-start;
+    min-height: 44px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #787878;
+    font-size: 12px;
+    letter-spacing: 0.04em;
+  }
+  .method-page .method-card-cta:hover,
+  .method-page .method-card-cta:focus-visible {
+    background: transparent;
+    color: #f9f9f9;
+  }
+  .inner-main p,
+  .section-intro,
+  .pyramid-hero p,
+  .pyramid-tag,
+  .sector-lead,
+  .sector-intro,
+  .finder-hero p,
+  .founder-text,
+  .founder-lead,
+  .founder-band-copy p,
+  .founder-closing p,
+  .method-page .method-card-text {
+    color: #787878;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 26.4px;
+    text-align: left;
+  }
+
+  .pyramid-page,
+  .sectors-main,
+  .finder-main { background: #1c1b1b; }
+  .pyramid-hero,
+  .pyramid-detail-hero,
+  .sector-hero,
+  .finder-hero {
+    padding: 48px 10vw 72px;
+    text-align: left;
+    background: #1c1b1b;
+  }
+  .pyramid-hero p,
+  .sector-lead,
+  .sector-intro,
+  .finder-hero p {
+    margin: 23px 0 0;
+    max-width: none;
+  }
+  .pyramid-bands {
+    max-width: none;
+    width: 100vw;
+    gap: 0;
+    margin: 48px -10vw 0;
+  }
+  .pyramid-band,
+  .pyramid-band-premium,
+  .pyramid-band-vip,
+  .pyramid-note-band,
+  .pyramid-note-top,
+  .pyramid-note-heart,
+  .pyramid-note-base {
+    width: 100%;
+    height: 56vh;
+    min-height: 280px;
+    align-items: flex-start;
+    justify-content: flex-end;
+    padding: 0 10vw 36px;
+    text-align: left;
+  }
+  .pyramid-band img {
+    width: 160%;
+    max-width: none;
+    left: -30%;
+    right: auto;
+    object-fit: cover;
+  }
+  .pyramid-band-name {
+    font-size: 21px;
+    font-weight: 500;
+    letter-spacing: 0;
+  }
+  .pyramid-band-count,
+  .pyramid-band-line {
+    color: #b9b9b9;
+    font-size: 16px;
+    font-weight: 300;
+  }
+  .pyramid-series-grid { padding: 72px 10vw 88px; }
+  .pyramid-scene-copy { padding: 0 10vw 44px; }
+
+  .finder-entry,
+  .sector-ask .finder-entry,
+  .pyramid-hero .finder-entry {
+    display: inline-flex;
+    width: auto;
+    min-height: 44px;
+    margin: 28px 0 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #787878;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+  }
+  .finder-entry:hover,
+  .finder-entry:focus-visible {
+    background: transparent;
+    color: #f9f9f9;
+  }
+
+  .sector-tiles,
+  .sector-near {
+    grid-template-columns: 1fr;
+    gap: 0;
+    width: 100%;
+  }
+  .sector-tile img,
+  .sector-detail-hero img,
+  .sector-memory img,
+  .sector-zone img {
+    width: 160%;
+    max-width: none;
+    left: -30%;
+    right: auto;
+    object-fit: cover;
+  }
+  .sector-tile,
+  .sector-panel,
+  .sector-copy {
+    min-height: 66.7vh;
+    height: 66.7vh;
+    border: 0;
+  }
+  .sector-copy,
+  .sector-tile { padding: 0 10vw 36px; }
+  .sector-copy h2,
+  .sector-tile h2,
+  .sector-tile-name {
+    color: #f9f9f9;
+    font-size: 21px;
+    font-weight: 500;
+    letter-spacing: 0;
+  }
+  .sector-tile-teaser {
+    color: #b9b9b9;
+    font-size: 16px;
+    font-weight: 300;
+  }
+  .sector-research,
+  .sector-memory,
+  .sector-ask,
+  .sector-plan { padding: 101px 10vw; }
+
+  .founder-page,
+  .founder-main { background: #1c1b1b; }
+  .founder-wrap { width: auto; margin: 0; padding-left: 10vw; padding-right: 10vw; }
+  .founder-hero {
+    position: relative;
+    min-height: 100dvh;
+    padding: 0;
+    display: block;
+    overflow: hidden;
+  }
+  .founder-hero.founder-wrap { padding-left: 0; padding-right: 0; }
+  .founder-portrait {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    margin: 0;
+  }
+  .founder-portrait img {
+    width: 160%;
+    max-width: none;
+    height: 100%;
+    margin-left: -30%;
+    object-fit: cover;
+    object-position: 50% 18%;
+  }
+  .founder-portrait::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(180deg, rgba(0, 0, 0, 0.28), transparent 28%),
+      linear-gradient(to top, rgba(0, 0, 0, 0.62), transparent 48%);
+  }
+  .founder-hero-title,
+  .founder-hero .founder-lead,
+  .founder-portrait figcaption {
+    position: relative;
+    z-index: 1;
+    padding-left: 10vw;
+    padding-right: 10vw;
+  }
+  .founder-hero-title { padding-top: 42vh; }
+  .founder-label {
+    color: #b9b9b9;
+    font-size: 18.0481px;
+    font-weight: 400;
+    line-height: 20.0824px;
+  }
+  .founder-hero h1 { margin: 0 0 23px; }
+  .founder-hero .founder-lead {
+    max-width: none;
+    color: #b9b9b9;
+    font-size: 18.0481px;
+    line-height: 20.0824px;
+  }
+  .founder-portrait figcaption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 28px;
+    padding-top: 0;
+  }
+  .founder-portrait strong { color: #f9f9f9; font-weight: 500; }
+  .founder-portrait span { color: #787878; }
+  .founder-beginning,
+  .founder-trust,
+  .founder-identity,
+  .founder-palette { padding: 101px 0; }
+  .founder-split { gap: 23px; }
+  .founder-timeline { margin-top: 48px; }
+  .founder-band { min-height: 77.7vh; }
+  .founder-band > img,
+  .founder-closing > img {
+    width: 160%;
+    max-width: none;
+    left: -30%;
+    right: auto;
+    object-fit: cover;
+  }
+  .founder-band-copy {
+    width: auto;
+    margin: 0;
+    padding: 160px 10vw 48px;
+  }
+  .founder-journey {
+    background: #1c1b1b;
+    color: #f9f9f9;
+    padding: 101px 0;
+  }
+  .founder-journey h2 { color: #f9f9f9; }
+  .founder-steps li {
+    border-bottom-color: rgba(249, 249, 249, 0.12);
+    color: #787878;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 26.4px;
+  }
+  .founder-notes { margin-top: 48px; }
+  .founder-notes li { height: 36.9vh; }
+  .founder-notes img {
+    width: 160%;
+    max-width: none;
+    left: -30%;
+    object-fit: cover;
+  }
+  .founder-notes span { left: 10vw; font-size: 18px; }
+  .founder-link {
+    color: #787878;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  .founder-closing > div { width: auto; padding: 110px 10vw 46vh; }
+
+  .method-page .method-card-copy,
+  .method-page .method-card.is-left .method-card-copy,
+  .method-page .method-card.is-right .method-card-copy,
+  .method-page .method-card.is-opening .method-card-copy {
+    padding-left: 10vw;
+    padding-right: 10vw;
+  }
+  .method-card-lead {
+    color: #b9b9b9;
+    font-size: 18.0481px;
+    line-height: 20.0824px;
+  }
+  .method-page .method-card-media img,
+  .method-page .method-card-media {
+    background-size: cover;
+  }
+
+  .finder-quiz,
+  .finder-how,
+  .finder-results,
+  .finder-close { padding-left: 10vw; padding-right: 10vw; text-align: left; }
+  .finder-hero,
+  .finder-results-head,
+  .finder-how,
+  .finder-close { text-align: left; }
+}
