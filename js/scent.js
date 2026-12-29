@@ -335,6 +335,7 @@ function playScentVideo(video) {
   };
   attempt();
   if (video.readyState < 2) video.addEventListener("loadeddata", attempt, { once: true });
+  if (typeof setBannerVideoReady === "function") setBannerVideoReady(video);
 }
 
 function nextScent() {
@@ -358,7 +359,14 @@ function startScentBanner() {
     const desktopVideo = state.site.hero.video || "assets/video/index-loop.mp4";
     const mobileVideo = state.site.hero.videoMobile || "assets/video/index-loop-mobile.mp4";
     const next = assetUrl(window.matchMedia("(max-width: 980px)").matches ? mobileVideo : desktopVideo);
-    if ((source.getAttribute("src") || "") !== next) {
+    const current = video.currentSrc || source.getAttribute("src") || "";
+    let same = current === next;
+    try {
+      same = new URL(current, window.location.href).pathname === new URL(next, window.location.href).pathname;
+    } catch (error) {}
+    if (!same) {
+      if (typeof resetBannerVideoReady === "function") resetBannerVideoReady();
+      source.removeAttribute("media");
       source.setAttribute("src", next);
       video.load();
     }

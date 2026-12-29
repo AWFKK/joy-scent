@@ -17,6 +17,23 @@ const bannerDistort = {
   mouse: { x: -1, y: -1, lastX: 0, lastY: 0, vx: 0, vy: 0, moved: false, lastTime: 0 },
 };
 
+function setBannerVideoReady(video) {
+  if (!video) return;
+  const show = () => {
+    if (video.readyState >= 2) document.body.classList.add("is-banner-ready");
+  };
+  if (video.readyState >= 2) {
+    show();
+    return;
+  }
+  video.addEventListener("loadeddata", show, { once: true });
+  video.addEventListener("playing", show, { once: true });
+}
+
+function resetBannerVideoReady() {
+  document.body.classList.remove("is-banner-ready");
+}
+
 function bannerDistortAllowed() {
   return !window.matchMedia("(prefers-reduced-motion: reduce)").matches
     && window.matchMedia("(hover: hover) and (pointer: fine) and (min-width: 981px)").matches;

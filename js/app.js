@@ -115,6 +115,7 @@ function playBannerVideo(video) {
   };
   attempt();
   if (video.readyState < 2) video.addEventListener("loadeddata", attempt, { once: true });
+  if (typeof setBannerVideoReady === "function") setBannerVideoReady(video);
 }
 
 function renderHero() {
@@ -128,8 +129,10 @@ function renderHero() {
     const mobileVideo = state.site.hero.videoMobile || "assets/video/index-loop-mobile.mp4";
     const videoSrc = assetUrl(window.matchMedia("(max-width: 980px)").matches ? mobileVideo : desktopVideo);
     const posterSrc = assetUrl(state.site.hero.poster || "assets/video/index-loop-poster.jpg");
-    const currentSrc = (source && source.getAttribute("src")) || video.getAttribute("src") || "";
+    const currentSrc = video.currentSrc || (source && source.getAttribute("src")) || video.getAttribute("src") || "";
     if (source && !sameAsset(currentSrc, videoSrc)) {
+      if (typeof resetBannerVideoReady === "function") resetBannerVideoReady();
+      source.removeAttribute("media");
       source.setAttribute("src", videoSrc);
       video.load();
     }

@@ -29,6 +29,7 @@ function keepBannerPlaying() {
   video.muted = true;
   const play = video.play();
   if (play && typeof play.catch === "function") play.catch(() => {});
+  if (typeof setBannerVideoReady === "function") setBannerVideoReady(video);
   if (typeof startBannerDistort === "function") startBannerDistort(video);
 }
 
