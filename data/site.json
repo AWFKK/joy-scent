@@ -3850,6 +3850,1270 @@
                 "en": "Sandalwood"
               }
             ]
+          },
+          {
+            "id": "gummy",
+            "name": "GUMMY",
+            "family": {
+              "tr": "Meyveli",
+              "en": "Fruity"
+            },
+            "tag": {
+              "tr": "Çilek, muz ve kırmızı meyvelerle çocukluğu hatırlatan tatlı bir koku.",
+              "en": "A sweet scent of strawberry, banana, and red berries that recalls childhood."
+            },
+            "layers": {
+              "top": {
+                "image": "gummy-ust",
+                "lead": {
+                  "tr": "Kırmızı Meyveler",
+                  "en": "Red Berries"
+                },
+                "notes": [
+                  {
+                    "tr": "Limon",
+                    "en": "Lemon"
+                  },
+                  {
+                    "tr": "Portakal",
+                    "en": "Orange"
+                  },
+                  {
+                    "tr": "Kırmızı Meyveler",
+                    "en": "Red Fruits"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Kırmızı Meyveler",
+                  "en": "Red Fruits"
+                }
+              },
+              "heart": {
+                "image": "gummy-kalp",
+                "lead": {
+                  "tr": "Çilek",
+                  "en": "Strawberry"
+                },
+                "notes": [
+                  {
+                    "tr": "Çilek",
+                    "en": "Strawberry"
+                  },
+                  {
+                    "tr": "Muz",
+                    "en": "Banana"
+                  },
+                  {
+                    "tr": "Meyve Karışımı",
+                    "en": "Fruit Blend"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Muz",
+                  "en": "Banana"
+                }
+              },
+              "base": {
+                "image": "gummy-alt",
+                "lead": {
+                  "tr": "Meyvemsi Misk",
+                  "en": "Fruity Musk"
+                },
+                "notes": [
+                  {
+                    "tr": "Tatlı Notalar",
+                    "en": "Sweet Notes"
+                  },
+                  {
+                    "tr": "Meyvemsi Misk",
+                    "en": "Fruity Musk"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Tatlı Notalar",
+                  "en": "Sweet Notes"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Kırmızı Meyveler",
+                "en": "Red Fruits"
+              },
+              {
+                "tr": "Çilek",
+                "en": "Strawberry"
+              },
+              {
+                "tr": "Meyvemsi Misk",
+                "en": "Fruity Musk"
+              }
+            ]
+          },
+          {
+            "id": "crisia",
+            "name": "CRISIA",
+            "family": {
+              "tr": "Odunsu, çiçeksi",
+              "en": "Woody, floral"
+            },
+            "tag": {
+              "tr": "Greyfurt ve elmayla açılan, gülle olgunlaşan, amberle ısınan bir koku.",
+              "en": "A scent that opens with grapefruit and apple, ripens with rose, and warms with amber."
+            },
+            "layers": {
+              "top": {
+                "image": "crisia-ust",
+                "lead": {
+                  "tr": "Elma",
+                  "en": "Apple"
+                },
+                "notes": [
+                  {
+                    "tr": "Greyfurt",
+                    "en": "Grapefruit"
+                  },
+                  {
+                    "tr": "Elma",
+                    "en": "Apple"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Elma",
+                  "en": "Apple"
+                }
+              },
+              "heart": {
+                "image": "crisia-kalp",
+                "lead": {
+                  "tr": "Yasemin",
+                  "en": "Jasmine"
+                },
+                "notes": [
+                  {
+                    "tr": "Yasemin",
+                    "en": "Jasmine"
+                  },
+                  {
+                    "tr": "Gül",
+                    "en": "Rose"
+                  },
+                  {
+                    "tr": "Müge",
+                    "en": "Lily of the Valley"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Müge",
+                  "en": "Lily of the Valley"
+                }
+              },
+              "base": {
+                "image": "crisia-alt",
+                "lead": {
+                  "tr": "Amber",
+                  "en": "Amber"
+                },
+                "notes": [
+                  {
+                    "tr": "Amber",
+                    "en": "Amber"
+                  },
+                  {
+                    "tr": "Sandal Ağacı",
+                    "en": "Sandalwood"
+                  },
+                  {
+                    "tr": "Paçuli",
+                    "en": "Patchouli"
+                  },
+                  {
+                    "tr": "Misk",
+                    "en": "Musk"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Paçuli",
+                  "en": "Patchouli"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Elma",
+                "en": "Apple"
+              },
+              {
+                "tr": "Yasemin",
+                "en": "Jasmine"
+              },
+              {
+                "tr": "Amber",
+                "en": "Amber"
+              }
+            ]
+          },
+          {
+            "id": "fig-breeze",
+            "name": "FIG BREEZE",
+            "family": {
+              "tr": "Meyveli, çiçeksi",
+              "en": "Fruity, floral"
+            },
+            "tag": {
+              "tr": "İncir, elma ve şeftaliyle yaz sonu bahçesinden gelen bir esinti.",
+              "en": "A late-summer garden breeze of fig, apple, and peach."
+            },
+            "layers": {
+              "top": {
+                "image": "fig-breeze-ust",
+                "lead": {
+                  "tr": "İncir",
+                  "en": "Fig"
+                },
+                "notes": [
+                  {
+                    "tr": "Elma",
+                    "en": "Apple"
+                  },
+                  {
+                    "tr": "İncir",
+                    "en": "Fig"
+                  },
+                  {
+                    "tr": "Şeftali",
+                    "en": "Peach"
+                  },
+                  {
+                    "tr": "Çilek",
+                    "en": "Strawberry"
+                  },
+                  {
+                    "tr": "Yeşil Notalar",
+                    "en": "Green Notes"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "İncir",
+                  "en": "Fig"
+                }
+              },
+              "heart": {
+                "image": "fig-breeze-kalp",
+                "lead": {
+                  "tr": "Gül",
+                  "en": "Rose"
+                },
+                "notes": [
+                  {
+                    "tr": "Yasemin",
+                    "en": "Jasmine"
+                  },
+                  {
+                    "tr": "Müge",
+                    "en": "Lily of the Valley"
+                  },
+                  {
+                    "tr": "Gül",
+                    "en": "Rose"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Gül",
+                  "en": "Rose"
+                }
+              },
+              "base": {
+                "image": "fig-breeze-alt",
+                "lead": {
+                  "tr": "Sandal Ağacı",
+                  "en": "Sandalwood"
+                },
+                "notes": [
+                  {
+                    "tr": "Beyaz Misk",
+                    "en": "White Musk"
+                  },
+                  {
+                    "tr": "Sandal Ağacı",
+                    "en": "Sandalwood"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Sandal Ağacı",
+                  "en": "Sandalwood"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "İncir",
+                "en": "Fig"
+              },
+              {
+                "tr": "Gül",
+                "en": "Rose"
+              },
+              {
+                "tr": "Sandal Ağacı",
+                "en": "Sandalwood"
+              }
+            ]
+          },
+          {
+            "id": "forest-edge",
+            "name": "FOREST EDGE",
+            "family": {
+              "tr": "Odunsu, meyveli",
+              "en": "Woody, fruity"
+            },
+            "tag": {
+              "tr": "Yeşil yapraklardan çama, çamdan sandal ağacına bir orman yürüyüşü.",
+              "en": "A forest walk from green leaves to pine, then on to sandalwood."
+            },
+            "layers": {
+              "top": {
+                "image": "forest-edge-ust",
+                "lead": {
+                  "tr": "Yeşil Yapraklar",
+                  "en": "Green Leaves"
+                },
+                "notes": [
+                  {
+                    "tr": "Yeşil Yapraklar",
+                    "en": "Green Leaves"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Yeşil Yapraklar",
+                  "en": "Green Leaves"
+                }
+              },
+              "heart": {
+                "image": "forest-edge-kalp",
+                "lead": {
+                  "tr": "Çam",
+                  "en": "Pine"
+                },
+                "notes": [
+                  {
+                    "tr": "Müge",
+                    "en": "Lily of the Valley"
+                  },
+                  {
+                    "tr": "Gül",
+                    "en": "Rose"
+                  },
+                  {
+                    "tr": "Çam",
+                    "en": "Pine"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Çam",
+                  "en": "Pine"
+                }
+              },
+              "base": {
+                "image": "forest-edge-alt",
+                "lead": {
+                  "tr": "Sedir Ağacı",
+                  "en": "Cedar"
+                },
+                "notes": [
+                  {
+                    "tr": "Sandal Ağacı",
+                    "en": "Sandalwood"
+                  },
+                  {
+                    "tr": "Sedir Ağacı",
+                    "en": "Cedar"
+                  },
+                  {
+                    "tr": "Paçuli",
+                    "en": "Patchouli"
+                  },
+                  {
+                    "tr": "Vanilya",
+                    "en": "Vanilla"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Sedir Ağacı",
+                  "en": "Cedar"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Yeşil Yapraklar",
+                "en": "Green Leaves"
+              },
+              {
+                "tr": "Çam",
+                "en": "Pine"
+              },
+              {
+                "tr": "Sedir Ağacı",
+                "en": "Cedar"
+              }
+            ]
+          },
+          {
+            "id": "frz-wtr",
+            "name": "FRZ WTR",
+            "family": {
+              "tr": "Narenciye, aromatik",
+              "en": "Citrus, aromatic"
+            },
+            "tag": {
+              "tr": "Deniz notaları, nane ve narenciyeyle buz gibi ferah bir koku.",
+              "en": "An icy fresh scent of marine notes, mint, and citrus."
+            },
+            "layers": {
+              "top": {
+                "image": "frz-wtr-ust",
+                "lead": {
+                  "tr": "Deniz Notaları",
+                  "en": "Marine Notes"
+                },
+                "notes": [
+                  {
+                    "tr": "Bergamot",
+                    "en": "Bergamot"
+                  },
+                  {
+                    "tr": "Portakal",
+                    "en": "Orange"
+                  },
+                  {
+                    "tr": "Greyfurt",
+                    "en": "Grapefruit"
+                  },
+                  {
+                    "tr": "Deniz Notaları",
+                    "en": "Marine Notes"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Deniz Notaları",
+                  "en": "Marine Notes"
+                }
+              },
+              "heart": {
+                "image": "frz-wtr-kalp",
+                "lead": {
+                  "tr": "Nane",
+                  "en": "Mint"
+                },
+                "notes": [
+                  {
+                    "tr": "Pelin Otu",
+                    "en": "Wormwood"
+                  },
+                  {
+                    "tr": "Nane",
+                    "en": "Mint"
+                  },
+                  {
+                    "tr": "Gül",
+                    "en": "Rose"
+                  },
+                  {
+                    "tr": "Yasemin",
+                    "en": "Jasmine"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Nane",
+                  "en": "Mint"
+                }
+              },
+              "base": {
+                "image": "frz-wtr-alt",
+                "lead": {
+                  "tr": "Paçuli",
+                  "en": "Patchouli"
+                },
+                "notes": [
+                  {
+                    "tr": "Misk",
+                    "en": "Musk"
+                  },
+                  {
+                    "tr": "Paçuli",
+                    "en": "Patchouli"
+                  },
+                  {
+                    "tr": "Sandal Ağacı",
+                    "en": "Sandalwood"
+                  },
+                  {
+                    "tr": "Tonka Fasulyesi",
+                    "en": "Tonka Bean"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Misk",
+                  "en": "Musk"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Deniz Notaları",
+                "en": "Marine Notes"
+              },
+              {
+                "tr": "Nane",
+                "en": "Mint"
+              },
+              {
+                "tr": "Paçuli",
+                "en": "Patchouli"
+              }
+            ]
+          },
+          {
+            "id": "hb-pass",
+            "name": "HB-PASS",
+            "family": {
+              "tr": "Narenciye, çiçeksi",
+              "en": "Citrus, floral"
+            },
+            "tag": {
+              "tr": "Portakal çiçeği ve hibiskusun narenciyeyle parladığı güneşli bir koku.",
+              "en": "A sunny scent where orange blossom and hibiscus shine through citrus."
+            },
+            "layers": {
+              "top": {
+                "image": "hb-pass-ust",
+                "lead": {
+                  "tr": "Limon",
+                  "en": "Lemon"
+                },
+                "notes": [
+                  {
+                    "tr": "Bergamot",
+                    "en": "Bergamot"
+                  },
+                  {
+                    "tr": "Limon",
+                    "en": "Lemon"
+                  },
+                  {
+                    "tr": "Greyfurt",
+                    "en": "Grapefruit"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Limon",
+                  "en": "Lemon"
+                }
+              },
+              "heart": {
+                "image": "hb-pass-kalp",
+                "lead": {
+                  "tr": "Yasemin",
+                  "en": "Jasmine"
+                },
+                "notes": [
+                  {
+                    "tr": "Portakal Çiçeği",
+                    "en": "Orange Blossom"
+                  },
+                  {
+                    "tr": "Hibiskus Çiçeği",
+                    "en": "Hibiscus"
+                  },
+                  {
+                    "tr": "Yasemin",
+                    "en": "Jasmine"
+                  },
+                  {
+                    "tr": "Frezya",
+                    "en": "Freesia"
+                  },
+                  {
+                    "tr": "Müge",
+                    "en": "Lily of the Valley"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Hibiskus Çiçeği",
+                  "en": "Hibiscus"
+                }
+              },
+              "base": {
+                "image": "hb-pass-alt",
+                "lead": {
+                  "tr": "Amber",
+                  "en": "Amber"
+                },
+                "notes": [
+                  {
+                    "tr": "Amber",
+                    "en": "Amber"
+                  },
+                  {
+                    "tr": "Misk",
+                    "en": "Musk"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Amber",
+                  "en": "Amber"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Limon",
+                "en": "Lemon"
+              },
+              {
+                "tr": "Yasemin",
+                "en": "Jasmine"
+              },
+              {
+                "tr": "Amber",
+                "en": "Amber"
+              }
+            ]
+          },
+          {
+            "id": "swiss",
+            "name": "SWISS",
+            "family": {
+              "tr": "Meyveli, çiçeksi",
+              "en": "Fruity, floral"
+            },
+            "tag": {
+              "tr": "Armut ve elmanın tazeliği, gül ile yaseminin ardından paçuliye iniyor.",
+              "en": "Pear and apple freshness, then rose and jasmine, settling into patchouli."
+            },
+            "layers": {
+              "top": {
+                "image": "swiss-ust",
+                "lead": {
+                  "tr": "Elma",
+                  "en": "Apple"
+                },
+                "notes": [
+                  {
+                    "tr": "Armut",
+                    "en": "Pear"
+                  },
+                  {
+                    "tr": "Elma",
+                    "en": "Apple"
+                  },
+                  {
+                    "tr": "Limon",
+                    "en": "Lemon"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Armut",
+                  "en": "Pear"
+                }
+              },
+              "heart": {
+                "image": "swiss-kalp",
+                "lead": {
+                  "tr": "Gül",
+                  "en": "Rose"
+                },
+                "notes": [
+                  {
+                    "tr": "Gül",
+                    "en": "Rose"
+                  },
+                  {
+                    "tr": "Yasemin",
+                    "en": "Jasmine"
+                  },
+                  {
+                    "tr": "Müge",
+                    "en": "Lily of the Valley"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Yasemin",
+                  "en": "Jasmine"
+                }
+              },
+              "base": {
+                "image": "swiss-alt",
+                "lead": {
+                  "tr": "Paçuli",
+                  "en": "Patchouli"
+                },
+                "notes": [
+                  {
+                    "tr": "Paçuli",
+                    "en": "Patchouli"
+                  },
+                  {
+                    "tr": "Misk Notaları",
+                    "en": "Musk Notes"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Paçuli",
+                  "en": "Patchouli"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Elma",
+                "en": "Apple"
+              },
+              {
+                "tr": "Gül",
+                "en": "Rose"
+              },
+              {
+                "tr": "Paçuli",
+                "en": "Patchouli"
+              }
+            ]
+          },
+          {
+            "id": "rich-man",
+            "name": "RICH MAN",
+            "family": {
+              "tr": "Fujer, aromatik",
+              "en": "Fougère, aromatic"
+            },
+            "tag": {
+              "tr": "Lavanta ve biberiyenin temizliği, yosun ve tonka fasulyesinin derinliği.",
+              "en": "The cleanliness of lavender and rosemary, with the depth of moss and tonka bean."
+            },
+            "layers": {
+              "top": {
+                "image": "rich-man-ust",
+                "lead": {
+                  "tr": "Bergamot",
+                  "en": "Bergamot"
+                },
+                "notes": [
+                  {
+                    "tr": "Bergamot",
+                    "en": "Bergamot"
+                  },
+                  {
+                    "tr": "Mandalina",
+                    "en": "Mandarin"
+                  },
+                  {
+                    "tr": "Elma",
+                    "en": "Apple"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Mandalina",
+                  "en": "Mandarin"
+                }
+              },
+              "heart": {
+                "image": "rich-man-kalp",
+                "lead": {
+                  "tr": "Lavanta",
+                  "en": "Lavender"
+                },
+                "notes": [
+                  {
+                    "tr": "Yasemin",
+                    "en": "Jasmine"
+                  },
+                  {
+                    "tr": "Biberiye",
+                    "en": "Rosemary"
+                  },
+                  {
+                    "tr": "Lavanta",
+                    "en": "Lavender"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Biberiye",
+                  "en": "Rosemary"
+                }
+              },
+              "base": {
+                "image": "rich-man-alt",
+                "lead": {
+                  "tr": "Yosun Notaları",
+                  "en": "Moss Notes"
+                },
+                "notes": [
+                  {
+                    "tr": "Sandal Ağacı",
+                    "en": "Sandalwood"
+                  },
+                  {
+                    "tr": "Yosun Notaları",
+                    "en": "Moss Notes"
+                  },
+                  {
+                    "tr": "Tonka Fasulyesi",
+                    "en": "Tonka Bean"
+                  },
+                  {
+                    "tr": "Amber",
+                    "en": "Amber"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Yosun Notaları",
+                  "en": "Moss Notes"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Bergamot",
+                "en": "Bergamot"
+              },
+              {
+                "tr": "Lavanta",
+                "en": "Lavender"
+              },
+              {
+                "tr": "Yosun Notaları",
+                "en": "Moss Notes"
+              }
+            ]
+          },
+          {
+            "id": "hola-ca",
+            "name": "HOLA-CA",
+            "family": {
+              "tr": "Meyveli",
+              "en": "Fruity"
+            },
+            "tag": {
+              "tr": "Ananas, ahududu ve frenk üzümüyle hareketli, amberle sıcak bir koku.",
+              "en": "A lively scent of pineapple, raspberry, and currant, warmed by amber."
+            },
+            "layers": {
+              "top": {
+                "image": "hola-ca-ust",
+                "lead": {
+                  "tr": "Ananas",
+                  "en": "Pineapple"
+                },
+                "notes": [
+                  {
+                    "tr": "Limon",
+                    "en": "Lemon"
+                  },
+                  {
+                    "tr": "Greyfurt",
+                    "en": "Grapefruit"
+                  },
+                  {
+                    "tr": "Frenk Üzümü",
+                    "en": "Blackcurrant"
+                  },
+                  {
+                    "tr": "Ahududu",
+                    "en": "Raspberry"
+                  },
+                  {
+                    "tr": "Ananas",
+                    "en": "Pineapple"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Ananas",
+                  "en": "Pineapple"
+                }
+              },
+              "heart": {
+                "image": "hola-ca-kalp",
+                "lead": {
+                  "tr": "Yasemin",
+                  "en": "Jasmine"
+                },
+                "notes": [
+                  {
+                    "tr": "Gül",
+                    "en": "Rose"
+                  },
+                  {
+                    "tr": "Yasemin",
+                    "en": "Jasmine"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Gül",
+                  "en": "Rose"
+                }
+              },
+              "base": {
+                "image": "hola-ca-alt",
+                "lead": {
+                  "tr": "Sedir Ağacı",
+                  "en": "Cedar"
+                },
+                "notes": [
+                  {
+                    "tr": "Sedir Ağacı",
+                    "en": "Cedar"
+                  },
+                  {
+                    "tr": "Amber",
+                    "en": "Amber"
+                  },
+                  {
+                    "tr": "Misk",
+                    "en": "Musk"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Sedir Ağacı",
+                  "en": "Cedar"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Ananas",
+                "en": "Pineapple"
+              },
+              {
+                "tr": "Yasemin",
+                "en": "Jasmine"
+              },
+              {
+                "tr": "Sedir Ağacı",
+                "en": "Cedar"
+              }
+            ]
+          },
+          {
+            "id": "lcst",
+            "name": "LCST",
+            "family": {
+              "tr": "Gurme",
+              "en": "Gourmand"
+            },
+            "tag": {
+              "tr": "Deniz notalarından şeftaliye, oradan vanilyaya yumuşayan bir koku.",
+              "en": "A scent that softens from marine notes to peach, then to vanilla."
+            },
+            "layers": {
+              "top": {
+                "image": "lcst-ust",
+                "lead": {
+                  "tr": "Deniz Notaları",
+                  "en": "Marine Notes"
+                },
+                "notes": [
+                  {
+                    "tr": "Bergamot",
+                    "en": "Bergamot"
+                  },
+                  {
+                    "tr": "Deniz Notaları",
+                    "en": "Marine Notes"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Deniz Notaları",
+                  "en": "Marine Notes"
+                }
+              },
+              "heart": {
+                "image": "lcst-kalp",
+                "lead": {
+                  "tr": "Şeftali",
+                  "en": "Peach"
+                },
+                "notes": [
+                  {
+                    "tr": "Şeftali",
+                    "en": "Peach"
+                  },
+                  {
+                    "tr": "Gül",
+                    "en": "Rose"
+                  },
+                  {
+                    "tr": "Yasemin",
+                    "en": "Jasmine"
+                  },
+                  {
+                    "tr": "İris",
+                    "en": "Iris"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Şeftali",
+                  "en": "Peach"
+                }
+              },
+              "base": {
+                "image": "lcst-alt",
+                "lead": {
+                  "tr": "Vanilya",
+                  "en": "Vanilla"
+                },
+                "notes": [
+                  {
+                    "tr": "Paçuli",
+                    "en": "Patchouli"
+                  },
+                  {
+                    "tr": "Vanilya",
+                    "en": "Vanilla"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Vanilya",
+                  "en": "Vanilla"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Deniz Notaları",
+                "en": "Marine Notes"
+              },
+              {
+                "tr": "Şeftali",
+                "en": "Peach"
+              },
+              {
+                "tr": "Vanilya",
+                "en": "Vanilla"
+              }
+            ]
+          },
+          {
+            "id": "route-66",
+            "name": "ROUTE 66",
+            "family": {
+              "tr": "Aromatik",
+              "en": "Aromatic"
+            },
+            "tag": {
+              "tr": "Narenciyeyle yola çıkıp paçuli, vetiver ve sedirde duran bir koku.",
+              "en": "A scent that sets out with citrus and stops at patchouli, vetiver, and cedar."
+            },
+            "layers": {
+              "top": {
+                "image": "route-66-ust",
+                "lead": {
+                  "tr": "Limon",
+                  "en": "Lemon"
+                },
+                "notes": [
+                  {
+                    "tr": "Limon",
+                    "en": "Lemon"
+                  },
+                  {
+                    "tr": "Portakal",
+                    "en": "Orange"
+                  },
+                  {
+                    "tr": "Bergamot",
+                    "en": "Bergamot"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Portakal",
+                  "en": "Orange"
+                }
+              },
+              "heart": {
+                "image": "route-66-kalp",
+                "lead": {
+                  "tr": "Gül",
+                  "en": "Rose"
+                },
+                "notes": [
+                  {
+                    "tr": "Müge",
+                    "en": "Lily of the Valley"
+                  },
+                  {
+                    "tr": "Yasemin",
+                    "en": "Jasmine"
+                  },
+                  {
+                    "tr": "Gül",
+                    "en": "Rose"
+                  },
+                  {
+                    "tr": "Bitkisel Notalar",
+                    "en": "Herbal Notes"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Bitkisel Notalar",
+                  "en": "Herbal Notes"
+                }
+              },
+              "base": {
+                "image": "route-66-alt",
+                "lead": {
+                  "tr": "Paçuli",
+                  "en": "Patchouli"
+                },
+                "notes": [
+                  {
+                    "tr": "Paçuli",
+                    "en": "Patchouli"
+                  },
+                  {
+                    "tr": "Vetiver",
+                    "en": "Vetiver"
+                  },
+                  {
+                    "tr": "Sedir Ağacı",
+                    "en": "Cedar"
+                  },
+                  {
+                    "tr": "Misk",
+                    "en": "Musk"
+                  },
+                  {
+                    "tr": "Vanilya",
+                    "en": "Vanilla"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Vetiver",
+                  "en": "Vetiver"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Limon",
+                "en": "Lemon"
+              },
+              {
+                "tr": "Gül",
+                "en": "Rose"
+              },
+              {
+                "tr": "Paçuli",
+                "en": "Patchouli"
+              }
+            ]
+          },
+          {
+            "id": "hdm-wly",
+            "name": "HDM-WLY",
+            "family": {
+              "tr": "Odunsu, misk",
+              "en": "Woody, musk"
+            },
+            "tag": {
+              "tr": "Bergamotun ardından sedir, paçuli ve duman. Koyu ve etkileyici bir koku.",
+              "en": "Bergamot, then cedar, patchouli, and smoke. A dark, striking scent."
+            },
+            "layers": {
+              "top": {
+                "image": "hdm-wly-ust",
+                "lead": {
+                  "tr": "Bergamot",
+                  "en": "Bergamot"
+                },
+                "notes": [
+                  {
+                    "tr": "Bergamot",
+                    "en": "Bergamot"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Bergamot",
+                  "en": "Bergamot"
+                }
+              },
+              "heart": {
+                "image": "hdm-wly-kalp",
+                "lead": {
+                  "tr": "Sedir Ağacı",
+                  "en": "Cedar"
+                },
+                "notes": [
+                  {
+                    "tr": "Sandal Ağacı",
+                    "en": "Sandalwood"
+                  },
+                  {
+                    "tr": "Sedir Ağacı",
+                    "en": "Cedar"
+                  },
+                  {
+                    "tr": "Paçuli",
+                    "en": "Patchouli"
+                  },
+                  {
+                    "tr": "Leylak",
+                    "en": "Lilac"
+                  },
+                  {
+                    "tr": "Gül",
+                    "en": "Rose"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Leylak",
+                  "en": "Lilac"
+                }
+              },
+              "base": {
+                "image": "hdm-wly-alt",
+                "lead": {
+                  "tr": "Dumanlı Notalar",
+                  "en": "Smoky Notes"
+                },
+                "notes": [
+                  {
+                    "tr": "Beyaz Misk",
+                    "en": "White Musk"
+                  },
+                  {
+                    "tr": "Vanilya",
+                    "en": "Vanilla"
+                  },
+                  {
+                    "tr": "Dumanlı Notalar",
+                    "en": "Smoky Notes"
+                  },
+                  {
+                    "tr": "Laktonik Notalar",
+                    "en": "Lactonic Notes"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Dumanlı Notalar",
+                  "en": "Smoky Notes"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Bergamot",
+                "en": "Bergamot"
+              },
+              {
+                "tr": "Sedir Ağacı",
+                "en": "Cedar"
+              },
+              {
+                "tr": "Dumanlı Notalar",
+                "en": "Smoky Notes"
+              }
+            ]
           }
         ]
       },
@@ -4163,6 +5427,2535 @@
               {
                 "tr": "Amber",
                 "en": "Amber"
+              }
+            ]
+          },
+          {
+            "id": "vip-1",
+            "name": "VIP 1",
+            "family": {
+              "tr": "Pudralı, çiçeksi",
+              "en": "Powdery, floral"
+            },
+            "tag": {
+              "tr": "Gül, iris ve pudralı notalarla klasik, zarif bir çiçek kokusu.",
+              "en": "A classic, elegant floral of rose, iris, and powdery notes."
+            },
+            "layers": {
+              "top": {
+                "image": "vip-1-ust",
+                "lead": {
+                  "tr": "Gül",
+                  "en": "Rose"
+                },
+                "notes": [
+                  {
+                    "tr": "Gül",
+                    "en": "Rose"
+                  },
+                  {
+                    "tr": "Frezya",
+                    "en": "Freesia"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Frezya",
+                  "en": "Freesia"
+                }
+              },
+              "heart": {
+                "image": "vip-1-kalp",
+                "lead": {
+                  "tr": "Yasemin",
+                  "en": "Jasmine"
+                },
+                "notes": [
+                  {
+                    "tr": "Gül",
+                    "en": "Rose"
+                  },
+                  {
+                    "tr": "Yasemin",
+                    "en": "Jasmine"
+                  },
+                  {
+                    "tr": "İris",
+                    "en": "Iris"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "İris",
+                  "en": "Iris"
+                }
+              },
+              "base": {
+                "image": "vip-1-alt",
+                "lead": {
+                  "tr": "Sedir Ağacı",
+                  "en": "Cedar"
+                },
+                "notes": [
+                  {
+                    "tr": "Sedir Ağacı",
+                    "en": "Cedar"
+                  },
+                  {
+                    "tr": "Vanilya",
+                    "en": "Vanilla"
+                  },
+                  {
+                    "tr": "Misk",
+                    "en": "Musk"
+                  },
+                  {
+                    "tr": "Pudralı Notalar",
+                    "en": "Powdery Notes"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Vanilya",
+                  "en": "Vanilla"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Gül",
+                "en": "Rose"
+              },
+              {
+                "tr": "Yasemin",
+                "en": "Jasmine"
+              },
+              {
+                "tr": "Sedir Ağacı",
+                "en": "Cedar"
+              }
+            ]
+          },
+          {
+            "id": "vip-3",
+            "name": "VIP 3",
+            "family": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "tag": {
+              "tr": "Papatya ve şakayıkla açılan, lavantayla dinginleşen yumuşak bir koku.",
+              "en": "A soft scent that opens with chamomile and peony, then calms with lavender."
+            },
+            "layers": {
+              "top": {
+                "image": "vip-3-ust",
+                "lead": {
+                  "tr": "Papatya",
+                  "en": "Chamomile"
+                },
+                "notes": [
+                  {
+                    "tr": "Papatya",
+                    "en": "Daisy"
+                  },
+                  {
+                    "tr": "Şakayık",
+                    "en": "Peony"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Papatya",
+                  "en": "Daisy"
+                }
+              },
+              "heart": {
+                "image": "vip-3-kalp",
+                "lead": {
+                  "tr": "Lavanta",
+                  "en": "Lavender"
+                },
+                "notes": [
+                  {
+                    "tr": "Beyaz Çiçekler",
+                    "en": "White Flowers"
+                  },
+                  {
+                    "tr": "Lavanta",
+                    "en": "Lavender"
+                  },
+                  {
+                    "tr": "Balsamik",
+                    "en": "Balsamic"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Lavanta",
+                  "en": "Lavender"
+                }
+              },
+              "base": {
+                "image": "vip-3-alt",
+                "lead": {
+                  "tr": "Amber",
+                  "en": "Amber"
+                },
+                "notes": [
+                  {
+                    "tr": "Amber",
+                    "en": "Amber"
+                  },
+                  {
+                    "tr": "Misk",
+                    "en": "Musk"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Amber",
+                  "en": "Amber"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Papatya",
+                "en": "Daisy"
+              },
+              {
+                "tr": "Lavanta",
+                "en": "Lavender"
+              },
+              {
+                "tr": "Amber",
+                "en": "Amber"
+              }
+            ]
+          },
+          {
+            "id": "vip-5",
+            "name": "VIP 5",
+            "family": {
+              "tr": "Odunsu, çiçeksi",
+              "en": "Woody, floral"
+            },
+            "tag": {
+              "tr": "Leylak ve çay yaprağı, sedir ağacının üzerinde hafifçe duruyor.",
+              "en": "Lilac and tea leaf resting lightly on cedar."
+            },
+            "layers": {
+              "top": {
+                "image": "vip-5-ust",
+                "lead": {
+                  "tr": "Petitgrain",
+                  "en": "Petitgrain"
+                },
+                "notes": [
+                  {
+                    "tr": "Leylak",
+                    "en": "Lilac"
+                  },
+                  {
+                    "tr": "Petitgrain",
+                    "en": "Petitgrain"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Leylak",
+                  "en": "Lilac"
+                }
+              },
+              "heart": {
+                "image": "vip-5-kalp",
+                "lead": {
+                  "tr": "Şakayık",
+                  "en": "Peony"
+                },
+                "notes": [
+                  {
+                    "tr": "Şeftali Çiçeği",
+                    "en": "Peach Blossom"
+                  },
+                  {
+                    "tr": "Çay Yaprağı",
+                    "en": "Tea Leaf"
+                  },
+                  {
+                    "tr": "Şakayık",
+                    "en": "Peony"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Şakayık",
+                  "en": "Peony"
+                }
+              },
+              "base": {
+                "image": "vip-5-alt",
+                "lead": {
+                  "tr": "Sedir Ağacı",
+                  "en": "Cedar"
+                },
+                "notes": [
+                  {
+                    "tr": "Sedir Ağacı",
+                    "en": "Cedar"
+                  },
+                  {
+                    "tr": "Amber",
+                    "en": "Amber"
+                  },
+                  {
+                    "tr": "Misk",
+                    "en": "Musk"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Sedir Ağacı",
+                  "en": "Cedar"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Petitgrain",
+                "en": "Petitgrain"
+              },
+              {
+                "tr": "Şakayık",
+                "en": "Peony"
+              },
+              {
+                "tr": "Sedir Ağacı",
+                "en": "Cedar"
+              }
+            ]
+          },
+          {
+            "id": "vip-6",
+            "name": "VIP 6",
+            "family": {
+              "tr": "Pudralı, çiçeksi",
+              "en": "Powdery, floral"
+            },
+            "tag": {
+              "tr": "Ahududulu bir gül, pembe biberle canlanıp vanilyayla yumuşuyor.",
+              "en": "A raspberry rose, lifted by pink pepper and softened by vanilla."
+            },
+            "layers": {
+              "top": {
+                "image": "vip-6-ust",
+                "lead": {
+                  "tr": "Ahududu",
+                  "en": "Raspberry"
+                },
+                "notes": [
+                  {
+                    "tr": "Gül",
+                    "en": "Rose"
+                  },
+                  {
+                    "tr": "Ahududu",
+                    "en": "Raspberry"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Gül",
+                  "en": "Rose"
+                }
+              },
+              "heart": {
+                "image": "vip-6-kalp",
+                "lead": {
+                  "tr": "Şakayık",
+                  "en": "Peony"
+                },
+                "notes": [
+                  {
+                    "tr": "Yasemin",
+                    "en": "Jasmine"
+                  },
+                  {
+                    "tr": "Şakayık",
+                    "en": "Peony"
+                  },
+                  {
+                    "tr": "Frenk Üzümü",
+                    "en": "Blackcurrant"
+                  },
+                  {
+                    "tr": "Pembe Biber",
+                    "en": "Pink Pepper"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Pembe Biber",
+                  "en": "Pink Pepper"
+                }
+              },
+              "base": {
+                "image": "vip-6-alt",
+                "lead": {
+                  "tr": "Vanilya",
+                  "en": "Vanilla"
+                },
+                "notes": [
+                  {
+                    "tr": "Virginia Sediri",
+                    "en": "Virginia Cedar"
+                  },
+                  {
+                    "tr": "Vanilya",
+                    "en": "Vanilla"
+                  },
+                  {
+                    "tr": "Misk",
+                    "en": "Musk"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Virginia Sediri",
+                  "en": "Virginia Cedar"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Ahududu",
+                "en": "Raspberry"
+              },
+              {
+                "tr": "Şakayık",
+                "en": "Peony"
+              },
+              {
+                "tr": "Vanilya",
+                "en": "Vanilla"
+              }
+            ]
+          },
+          {
+            "id": "vip-7",
+            "name": "VIP 7",
+            "family": {
+              "tr": "Meyveli",
+              "en": "Fruity"
+            },
+            "tag": {
+              "tr": "Kırmızı elma, şeftali ve ananasla açılan, vanilyayla ısınan bir koku.",
+              "en": "A scent that opens with red apple, peach, and pineapple, then warms with vanilla."
+            },
+            "layers": {
+              "top": {
+                "image": "vip-7-ust",
+                "lead": {
+                  "tr": "Kırmızı Elma",
+                  "en": "Red Apple"
+                },
+                "notes": [
+                  {
+                    "tr": "Bergamot",
+                    "en": "Bergamot"
+                  },
+                  {
+                    "tr": "Kırmızı Elma",
+                    "en": "Red Apple"
+                  },
+                  {
+                    "tr": "Şeftali",
+                    "en": "Peach"
+                  },
+                  {
+                    "tr": "Ananas",
+                    "en": "Pineapple"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Kırmızı Elma",
+                  "en": "Red Apple"
+                }
+              },
+              "heart": {
+                "image": "vip-7-kalp",
+                "lead": {
+                  "tr": "İris",
+                  "en": "Iris"
+                },
+                "notes": [
+                  {
+                    "tr": "İris",
+                    "en": "Iris"
+                  },
+                  {
+                    "tr": "Müge",
+                    "en": "Lily of the Valley"
+                  },
+                  {
+                    "tr": "Gül",
+                    "en": "Rose"
+                  },
+                  {
+                    "tr": "Yasemin",
+                    "en": "Jasmine"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Gül",
+                  "en": "Rose"
+                }
+              },
+              "base": {
+                "image": "vip-7-alt",
+                "lead": {
+                  "tr": "Misk",
+                  "en": "Musk"
+                },
+                "notes": [
+                  {
+                    "tr": "Vanilya",
+                    "en": "Vanilla"
+                  },
+                  {
+                    "tr": "Misk",
+                    "en": "Musk"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Misk",
+                  "en": "Musk"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Kırmızı Elma",
+                "en": "Red Apple"
+              },
+              {
+                "tr": "İris",
+                "en": "Iris"
+              },
+              {
+                "tr": "Misk",
+                "en": "Musk"
+              }
+            ]
+          },
+          {
+            "id": "vip-9",
+            "name": "VIP 9",
+            "family": {
+              "tr": "Çiçeksi, deniz",
+              "en": "Floral, marine"
+            },
+            "tag": {
+              "tr": "Su notalarıyla yıkanmış gibi temiz, çiçekleri hafif bir koku.",
+              "en": "A light floral, clean as if washed with water notes."
+            },
+            "layers": {
+              "top": {
+                "image": "vip-9-ust",
+                "lead": {
+                  "tr": "Su Notaları",
+                  "en": "Water Notes"
+                },
+                "notes": [
+                  {
+                    "tr": "Aldehit",
+                    "en": "Aldehydes"
+                  },
+                  {
+                    "tr": "Su Notaları",
+                    "en": "Water Notes"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Su Notaları",
+                  "en": "Water Notes"
+                }
+              },
+              "heart": {
+                "image": "vip-9-kalp",
+                "lead": {
+                  "tr": "Yasemin",
+                  "en": "Jasmine"
+                },
+                "notes": [
+                  {
+                    "tr": "Yasemin",
+                    "en": "Jasmine"
+                  },
+                  {
+                    "tr": "Gül",
+                    "en": "Rose"
+                  },
+                  {
+                    "tr": "Müge",
+                    "en": "Lily of the Valley"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Yasemin",
+                  "en": "Jasmine"
+                }
+              },
+              "base": {
+                "image": "vip-9-alt",
+                "lead": {
+                  "tr": "Misk",
+                  "en": "Musk"
+                },
+                "notes": [
+                  {
+                    "tr": "Misk",
+                    "en": "Musk"
+                  },
+                  {
+                    "tr": "Vetiver",
+                    "en": "Vetiver"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Misk",
+                  "en": "Musk"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Su Notaları",
+                "en": "Water Notes"
+              },
+              {
+                "tr": "Yasemin",
+                "en": "Jasmine"
+              },
+              {
+                "tr": "Misk",
+                "en": "Musk"
+              }
+            ]
+          },
+          {
+            "id": "vip-10",
+            "name": "VIP 10",
+            "family": {
+              "tr": "Yeşil",
+              "en": "Green"
+            },
+            "tag": {
+              "tr": "Bambu, çimen ve menekşeyle sabah bahçesi kadar taze.",
+              "en": "As fresh as a morning garden, with bamboo, grass, and violet."
+            },
+            "layers": {
+              "top": {
+                "image": "vip-10-ust",
+                "lead": {
+                  "tr": "Yeşil Notalar",
+                  "en": "Green Notes"
+                },
+                "notes": [
+                  {
+                    "tr": "Yeşil Notalar",
+                    "en": "Green Notes"
+                  },
+                  {
+                    "tr": "Çimen",
+                    "en": "Grass"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Yeşil Notalar",
+                  "en": "Green Notes"
+                }
+              },
+              "heart": {
+                "image": "vip-10-kalp",
+                "lead": {
+                  "tr": "Yasemin",
+                  "en": "Jasmine"
+                },
+                "notes": [
+                  {
+                    "tr": "Bambu",
+                    "en": "Bamboo"
+                  },
+                  {
+                    "tr": "Yasemin",
+                    "en": "Jasmine"
+                  },
+                  {
+                    "tr": "Menekşe",
+                    "en": "Violet"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Bambu",
+                  "en": "Bamboo"
+                }
+              },
+              "base": {
+                "image": "vip-10-alt",
+                "lead": {
+                  "tr": "Beyaz Çiçekler",
+                  "en": "White Flowers"
+                },
+                "notes": [
+                  {
+                    "tr": "Beyaz Çiçekler",
+                    "en": "White Flowers"
+                  },
+                  {
+                    "tr": "Misk",
+                    "en": "Musk"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Beyaz Çiçekler",
+                  "en": "White Flowers"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Yeşil Notalar",
+                "en": "Green Notes"
+              },
+              {
+                "tr": "Yasemin",
+                "en": "Jasmine"
+              },
+              {
+                "tr": "Beyaz Çiçekler",
+                "en": "White Flowers"
+              }
+            ]
+          },
+          {
+            "id": "vip-11",
+            "name": "VIP 11",
+            "family": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "tag": {
+              "tr": "Şeftali, hindistan cevizi ve pamukla ten kadar yumuşak bir koku.",
+              "en": "A scent as soft as skin, with peach, coconut, and cotton."
+            },
+            "layers": {
+              "top": {
+                "image": "vip-11-ust",
+                "lead": {
+                  "tr": "Hindistan Cevizi",
+                  "en": "Coconut"
+                },
+                "notes": [
+                  {
+                    "tr": "Şeftali",
+                    "en": "Peach"
+                  },
+                  {
+                    "tr": "Hindistan Cevizi",
+                    "en": "Coconut"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Hindistan Cevizi",
+                  "en": "Coconut"
+                }
+              },
+              "heart": {
+                "image": "vip-11-kalp",
+                "lead": {
+                  "tr": "Pamuk",
+                  "en": "Cotton"
+                },
+                "notes": [
+                  {
+                    "tr": "Pamuk",
+                    "en": "Cotton"
+                  },
+                  {
+                    "tr": "Yasemin",
+                    "en": "Jasmine"
+                  },
+                  {
+                    "tr": "Beyaz Çiçek",
+                    "en": "White Flower"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Pamuk",
+                  "en": "Cotton"
+                }
+              },
+              "base": {
+                "image": "vip-11-alt",
+                "lead": {
+                  "tr": "Beyaz Misk",
+                  "en": "White Musk"
+                },
+                "notes": [
+                  {
+                    "tr": "Beyaz Misk",
+                    "en": "White Musk"
+                  },
+                  {
+                    "tr": "Amber",
+                    "en": "Amber"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Beyaz Misk",
+                  "en": "White Musk"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Hindistan Cevizi",
+                "en": "Coconut"
+              },
+              {
+                "tr": "Pamuk",
+                "en": "Cotton"
+              },
+              {
+                "tr": "Beyaz Misk",
+                "en": "White Musk"
+              }
+            ]
+          },
+          {
+            "id": "vip-12",
+            "name": "VIP 12",
+            "family": {
+              "tr": "Narenciye",
+              "en": "Citrus"
+            },
+            "tag": {
+              "tr": "Limon otu ve portakalın parlaklığı, yerini iris ve güle bırakıyor.",
+              "en": "The brightness of lemongrass and orange giving way to iris and rose."
+            },
+            "layers": {
+              "top": {
+                "image": "vip-12-ust",
+                "lead": {
+                  "tr": "Portakal",
+                  "en": "Orange"
+                },
+                "notes": [
+                  {
+                    "tr": "Limon Otu",
+                    "en": "Lemongrass"
+                  },
+                  {
+                    "tr": "Bergamot",
+                    "en": "Bergamot"
+                  },
+                  {
+                    "tr": "Portakal",
+                    "en": "Orange"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Limon Otu",
+                  "en": "Lemongrass"
+                }
+              },
+              "heart": {
+                "image": "vip-12-kalp",
+                "lead": {
+                  "tr": "İris",
+                  "en": "Iris"
+                },
+                "notes": [
+                  {
+                    "tr": "İris",
+                    "en": "Iris"
+                  },
+                  {
+                    "tr": "Gül",
+                    "en": "Rose"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "İris",
+                  "en": "Iris"
+                }
+              },
+              "base": {
+                "image": "vip-12-alt",
+                "lead": {
+                  "tr": "Amber",
+                  "en": "Amber"
+                },
+                "notes": [
+                  {
+                    "tr": "Amber",
+                    "en": "Amber"
+                  },
+                  {
+                    "tr": "Misk",
+                    "en": "Musk"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Misk",
+                  "en": "Musk"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Portakal",
+                "en": "Orange"
+              },
+              {
+                "tr": "İris",
+                "en": "Iris"
+              },
+              {
+                "tr": "Amber",
+                "en": "Amber"
+              }
+            ]
+          },
+          {
+            "id": "vip-13",
+            "name": "VIP 13",
+            "family": {
+              "tr": "Çiçeksi, misk",
+              "en": "Floral, musk"
+            },
+            "tag": {
+              "tr": "Ahududuyla açılan, gülden geçip vanilyada duran tatlı bir koku.",
+              "en": "A sweet scent that opens with raspberry, passes through rose, and rests on vanilla."
+            },
+            "layers": {
+              "top": {
+                "image": "vip-13-ust",
+                "lead": {
+                  "tr": "Ahududu",
+                  "en": "Raspberry"
+                },
+                "notes": [
+                  {
+                    "tr": "Ahududu",
+                    "en": "Raspberry"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Ahududu",
+                  "en": "Raspberry"
+                }
+              },
+              "heart": {
+                "image": "vip-13-kalp",
+                "lead": {
+                  "tr": "Gül",
+                  "en": "Rose"
+                },
+                "notes": [
+                  {
+                    "tr": "Gül",
+                    "en": "Rose"
+                  },
+                  {
+                    "tr": "Yasemin",
+                    "en": "Jasmine"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Yasemin",
+                  "en": "Jasmine"
+                }
+              },
+              "base": {
+                "image": "vip-13-alt",
+                "lead": {
+                  "tr": "Vanilya",
+                  "en": "Vanilla"
+                },
+                "notes": [
+                  {
+                    "tr": "Misk",
+                    "en": "Musk"
+                  },
+                  {
+                    "tr": "Vanilya",
+                    "en": "Vanilla"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Vanilya",
+                  "en": "Vanilla"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Ahududu",
+                "en": "Raspberry"
+              },
+              {
+                "tr": "Gül",
+                "en": "Rose"
+              },
+              {
+                "tr": "Vanilya",
+                "en": "Vanilla"
+              }
+            ]
+          },
+          {
+            "id": "vip-14",
+            "name": "VIP 14",
+            "family": {
+              "tr": "Narenciye, meyveli",
+              "en": "Citrus, fruity"
+            },
+            "tag": {
+              "tr": "Mandalina, portakal ve şeftali, menekşenin yumuşaklığına karışıyor.",
+              "en": "Mandarin, orange, and peach meeting the softness of violet."
+            },
+            "layers": {
+              "top": {
+                "image": "vip-14-ust",
+                "lead": {
+                  "tr": "Şeftali",
+                  "en": "Peach"
+                },
+                "notes": [
+                  {
+                    "tr": "Mandalina",
+                    "en": "Mandarin"
+                  },
+                  {
+                    "tr": "Portakal",
+                    "en": "Orange"
+                  },
+                  {
+                    "tr": "Şeftali",
+                    "en": "Peach"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Şeftali",
+                  "en": "Peach"
+                }
+              },
+              "heart": {
+                "image": "vip-14-kalp",
+                "lead": {
+                  "tr": "Gül",
+                  "en": "Rose"
+                },
+                "notes": [
+                  {
+                    "tr": "Menekşe",
+                    "en": "Violet"
+                  },
+                  {
+                    "tr": "Müge",
+                    "en": "Lily of the Valley"
+                  },
+                  {
+                    "tr": "Gül",
+                    "en": "Rose"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Menekşe",
+                  "en": "Violet"
+                }
+              },
+              "base": {
+                "image": "vip-14-alt",
+                "lead": {
+                  "tr": "Misk",
+                  "en": "Musk"
+                },
+                "notes": [
+                  {
+                    "tr": "Amber",
+                    "en": "Amber"
+                  },
+                  {
+                    "tr": "Misk",
+                    "en": "Musk"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Amber",
+                  "en": "Amber"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Şeftali",
+                "en": "Peach"
+              },
+              {
+                "tr": "Gül",
+                "en": "Rose"
+              },
+              {
+                "tr": "Misk",
+                "en": "Musk"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "regular",
+        "name": "Regular",
+        "scents": [
+          {
+            "id": "relax-intense",
+            "name": "RELAX INTENSE",
+            "family": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "tag": {
+              "tr": "Çam ve narenciyenin ferahlığı, yeşil çayın sakinliğinde dinleniyor.",
+              "en": "The freshness of pine and citrus, resting in the calm of green tea."
+            },
+            "layers": {
+              "top": {
+                "image": "relax-intense-ust",
+                "lead": {
+                  "tr": "Çam",
+                  "en": "Pine"
+                },
+                "notes": [
+                  {
+                    "tr": "Çam",
+                    "en": "Pine"
+                  },
+                  {
+                    "tr": "Limon",
+                    "en": "Lemon"
+                  },
+                  {
+                    "tr": "Portakal",
+                    "en": "Orange"
+                  },
+                  {
+                    "tr": "Bergamot",
+                    "en": "Bergamot"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Çam",
+                  "en": "Pine"
+                }
+              },
+              "heart": {
+                "image": "relax-intense-kalp",
+                "lead": {
+                  "tr": "Yasemin",
+                  "en": "Jasmine"
+                },
+                "notes": [
+                  {
+                    "tr": "Yeşil Çay",
+                    "en": "Green Tea"
+                  },
+                  {
+                    "tr": "Müge",
+                    "en": "Lily of the Valley"
+                  },
+                  {
+                    "tr": "Yasemin",
+                    "en": "Jasmine"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Yeşil Çay",
+                  "en": "Green Tea"
+                }
+              },
+              "base": {
+                "image": "relax-intense-alt",
+                "lead": {
+                  "tr": "Misk",
+                  "en": "Musk"
+                },
+                "notes": [
+                  {
+                    "tr": "Misk",
+                    "en": "Musk"
+                  },
+                  {
+                    "tr": "Hurma Yaprakları",
+                    "en": "Date Leaves"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Hurma Yaprakları",
+                  "en": "Date Leaves"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Çam",
+                "en": "Pine"
+              },
+              {
+                "tr": "Yasemin",
+                "en": "Jasmine"
+              },
+              {
+                "tr": "Misk",
+                "en": "Musk"
+              }
+            ]
+          },
+          {
+            "id": "like-a-dream",
+            "name": "LIKE A DREAM",
+            "family": {
+              "tr": "Narenciye, aromatik",
+              "en": "Citrus, aromatic"
+            },
+            "tag": {
+              "tr": "Narenciyeyle uyanan, çiçeklerden geçip yumuşak ahşaplarda duran bir koku.",
+              "en": "A scent that wakes with citrus, passes through flowers, and rests on soft woods."
+            },
+            "layers": {
+              "top": {
+                "image": "like-a-dream-ust",
+                "lead": {
+                  "tr": "Bergamot",
+                  "en": "Bergamot"
+                },
+                "notes": [
+                  {
+                    "tr": "Bergamot",
+                    "en": "Bergamot"
+                  },
+                  {
+                    "tr": "Limon",
+                    "en": "Lemon"
+                  },
+                  {
+                    "tr": "Mandalina",
+                    "en": "Mandarin"
+                  },
+                  {
+                    "tr": "Yeşil Çay",
+                    "en": "Green Tea"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Mandalina",
+                  "en": "Mandarin"
+                }
+              },
+              "heart": {
+                "image": "like-a-dream-kalp",
+                "lead": {
+                  "tr": "Zambak",
+                  "en": "Lily"
+                },
+                "notes": [
+                  {
+                    "tr": "Yasemin",
+                    "en": "Jasmine"
+                  },
+                  {
+                    "tr": "Zambak",
+                    "en": "Lily"
+                  },
+                  {
+                    "tr": "Gül",
+                    "en": "Rose"
+                  },
+                  {
+                    "tr": "Ananas",
+                    "en": "Pineapple"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Ananas",
+                  "en": "Pineapple"
+                }
+              },
+              "base": {
+                "image": "like-a-dream-alt",
+                "lead": {
+                  "tr": "Sedir Ağacı",
+                  "en": "Cedar"
+                },
+                "notes": [
+                  {
+                    "tr": "Sedir Ağacı",
+                    "en": "Cedar"
+                  },
+                  {
+                    "tr": "Sandal Ağacı",
+                    "en": "Sandalwood"
+                  },
+                  {
+                    "tr": "Amber",
+                    "en": "Amber"
+                  },
+                  {
+                    "tr": "Misk",
+                    "en": "Musk"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Sandal Ağacı",
+                  "en": "Sandalwood"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Bergamot",
+                "en": "Bergamot"
+              },
+              {
+                "tr": "Zambak",
+                "en": "Lily"
+              },
+              {
+                "tr": "Sedir Ağacı",
+                "en": "Cedar"
+              }
+            ]
+          },
+          {
+            "id": "fall-in-love",
+            "name": "FALL IN LOVE",
+            "family": {
+              "tr": "Narenciye, şipr",
+              "en": "Citrus, chypre"
+            },
+            "tag": {
+              "tr": "Parlak narenciyenin altında yasemin, onun da altında meşe yosunu var.",
+              "en": "Bright citrus, jasmine beneath it, and oakmoss beneath that."
+            },
+            "layers": {
+              "top": {
+                "image": "fall-in-love-ust",
+                "lead": {
+                  "tr": "Limon",
+                  "en": "Lemon"
+                },
+                "notes": [
+                  {
+                    "tr": "Limon",
+                    "en": "Lemon"
+                  },
+                  {
+                    "tr": "Misket Limonu",
+                    "en": "Lime"
+                  },
+                  {
+                    "tr": "Mandalina",
+                    "en": "Mandarin"
+                  },
+                  {
+                    "tr": "Bergamot",
+                    "en": "Bergamot"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Misket Limonu",
+                  "en": "Lime"
+                }
+              },
+              "heart": {
+                "image": "fall-in-love-kalp",
+                "lead": {
+                  "tr": "Yasemin",
+                  "en": "Jasmine"
+                },
+                "notes": [
+                  {
+                    "tr": "Yasemin",
+                    "en": "Jasmine"
+                  },
+                  {
+                    "tr": "Zambak",
+                    "en": "Lily"
+                  },
+                  {
+                    "tr": "Kakule",
+                    "en": "Cardamom"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Zambak",
+                  "en": "Lily"
+                }
+              },
+              "base": {
+                "image": "fall-in-love-alt",
+                "lead": {
+                  "tr": "Meşe Yosunu",
+                  "en": "Oakmoss"
+                },
+                "notes": [
+                  {
+                    "tr": "Meşe Yosunu",
+                    "en": "Oakmoss"
+                  },
+                  {
+                    "tr": "Sandal Ağacı",
+                    "en": "Sandalwood"
+                  },
+                  {
+                    "tr": "Kasnı",
+                    "en": "Galbanum"
+                  },
+                  {
+                    "tr": "Misk",
+                    "en": "Musk"
+                  },
+                  {
+                    "tr": "Amber",
+                    "en": "Amber"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Meşe Yosunu",
+                  "en": "Oakmoss"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Limon",
+                "en": "Lemon"
+              },
+              {
+                "tr": "Yasemin",
+                "en": "Jasmine"
+              },
+              {
+                "tr": "Meşe Yosunu",
+                "en": "Oakmoss"
+              }
+            ]
+          },
+          {
+            "id": "penny",
+            "name": "PENNY",
+            "family": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "tag": {
+              "tr": "Şeftali ve hindistan cevizi, temiz pamuk hissiyle yumuşuyor.",
+              "en": "Peach and coconut, softened by the feeling of clean cotton."
+            },
+            "layers": {
+              "top": {
+                "image": "penny-ust",
+                "lead": {
+                  "tr": "Şeftali",
+                  "en": "Peach"
+                },
+                "notes": [
+                  {
+                    "tr": "Şeftali",
+                    "en": "Peach"
+                  },
+                  {
+                    "tr": "Hindistan Cevizi",
+                    "en": "Coconut"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Şeftali",
+                  "en": "Peach"
+                }
+              },
+              "heart": {
+                "image": "penny-kalp",
+                "lead": {
+                  "tr": "Pamuk",
+                  "en": "Cotton"
+                },
+                "notes": [
+                  {
+                    "tr": "Pamuk",
+                    "en": "Cotton"
+                  },
+                  {
+                    "tr": "Yasemin",
+                    "en": "Jasmine"
+                  },
+                  {
+                    "tr": "Beyaz Çiçekler",
+                    "en": "White Flowers"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Pamuk",
+                  "en": "Cotton"
+                }
+              },
+              "base": {
+                "image": "penny-alt",
+                "lead": {
+                  "tr": "Beyaz Misk",
+                  "en": "White Musk"
+                },
+                "notes": [
+                  {
+                    "tr": "Beyaz Misk",
+                    "en": "White Musk"
+                  },
+                  {
+                    "tr": "Amber",
+                    "en": "Amber"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Beyaz Misk",
+                  "en": "White Musk"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Şeftali",
+                "en": "Peach"
+              },
+              {
+                "tr": "Pamuk",
+                "en": "Cotton"
+              },
+              {
+                "tr": "Beyaz Misk",
+                "en": "White Musk"
+              }
+            ]
+          },
+          {
+            "id": "floramis",
+            "name": "FLORAMIS",
+            "family": {
+              "tr": "Tatlı, misk",
+              "en": "Sweet, musk"
+            },
+            "tag": {
+              "tr": "Vanilyayla başlayıp yine vanilyaya dönen, tatlı ve çiçekli bir koku.",
+              "en": "A sweet floral that begins with vanilla and returns to vanilla."
+            },
+            "layers": {
+              "top": {
+                "image": "floramis-ust",
+                "lead": {
+                  "tr": "Bulgar Gülü",
+                  "en": "Bulgarian Rose"
+                },
+                "notes": [
+                  {
+                    "tr": "Uganda Vanilyası",
+                    "en": "Ugandan Vanilla"
+                  },
+                  {
+                    "tr": "Büyük Yapraklı Çiçekler",
+                    "en": "Large-Petal Flowers"
+                  },
+                  {
+                    "tr": "Lotus",
+                    "en": "Lotus"
+                  },
+                  {
+                    "tr": "Bulgar Gülü",
+                    "en": "Bulgarian Rose"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Lotus",
+                  "en": "Lotus"
+                }
+              },
+              "heart": {
+                "image": "floramis-kalp",
+                "lead": {
+                  "tr": "Yasemin",
+                  "en": "Jasmine"
+                },
+                "notes": [
+                  {
+                    "tr": "Egzotik Çiçekler",
+                    "en": "Exotic Flowers"
+                  },
+                  {
+                    "tr": "Yasemin",
+                    "en": "Jasmine"
+                  },
+                  {
+                    "tr": "Frezya Çiçeği",
+                    "en": "Freesia"
+                  },
+                  {
+                    "tr": "Orkide",
+                    "en": "Orchid"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Orkide",
+                  "en": "Orchid"
+                }
+              },
+              "base": {
+                "image": "floramis-alt",
+                "lead": {
+                  "tr": "Vanilya",
+                  "en": "Vanilla"
+                },
+                "notes": [
+                  {
+                    "tr": "Beyaz Misk",
+                    "en": "White Musk"
+                  },
+                  {
+                    "tr": "Amber",
+                    "en": "Amber"
+                  },
+                  {
+                    "tr": "Sandal Ağacı",
+                    "en": "Sandalwood"
+                  },
+                  {
+                    "tr": "Vanilya",
+                    "en": "Vanilla"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Amber",
+                  "en": "Amber"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Bulgar Gülü",
+                "en": "Bulgarian Rose"
+              },
+              {
+                "tr": "Yasemin",
+                "en": "Jasmine"
+              },
+              {
+                "tr": "Vanilya",
+                "en": "Vanilla"
+              }
+            ]
+          },
+          {
+            "id": "magic",
+            "name": "MAGIC",
+            "family": {
+              "tr": "Tatlı, su",
+              "en": "Sweet, aquatic"
+            },
+            "tag": {
+              "tr": "Okyanus esintisinin ardından gelen sıcak vanilya ve paçuli.",
+              "en": "Warm vanilla and patchouli arriving after an ocean breeze."
+            },
+            "layers": {
+              "top": {
+                "image": "magic-ust",
+                "lead": {
+                  "tr": "Okyanus Esintisi",
+                  "en": "Ocean Breeze"
+                },
+                "notes": [
+                  {
+                    "tr": "Okyanus Esintisi",
+                    "en": "Ocean Breeze"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Okyanus Esintisi",
+                  "en": "Ocean Breeze"
+                }
+              },
+              "heart": {
+                "image": "magic-kalp",
+                "lead": {
+                  "tr": "Hindistan Cevizi",
+                  "en": "Coconut"
+                },
+                "notes": [
+                  {
+                    "tr": "Vanilya",
+                    "en": "Vanilla"
+                  },
+                  {
+                    "tr": "Hindistan Cevizi",
+                    "en": "Coconut"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Hindistan Cevizi",
+                  "en": "Coconut"
+                }
+              },
+              "base": {
+                "image": "magic-alt",
+                "lead": {
+                  "tr": "Paçuli",
+                  "en": "Patchouli"
+                },
+                "notes": [
+                  {
+                    "tr": "Paçuli",
+                    "en": "Patchouli"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Paçuli",
+                  "en": "Patchouli"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Okyanus Esintisi",
+                "en": "Ocean Breeze"
+              },
+              {
+                "tr": "Hindistan Cevizi",
+                "en": "Coconut"
+              },
+              {
+                "tr": "Paçuli",
+                "en": "Patchouli"
+              }
+            ]
+          },
+          {
+            "id": "angel",
+            "name": "ANGEL",
+            "family": {
+              "tr": "Odunsu",
+              "en": "Woody"
+            },
+            "tag": {
+              "tr": "Gül ve kuru ot, narenciyeden odunsu bir zemine iniyor.",
+              "en": "Rose and dry grass, descending from citrus to a woody base."
+            },
+            "layers": {
+              "top": {
+                "image": "angel-ust",
+                "lead": {
+                  "tr": "Narenciye",
+                  "en": "Citrus"
+                },
+                "notes": [
+                  {
+                    "tr": "Narenciye",
+                    "en": "Citrus"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Narenciye",
+                  "en": "Citrus"
+                }
+              },
+              "heart": {
+                "image": "angel-kalp",
+                "lead": {
+                  "tr": "Gül",
+                  "en": "Rose"
+                },
+                "notes": [
+                  {
+                    "tr": "Gül",
+                    "en": "Rose"
+                  },
+                  {
+                    "tr": "Müge",
+                    "en": "Lily of the Valley"
+                  },
+                  {
+                    "tr": "Çam Yaprağı",
+                    "en": "Pine Leaf"
+                  },
+                  {
+                    "tr": "Kuru Ot",
+                    "en": "Dry Grass"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Kuru Ot",
+                  "en": "Dry Grass"
+                }
+              },
+              "base": {
+                "image": "angel-alt",
+                "lead": {
+                  "tr": "Odunsu Notalar",
+                  "en": "Woody Notes"
+                },
+                "notes": [
+                  {
+                    "tr": "Odunsu Notalar",
+                    "en": "Woody"
+                  },
+                  {
+                    "tr": "Paçuli",
+                    "en": "Patchouli"
+                  },
+                  {
+                    "tr": "Vanilya",
+                    "en": "Vanilla"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Odunsu Notalar",
+                  "en": "Woody"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Narenciye",
+                "en": "Citrus"
+              },
+              {
+                "tr": "Gül",
+                "en": "Rose"
+              },
+              {
+                "tr": "Odunsu Notalar",
+                "en": "Woody"
+              }
+            ]
+          },
+          {
+            "id": "foxy",
+            "name": "FOXY",
+            "family": {
+              "tr": "Aromatik",
+              "en": "Aromatic"
+            },
+            "tag": {
+              "tr": "Nane, biberiye ve fesleğenle bir bahçe kadar yeşil ve canlı.",
+              "en": "As green and lively as a garden, with mint, rosemary, and basil."
+            },
+            "layers": {
+              "top": {
+                "image": "foxy-ust",
+                "lead": {
+                  "tr": "Çam",
+                  "en": "Pine"
+                },
+                "notes": [
+                  {
+                    "tr": "Narenciye",
+                    "en": "Citrus"
+                  },
+                  {
+                    "tr": "Çam",
+                    "en": "Pine"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Çam",
+                  "en": "Pine"
+                }
+              },
+              "heart": {
+                "image": "foxy-kalp",
+                "lead": {
+                  "tr": "Nane",
+                  "en": "Mint"
+                },
+                "notes": [
+                  {
+                    "tr": "Nane",
+                    "en": "Mint"
+                  },
+                  {
+                    "tr": "Biberiye",
+                    "en": "Rosemary"
+                  },
+                  {
+                    "tr": "Fesleğen",
+                    "en": "Basil"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Fesleğen",
+                  "en": "Basil"
+                }
+              },
+              "base": {
+                "image": "foxy-alt",
+                "lead": {
+                  "tr": "Amber",
+                  "en": "Amber"
+                },
+                "notes": [
+                  {
+                    "tr": "Amber",
+                    "en": "Amber"
+                  },
+                  {
+                    "tr": "Odunsu Notalar",
+                    "en": "Woody"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Odunsu Notalar",
+                  "en": "Woody"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Çam",
+                "en": "Pine"
+              },
+              {
+                "tr": "Nane",
+                "en": "Mint"
+              },
+              {
+                "tr": "Amber",
+                "en": "Amber"
+              }
+            ]
+          },
+          {
+            "id": "pink-of-fashion",
+            "name": "PINK OF FASHION",
+            "family": {
+              "tr": "Meyveli",
+              "en": "Fruity"
+            },
+            "tag": {
+              "tr": "Çilek, elma ve şeftalinin menekşeyle buluştuğu neşeli bir koku.",
+              "en": "A joyful scent where strawberry, apple, and peach meet violet."
+            },
+            "layers": {
+              "top": {
+                "image": "pink-of-fashion-ust",
+                "lead": {
+                  "tr": "Çilek",
+                  "en": "Strawberry"
+                },
+                "notes": [
+                  {
+                    "tr": "Çilek",
+                    "en": "Strawberry"
+                  },
+                  {
+                    "tr": "Elma",
+                    "en": "Apple"
+                  },
+                  {
+                    "tr": "Şeftali",
+                    "en": "Peach"
+                  },
+                  {
+                    "tr": "Yeşil Meyveler",
+                    "en": "Green Fruits"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Çilek",
+                  "en": "Strawberry"
+                }
+              },
+              "heart": {
+                "image": "pink-of-fashion-kalp",
+                "lead": {
+                  "tr": "Yasemin",
+                  "en": "Jasmine"
+                },
+                "notes": [
+                  {
+                    "tr": "Menekşe",
+                    "en": "Violet"
+                  },
+                  {
+                    "tr": "Yasemin",
+                    "en": "Jasmine"
+                  },
+                  {
+                    "tr": "Müge",
+                    "en": "Lily of the Valley"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Menekşe",
+                  "en": "Violet"
+                }
+              },
+              "base": {
+                "image": "pink-of-fashion-alt",
+                "lead": {
+                  "tr": "Ağaç",
+                  "en": "Wood"
+                },
+                "notes": [
+                  {
+                    "tr": "Ağaç",
+                    "en": "Wood"
+                  },
+                  {
+                    "tr": "Misk",
+                    "en": "Musk"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Ağaç",
+                  "en": "Wood"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Çilek",
+                "en": "Strawberry"
+              },
+              {
+                "tr": "Yasemin",
+                "en": "Jasmine"
+              },
+              {
+                "tr": "Ağaç",
+                "en": "Wood"
+              }
+            ]
+          },
+          {
+            "id": "lotus-season",
+            "name": "LOTUS SEASON",
+            "family": {
+              "tr": "Çiçeksi",
+              "en": "Floral"
+            },
+            "tag": {
+              "tr": "Taze yapraklar ve meyveler, beyaz çiçeklerin arasına karışıyor.",
+              "en": "Fresh leaves and fruit mingling with white flowers."
+            },
+            "layers": {
+              "top": {
+                "image": "lotus-season-ust",
+                "lead": {
+                  "tr": "Elma",
+                  "en": "Apple"
+                },
+                "notes": [
+                  {
+                    "tr": "Limon",
+                    "en": "Lemon"
+                  },
+                  {
+                    "tr": "Şeftali",
+                    "en": "Peach"
+                  },
+                  {
+                    "tr": "Elma",
+                    "en": "Apple"
+                  },
+                  {
+                    "tr": "Yeşil Yapraklar",
+                    "en": "Green Leaves"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Elma",
+                  "en": "Apple"
+                }
+              },
+              "heart": {
+                "image": "lotus-season-kalp",
+                "lead": {
+                  "tr": "Beyaz Çiçekler",
+                  "en": "White Flowers"
+                },
+                "notes": [
+                  {
+                    "tr": "Beyaz Çiçekler",
+                    "en": "White Flowers"
+                  },
+                  {
+                    "tr": "Müge",
+                    "en": "Lily of the Valley"
+                  },
+                  {
+                    "tr": "Yasemin",
+                    "en": "Jasmine"
+                  },
+                  {
+                    "tr": "Menekşe",
+                    "en": "Violet"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Beyaz Çiçekler",
+                  "en": "White Flowers"
+                }
+              },
+              "base": {
+                "image": "lotus-season-alt",
+                "lead": {
+                  "tr": "Sandal Ağacı",
+                  "en": "Sandalwood"
+                },
+                "notes": [
+                  {
+                    "tr": "Misk",
+                    "en": "Musk"
+                  },
+                  {
+                    "tr": "Balsamik",
+                    "en": "Balsamic"
+                  },
+                  {
+                    "tr": "Sandal Ağacı",
+                    "en": "Sandalwood"
+                  },
+                  {
+                    "tr": "Odunsu Notalar",
+                    "en": "Woody"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Sandal Ağacı",
+                  "en": "Sandalwood"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Elma",
+                "en": "Apple"
+              },
+              {
+                "tr": "Beyaz Çiçekler",
+                "en": "White Flowers"
+              },
+              {
+                "tr": "Sandal Ağacı",
+                "en": "Sandalwood"
+              }
+            ]
+          },
+          {
+            "id": "ocean-breeze",
+            "name": "OCEAN BREEZE",
+            "family": {
+              "tr": "Misk",
+              "en": "Musk"
+            },
+            "tag": {
+              "tr": "Deniz esintisine karışan şeftali, elma ve temiz misk.",
+              "en": "Peach, apple, and clean musk mixed into a sea breeze."
+            },
+            "layers": {
+              "top": {
+                "image": "ocean-breeze-ust",
+                "lead": {
+                  "tr": "Deniz Esintisi",
+                  "en": "Sea Breeze"
+                },
+                "notes": [
+                  {
+                    "tr": "Deniz Esintisi",
+                    "en": "Sea Breeze"
+                  },
+                  {
+                    "tr": "Yeşil Yapraklar",
+                    "en": "Green Leaves"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Deniz Esintisi",
+                  "en": "Sea Breeze"
+                }
+              },
+              "heart": {
+                "image": "ocean-breeze-kalp",
+                "lead": {
+                  "tr": "Şeftali",
+                  "en": "Peach"
+                },
+                "notes": [
+                  {
+                    "tr": "Şeftali",
+                    "en": "Peach"
+                  },
+                  {
+                    "tr": "Elma",
+                    "en": "Apple"
+                  },
+                  {
+                    "tr": "Müge",
+                    "en": "Lily of the Valley"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Müge",
+                  "en": "Lily of the Valley"
+                }
+              },
+              "base": {
+                "image": "ocean-breeze-alt",
+                "lead": {
+                  "tr": "Misk",
+                  "en": "Musk"
+                },
+                "notes": [
+                  {
+                    "tr": "Misk",
+                    "en": "Musk"
+                  },
+                  {
+                    "tr": "Ağaç",
+                    "en": "Wood"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Misk",
+                  "en": "Musk"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Deniz Esintisi",
+                "en": "Sea Breeze"
+              },
+              {
+                "tr": "Şeftali",
+                "en": "Peach"
+              },
+              {
+                "tr": "Misk",
+                "en": "Musk"
+              }
+            ]
+          },
+          {
+            "id": "siesta-time",
+            "name": "SIESTA TIME",
+            "family": {
+              "tr": "Narenciye",
+              "en": "Citrus"
+            },
+            "tag": {
+              "tr": "Bergamotlu bir çay saati kadar sakin, vanilya kadar yumuşak.",
+              "en": "As calm as a bergamot tea hour, as soft as vanilla."
+            },
+            "layers": {
+              "top": {
+                "image": "siesta-time-ust",
+                "lead": {
+                  "tr": "Portakal",
+                  "en": "Orange"
+                },
+                "notes": [
+                  {
+                    "tr": "Portakal",
+                    "en": "Orange"
+                  },
+                  {
+                    "tr": "Limon",
+                    "en": "Lemon"
+                  },
+                  {
+                    "tr": "Bergamot",
+                    "en": "Bergamot"
+                  },
+                  {
+                    "tr": "Seylan ve Yeşil Çayları",
+                    "en": "Ceylon and Green Teas"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Seylan ve Yeşil Çayları",
+                  "en": "Ceylon and Green Teas"
+                }
+              },
+              "heart": {
+                "image": "siesta-time-kalp",
+                "lead": {
+                  "tr": "Gül",
+                  "en": "Rose"
+                },
+                "notes": [
+                  {
+                    "tr": "Gül",
+                    "en": "Rose"
+                  },
+                  {
+                    "tr": "Menekşe",
+                    "en": "Violet"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Gül",
+                  "en": "Rose"
+                }
+              },
+              "base": {
+                "image": "siesta-time-alt",
+                "lead": {
+                  "tr": "Vanilya",
+                  "en": "Vanilla"
+                },
+                "notes": [
+                  {
+                    "tr": "Misk",
+                    "en": "Musk"
+                  },
+                  {
+                    "tr": "Vanilya",
+                    "en": "Vanilla"
+                  },
+                  {
+                    "tr": "Hurma",
+                    "en": "Date"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Hurma",
+                  "en": "Date"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Portakal",
+                "en": "Orange"
+              },
+              {
+                "tr": "Gül",
+                "en": "Rose"
+              },
+              {
+                "tr": "Vanilya",
+                "en": "Vanilla"
+              }
+            ]
+          },
+          {
+            "id": "cool-reed",
+            "name": "COOL REED",
+            "family": {
+              "tr": "Misk",
+              "en": "Musk"
+            },
+            "tag": {
+              "tr": "Ananasın canlılığı, leylak ve deniz notalarıyla serinliyor.",
+              "en": "The liveliness of pineapple, cooled by lilac and marine notes."
+            },
+            "layers": {
+              "top": {
+                "image": "cool-reed-ust",
+                "lead": {
+                  "tr": "Ananas",
+                  "en": "Pineapple"
+                },
+                "notes": [
+                  {
+                    "tr": "Kasnı",
+                    "en": "Galbanum"
+                  },
+                  {
+                    "tr": "Ananas",
+                    "en": "Pineapple"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Ananas",
+                  "en": "Pineapple"
+                }
+              },
+              "heart": {
+                "image": "cool-reed-kalp",
+                "lead": {
+                  "tr": "Deniz",
+                  "en": "Sea"
+                },
+                "notes": [
+                  {
+                    "tr": "Müge",
+                    "en": "Lily of the Valley"
+                  },
+                  {
+                    "tr": "Leylak",
+                    "en": "Lilac"
+                  },
+                  {
+                    "tr": "Menekşe",
+                    "en": "Violet"
+                  },
+                  {
+                    "tr": "Deniz",
+                    "en": "Sea"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Deniz",
+                  "en": "Sea"
+                }
+              },
+              "base": {
+                "image": "cool-reed-alt",
+                "lead": {
+                  "tr": "Amber",
+                  "en": "Amber"
+                },
+                "notes": [
+                  {
+                    "tr": "Amber",
+                    "en": "Amber"
+                  },
+                  {
+                    "tr": "Balsamik",
+                    "en": "Balsamic"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Amber",
+                  "en": "Amber"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Ananas",
+                "en": "Pineapple"
+              },
+              {
+                "tr": "Deniz",
+                "en": "Sea"
+              },
+              {
+                "tr": "Amber",
+                "en": "Amber"
+              }
+            ]
+          },
+          {
+            "id": "odoriferous",
+            "name": "ODORIFEROUS",
+            "family": {
+              "tr": "Oryantal, odunsu",
+              "en": "Oriental, woody"
+            },
+            "tag": {
+              "tr": "Lavantayla açılan, kahve ve vanilyayla derinleşen sıcak bir koku.",
+              "en": "A warm scent that opens with lavender and deepens with coffee and vanilla."
+            },
+            "layers": {
+              "top": {
+                "image": "odoriferous-ust",
+                "lead": {
+                  "tr": "Lavanta",
+                  "en": "Lavender"
+                },
+                "notes": [
+                  {
+                    "tr": "Lavanta",
+                    "en": "Lavender"
+                  },
+                  {
+                    "tr": "Yeşil Yapraklar",
+                    "en": "Green Leaves"
+                  },
+                  {
+                    "tr": "Bergamot",
+                    "en": "Bergamot"
+                  },
+                  {
+                    "tr": "Pelin Otu",
+                    "en": "Wormwood"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Lavanta",
+                  "en": "Lavender"
+                }
+              },
+              "heart": {
+                "image": "odoriferous-kalp",
+                "lead": {
+                  "tr": "Orris",
+                  "en": "Orris"
+                },
+                "notes": [
+                  {
+                    "tr": "Yasemin",
+                    "en": "Jasmine"
+                  },
+                  {
+                    "tr": "Zambak",
+                    "en": "Lily"
+                  },
+                  {
+                    "tr": "Orris",
+                    "en": "Orris"
+                  },
+                  {
+                    "tr": "Süt",
+                    "en": "Milk"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Zambak",
+                  "en": "Lily"
+                }
+              },
+              "base": {
+                "image": "odoriferous-alt",
+                "lead": {
+                  "tr": "Kahve",
+                  "en": "Coffee"
+                },
+                "notes": [
+                  {
+                    "tr": "Vanilya",
+                    "en": "Vanilla"
+                  },
+                  {
+                    "tr": "Kahve",
+                    "en": "Coffee"
+                  },
+                  {
+                    "tr": "Amber",
+                    "en": "Amber"
+                  },
+                  {
+                    "tr": "Sandal Ağacı",
+                    "en": "Sandalwood"
+                  }
+                ],
+                "imageNote": {
+                  "tr": "Kahve",
+                  "en": "Coffee"
+                }
+              }
+            },
+            "listNotes": [
+              {
+                "tr": "Lavanta",
+                "en": "Lavender"
+              },
+              {
+                "tr": "Orris",
+                "en": "Orris"
+              },
+              {
+                "tr": "Kahve",
+                "en": "Coffee"
               }
             ]
           }

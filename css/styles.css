@@ -2582,7 +2582,7 @@ html, body { min-height: 100%; }
   cursor: pointer;
 }
 .pyramid-band-premium { width: 44%; }
-.pyramid-band-vip { width: 100%; }
+.pyramid-band-vip { width: 72%; }
 .pyramid-band-regular { width: 100%; }
 .pyramid-note-band { height: 124px; }
 .pyramid-note-top { width: 44%; }
@@ -4436,7 +4436,8 @@ html, body { min-height: 100%; }
     text-align: right;
   }
   .pyramid-bands .pyramid-band-premium,
-  .pyramid-bands .pyramid-band-vip {
+  .pyramid-bands .pyramid-band-vip,
+  .pyramid-bands .pyramid-band-regular {
     width: 100%;
   }
 }
@@ -4683,6 +4684,7 @@ html, body { min-height: 100%; }
   .pyramid-band,
   .pyramid-band-premium,
   .pyramid-band-vip,
+  .pyramid-band-regular,
   .pyramid-note-band,
   .pyramid-note-top,
   .pyramid-note-heart,
