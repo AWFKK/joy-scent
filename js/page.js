@@ -639,7 +639,7 @@ function renderStory() {
         <h1>${t(data.hero.title)}</h1>
       </div>
       <figure class="founder-portrait">
-        <img src="${assetUrl(data.portrait)}" width="1000" height="1250" alt="${data.hero.name}, ${t(data.hero.role)}" />
+        <img src="${assetUrl(data.portrait)}" width="1135" height="1409" alt="${data.hero.name}, ${t(data.hero.role)}" />
         <figcaption><strong>${data.hero.name}</strong><span>${t(data.hero.role)}</span></figcaption>
       </figure>
       <p class="founder-lead">${t(data.intro)}</p>
