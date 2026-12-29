@@ -357,6 +357,16 @@ function startScentBanner() {
   }
   if (!video) return;
   document.body.classList.add("is-banner-video");
+  const source = video.querySelector("source");
+  if (source && state.site && state.site.hero) {
+    const desktopVideo = state.site.hero.video || "assets/video/index-loop.mp4";
+    const mobileVideo = state.site.hero.videoMobile || "assets/video/index-loop-mobile.mp4";
+    const next = assetUrl(window.matchMedia("(max-width: 980px)").matches ? mobileVideo : desktopVideo);
+    if ((source.getAttribute("src") || "") !== next) {
+      source.setAttribute("src", next);
+      video.load();
+    }
+  }
   playScentVideo(video);
   startBannerDistort(video);
 }

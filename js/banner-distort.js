@@ -18,7 +18,8 @@ const bannerDistort = {
 };
 
 function bannerDistortAllowed() {
-  return !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  return !window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    && window.matchMedia("(hover: hover) and (pointer: fine) and (min-width: 981px)").matches;
 }
 
 function compileBannerShader(gl, type, source) {
@@ -365,4 +366,7 @@ function stopBannerDistort() {
 document.addEventListener("visibilitychange", () => {
   if (!bannerDistort.running || document.hidden || bannerDistort.frame) return;
   drawBannerDistort();
+});
+window.addEventListener("resize", () => {
+  if (bannerDistort.running && !bannerDistortAllowed()) stopBannerDistort();
 });

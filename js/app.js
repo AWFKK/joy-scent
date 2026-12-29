@@ -124,7 +124,9 @@ function renderHero() {
   const video = document.getElementById("banner-video");
   if (video) {
     const source = video.querySelector("source");
-    const videoSrc = assetUrl(state.site.hero.video || "assets/video/index-loop.mp4");
+    const desktopVideo = state.site.hero.video || "assets/video/index-loop.mp4";
+    const mobileVideo = state.site.hero.videoMobile || "assets/video/index-loop-mobile.mp4";
+    const videoSrc = assetUrl(window.matchMedia("(max-width: 980px)").matches ? mobileVideo : desktopVideo);
     const posterSrc = assetUrl(state.site.hero.poster || "assets/video/index-loop-poster.jpg");
     const currentSrc = (source && source.getAttribute("src")) || video.getAttribute("src") || "";
     if (source && !sameAsset(currentSrc, videoSrc)) {

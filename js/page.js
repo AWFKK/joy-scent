@@ -7,11 +7,7 @@ const state = {
   scentId: null,
   openScent: null,
   openSector: null,
-  pyramidBg: {
-    premium: { a: "", b: "", front: "" },
-    vip: { a: "", b: "", front: "" },
-    regular: { a: "", b: "", front: "" },
-  },
+  pyramidBg: {},
 };
 
 function t(value) {
@@ -172,8 +168,13 @@ function jumpPyramidLayer(index) {
   window.scrollTo({ top, behavior: pyramidCalm() ? "auto" : "smooth" });
 }
 
+function pyramidBgState(seriesId) {
+  if (!state.pyramidBg[seriesId]) state.pyramidBg[seriesId] = { a: "", b: "", front: "" };
+  return state.pyramidBg[seriesId];
+}
+
 function showPyramidHover(seriesId, src) {
-  const group = state.pyramidBg[seriesId];
+  const group = pyramidBgState(seriesId);
   if (group.front && group[group.front] === src) return;
   const front = group.front === "a" ? "b" : "a";
   state.pyramidBg[seriesId] = { ...group, [front]: src, front };
@@ -210,12 +211,12 @@ function renderPyramidList() {
       <img src="${assetUrl(data.images[series.id].band)}" alt="" decoding="async" style="filter:${pyramidFilter()}">
       <span class="pyramid-band-veil" aria-hidden="true"></span>
       <span class="pyramid-band-name">${pyramidLabel(series.name, "en-US")}</span>
-      <span class="pyramid-band-count">${pyramidCopy("count")}</span>
+      <span class="pyramid-band-count">${series.scents.length} ${pyramidCopy("count")}</span>
     </button>
   `).join("");
 
   const sections = data.series.map((series) => {
-    const bg = state.pyramidBg[series.id];
+    const bg = pyramidBgState(series.id);
     const names = series.scents.map((scent) => `
       <li>
         <button type="button" class="pyramid-name" data-slug="${scent.id}" data-series="${series.id}" data-hover-src="${pyramidNoteImage(scent.layers.top.image)}">
