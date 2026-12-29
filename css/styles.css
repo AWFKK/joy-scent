@@ -4988,7 +4988,25 @@ html, body { min-height: 100%; }
 
 /* Phone-only homepage logo scale and controlled scent-detail image size. */
 @media (max-width: 767px) {
-  .index-page .brand img { height: 54px; }
+  .brand img,
+  .index-page .brand img,
+  .scent-page .brand img,
+  .inner-page .brand img,
+  .method-page .brand img,
+  .founder-page .brand img,
+  .pyramids-page .brand img,
+  .sectors-page .brand img,
+  .finder-page .brand img {
+    height: 54px;
+  }
+  .inner-page .site-header,
+  .method-page .site-header,
+  .founder-page .site-header,
+  .sectors-page .site-header,
+  .finder-page .site-header,
+  .pyramids-page .site-header {
+    background: #1c1b1b;
+  }
   .scent-page .story-image,
   .scent-page .layout-one .story-image,
   .scent-page .layout-two .story-image,
@@ -4997,5 +5015,28 @@ html, body { min-height: 100%; }
   .scent-page .scent-finale-section .finale-image {
     height: 46vh;
     max-height: 400px;
+  }
+  .pyramids-page .pyramid-hero .pyramid-bands {
+    width: auto;
+    max-width: none;
+    margin: 28px 0 0;
+    gap: 10px;
+  }
+  .pyramids-page .pyramid-hero .pyramid-band,
+  .pyramids-page .pyramid-hero .pyramid-band-premium,
+  .pyramids-page .pyramid-hero .pyramid-band-vip,
+  .pyramids-page .pyramid-hero .pyramid-band-regular {
+    width: 100%;
+    height: 132px;
+    min-height: 0;
+    padding: 16px 18px;
+    align-items: flex-start;
+    justify-content: flex-end;
+  }
+  .pyramids-page .pyramid-hero .pyramid-band img {
+    width: 100%;
+    max-width: 100%;
+    left: 0;
+    right: 0;
   }
 }
