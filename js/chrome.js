@@ -28,24 +28,27 @@ function renderSiteNav(site, lang, activeId) {
   const items = siteNavItems(site, lang);
   const nav = document.getElementById("nav-list");
   if (nav) {
-    nav.innerHTML = items.map((item) => `
+    nav.innerHTML = `
+      ${items.map((item) => `
       <li><a href="${item.href}" class="${item.id === activeId ? "is-active" : ""}">${item.label}</a></li>
-    `).join("");
+    `).join("")}
+      <li><button type="button" class="nav-contact" data-desktop-contact>${chromeT(site.contact.title, lang)}</button></li>
+    `;
+    const contactButton = nav.querySelector("[data-desktop-contact]");
+    if (contactButton) {
+      contactButton.addEventListener("click", () => openContactPanel(site, lang));
+    }
   }
   const mobile = document.getElementById("mobile-nav-list");
   if (mobile) {
     mobile.innerHTML = `
       ${items.map((item) => `<li><a href="${item.href}" class="${item.id === activeId ? "is-active" : ""}">${item.label}</a></li>`).join("")}
       <li><a href="${siteUrl("method.html")}" class="${activeId === "method" ? "is-active" : ""}">${chromeUi(site, lang, "aboutLabel")}</a></li>
-      <li><a href="#menu-contact" data-menu-contact>${chromeT(site.contact.title, lang)}</a></li>
+      <li><button type="button" class="menu-contact-btn" data-menu-contact>${chromeT(site.contact.title, lang)}</button></li>
     `;
     const contactLink = mobile.querySelector("[data-menu-contact]");
     if (contactLink) {
-      contactLink.addEventListener("click", (event) => {
-        event.preventDefault();
-        const panel = document.getElementById("menu-contact");
-        if (panel) panel.hidden = false;
-      });
+      contactLink.addEventListener("click", () => openContactPanel(site, lang));
     }
     renderMobileMenuMeta(site, lang);
   }
@@ -193,24 +196,90 @@ function bindSiteChrome() {
   const setOpen = (open) => {
     menu.toggleAttribute("hidden", !open);
     toggle.setAttribute("aria-expanded", String(open));
+    toggle.classList.toggle("is-open", open);
   };
   toggle.addEventListener("click", () => {
-    setOpen(menu.hasAttribute("hidden"));
+    const opening = menu.hasAttribute("hidden");
+    setOpen(opening);
+    if (!opening) closeContactPanel();
   });
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") setOpen(false);
+    if (event.key === "Escape") {
+      setOpen(false);
+      closeContactPanel();
+    }
   });
+}
+
+function contactDetailsMarkup(site, lang) {
+  const contact = site.contact;
+  if (!contact) return "";
+  const phoneHref = String(contact.phone || "").replaceAll(" ", "");
+  return `
+    <div class="contact-details">
+      <p class="contact-intro">${chromeT(contact.intro, lang)}</p>
+      <dl>
+        <div>
+          <dt>${chromeUi(site, lang, "phoneLabel")}</dt>
+          <dd><a href="tel:${phoneHref}">${contact.phone}</a></dd>
+        </div>
+        <div>
+          <dt>${chromeUi(site, lang, "emailLabel")}</dt>
+          <dd><a href="mailto:${contact.email}">${contact.email}</a></dd>
+        </div>
+        <div>
+          <dt>${chromeUi(site, lang, "addressLabel")}</dt>
+          <dd>${contact.address}</dd>
+        </div>
+      </dl>
+    </div>
+  `;
 }
 
 function renderMenuContactPanel(site, lang) {
   const panel = document.getElementById("menu-contact");
   if (!panel || !site.contact) return;
-  const contact = site.contact;
+  panel.hidden = true;
+  panel.innerHTML = contactDetailsMarkup(site, lang);
+}
+
+function ensureContactPanel() {
+  let panel = document.getElementById("site-contact");
+  if (panel) return panel;
+  panel = document.createElement("div");
+  panel.id = "site-contact";
+  panel.className = "site-contact";
   panel.hidden = true;
   panel.innerHTML = `
-    <p>${chromeT(contact.intro, lang)}</p>
-    <a href="tel:${contact.phone.replaceAll(" ", "")}">${contact.phone}</a>
-    <a href="mailto:${contact.email}">${contact.email}</a>
-    <p>${contact.address}</p>
+    <div class="site-contact-card" role="dialog" aria-modal="true" aria-labelledby="site-contact-title">
+      <button type="button" class="site-contact-close" data-contact-close></button>
+      <h2 id="site-contact-title"></h2>
+      <div class="site-contact-body"></div>
+    </div>
   `;
+  document.body.appendChild(panel);
+  panel.querySelector("[data-contact-close]").addEventListener("click", closeContactPanel);
+  return panel;
+}
+
+function openContactPanel(site, lang) {
+  const panel = ensureContactPanel();
+  panel.querySelector("#site-contact-title").textContent = chromeT(site.contact.title, lang);
+  panel.querySelector(".site-contact-body").innerHTML = contactDetailsMarkup(site, lang);
+  panel.querySelector("[data-contact-close]").textContent = chromeUi(site, lang, "close");
+  panel.hidden = false;
+  document.body.classList.add("is-contact-open");
+  [...document.body.children].forEach((node) => {
+    if (node !== panel) node.inert = true;
+  });
+  panel.querySelector("[data-contact-close]").focus();
+}
+
+function closeContactPanel() {
+  const panel = document.getElementById("site-contact");
+  if (panel) panel.hidden = true;
+  document.body.classList.remove("is-contact-open");
+  [...document.body.children].forEach((node) => {
+    node.inert = false;
+  });
 }

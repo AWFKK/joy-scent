@@ -485,10 +485,7 @@ function render() {
   document.getElementById("info-close").textContent = ui("close");
   document.getElementById("info-panel-copy").innerHTML = `
     <p>${t(site.contact.title)}</p>
-    <p>${t(site.contact.intro)}</p>
-    <p>${site.contact.phone}</p>
-    <p>${site.contact.email}</p>
-    <p>${site.contact.address}</p>
+    ${contactDetailsMarkup(site, state.lang)}
   `;
   startScentBanner();
   const notes = scent.notes || {};
