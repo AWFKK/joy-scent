@@ -1,0 +1,31 @@
+name: Send form mail
+
+on:
+  repository_dispatch:
+    types: [inquiry_form]
+  workflow_dispatch:
+    inputs:
+      payload:
+        description: JSON form payload with name, email, phone, message, kind, and lang
+        required: true
+        type: string
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out mail script
+        uses: actions/checkout@v4
+
+      - name: Send notification and auto-reply
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_TLS: ${{ secrets.SMTP_TLS }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          SMTP_FROM: ${{ secrets.SMTP_FROM }}
+          MAIL_FROM_NAME: ${{ secrets.MAIL_FROM_NAME }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          DISPATCH_PAYLOAD: ${{ github.event_name == 'workflow_dispatch' && inputs.payload || toJson(github.event.client_payload) }}
+        run: python3 .github/scripts/send-mail.py
