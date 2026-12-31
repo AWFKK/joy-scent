@@ -1,0 +1,45 @@
+name: Diagnose SMTP host
+
+on:
+  workflow_dispatch:
+
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check SMTP host secret without printing it
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_TLS: ${{ secrets.SMTP_TLS }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+        run: |
+          python3 - <<'PY'
+          import os, socket
+          host = os.environ.get("SMTP_HOST", "")
+          port = os.environ.get("SMTP_PORT", "")
+          tls = os.environ.get("SMTP_TLS", "")
+          mail_to = os.environ.get("MAIL_TO", "")
+          print("SMTP_HOST_SET", bool(host.strip()))
+          print("SMTP_HOST_LEN", len(host))
+          print("SMTP_HOST_STRIPPED_LEN", len(host.strip()))
+          print("SMTP_HOST_HAS_SPACE", host != host.strip() or " " in host)
+          print("SMTP_HOST_HAS_QUOTE", any(ch in host for ch in "\"'"))
+          print("SMTP_HOST_HAS_SCHEME", "://" in host)
+          print("SMTP_HOST_MATCHES_EXPECTED", host.strip() == "smtp.hostinger.com")
+          print("SMTP_PORT_MATCHES_465", port.strip() == "465")
+          print("SMTP_TLS_MATCHES_SSL", tls.strip().lower() == "ssl")
+          print("MAIL_TO_MATCHES_EXPECTED", mail_to.strip() == "info@joyscent.com.tr")
+          try:
+              socket.getaddrinfo(host.strip(), 465)
+              print("SMTP_HOST_RESOLVES", True)
+          except Exception as error:
+              print("SMTP_HOST_RESOLVES", False)
+              print("SMTP_HOST_RESOLVE_ERROR", type(error).__name__)
+          try:
+              socket.getaddrinfo("smtp.hostinger.com", 465)
+              print("EXPECTED_HOST_RESOLVES", True)
+          except Exception as error:
+              print("EXPECTED_HOST_RESOLVES", False)
+              print("EXPECTED_HOST_RESOLVE_ERROR", type(error).__name__)
+          PY
