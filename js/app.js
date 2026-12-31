@@ -58,7 +58,8 @@ function render() {
   renderBrand(site);
   document.getElementById("menu-toggle").setAttribute("aria-label", ui("menu"));
   document.getElementById("banner-hint").innerHTML = `<span class="banner-quote">${ui("founderQuote")}</span><span class="banner-sign">${ui("founderSign")}</span>`;
-  document.getElementById("discover-brand").textContent = ui("discoverBrand");
+  const discoverBrand = document.getElementById("discover-brand");
+  if (discoverBrand) discoverBrand.textContent = ui("discoverBrand");
   renderLang();
   renderNav();
   renderHero();

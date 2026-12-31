@@ -43,7 +43,6 @@ function renderSiteNav(site, lang, activeId) {
   if (mobile) {
     mobile.innerHTML = `
       ${items.map((item) => `<li><a href="${item.href}" class="${item.id === activeId ? "is-active" : ""}">${item.label}</a></li>`).join("")}
-      <li><a href="${siteUrl("method.html")}" class="${activeId === "method" ? "is-active" : ""}">${chromeUi(site, lang, "aboutLabel")}</a></li>
       <li><button type="button" class="menu-contact-btn" data-menu-contact>${chromeT(site.contact.title, lang)}</button></li>
     `;
     const contactLink = mobile.querySelector("[data-menu-contact]");

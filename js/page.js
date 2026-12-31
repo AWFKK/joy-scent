@@ -713,7 +713,6 @@ function renderStory() {
       <div class="founder-band-copy" data-reveal>
         <h2>${t(data.whole.title)}</h2>
         ${storyParagraphs(data.whole.body)}
-        <a class="founder-link" href="${siteUrl("method.html")}">${t(data.whole.link)}</a>
       </div>
     </section>
 

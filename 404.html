@@ -12,6 +12,10 @@
           location.replace(match[1] + "/scent.html?id=" + encodeURIComponent(match[2]));
           return;
         }
+        if (/\/method(?:\.html)?\/?$/.test(path)) {
+          location.replace((path.replace(/\/method(?:\.html)?\/?$/, "") || "") + "/");
+          return;
+        }
         var root = path.replace(/\/[^\/]*$/, "");
         location.replace((root || "") + "/");
       })();
