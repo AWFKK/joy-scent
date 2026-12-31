@@ -1,6 +1,6 @@
 const LANG_KEY = "joyscent-lang";
 const INQUIRY_KEY = "joyscent-inquiries";
-const INQUIRY_MAIL_ENDPOINT = "https://joyscent.com.tr/api/inquiry.php";
+const INQUIRY_MAIL_ENDPOINT = "https://api.github.com/repos/AWFKK/joy-scent/dispatches";
 
 const state = { site: null, lang: "tr" };
 

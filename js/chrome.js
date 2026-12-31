@@ -318,7 +318,8 @@ function inquiryRecipient(site) {
   return (site && site.contact && site.contact.email) || "info@joyscent.com.tr";
 }
 
-const LIVE_INQUIRY_MAIL_ENDPOINT = "https://joyscent.com.tr/api/inquiry.php";
+const LIVE_INQUIRY_MAIL_ENDPOINT = "https://api.github.com/repos/AWFKK/joy-scent/dispatches";
+const LIVE_INQUIRY_EVENT_TYPE = "inquiry_form";
 
 function inquiryMailEndpoint() {
   return LIVE_INQUIRY_MAIL_ENDPOINT;
@@ -327,22 +328,24 @@ function inquiryMailEndpoint() {
 async function submitInquiryMail(site, lang, values, website, endpoint) {
   const response = await fetch(endpoint || inquiryMailEndpoint(), {
     method: "POST",
-    headers: { "Content-Type": "application/json", Accept: "application/json" },
+    headers: {
+      Accept: "application/vnd.github+json",
+      "Content-Type": "application/json",
+      "X-GitHub-Api-Version": "2022-11-28",
+    },
     body: JSON.stringify({
-      ...values,
-      lang,
-      website: website || "",
+      event_type: LIVE_INQUIRY_EVENT_TYPE,
+      client_payload: {
+        ...values,
+        lang,
+        website: website || "",
+      },
     }),
   });
-  const type = response.headers.get("content-type") || "";
-  if (!response.ok || !type.includes("application/json")) {
+  if (response.status !== 204) {
     throw new Error("The inquiry could not be emailed");
   }
-  const payload = await response.json();
-  if (!payload || payload.ok !== true) {
-    throw new Error("The inquiry could not be emailed");
-  }
-  return payload;
+  return { ok: true };
 }
 
 async function submitContactForm(event, site, lang) {

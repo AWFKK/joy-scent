@@ -38,6 +38,9 @@ def load_payload() -> dict:
     payload = json.loads(raw)
     if not isinstance(payload, dict):
         raise ValueError("DISPATCH_PAYLOAD must be a JSON object")
+    nested = payload.get("client_payload")
+    if isinstance(nested, dict) and not payload.get("email"):
+        return nested
     return payload
 
 
@@ -82,7 +85,7 @@ def mail_from() -> str:
 
 
 def mail_to() -> str:
-    return os.environ.get("MAIL_TO", "").strip() or required_env("SMTP_FROM")
+    return os.environ.get("MAIL_TO", "").strip() or "info@joyscent.com.tr"
 
 
 def notification_message(values: dict) -> EmailMessage:
