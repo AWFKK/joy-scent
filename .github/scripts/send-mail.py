@@ -7,6 +7,7 @@ import json
 import os
 import re
 import smtplib
+import socket
 import sys
 from email.message import EmailMessage
 from email.utils import formataddr, parseaddr
@@ -149,14 +150,27 @@ def auto_reply_message(values: dict) -> EmailMessage:
     return message
 
 
-def send_smtp(message: EmailMessage) -> None:
+def smtp_settings() -> tuple[str, int, str]:
     host = required_env("SMTP_HOST")
     port = int(os.environ.get("SMTP_PORT", "465") or "465")
+    mode = os.environ.get("SMTP_TLS", "ssl").strip().lower() or "ssl"
+    if mode not in {"ssl", "starttls"}:
+        raise RuntimeError("SMTP_TLS must be ssl or starttls")
+    try:
+        socket.getaddrinfo(host, port)
+    except Exception as error:
+        raise RuntimeError(
+            "SMTP_HOST does not resolve; set the GitHub secret SMTP_HOST to smtp.hostinger.com"
+        ) from error
+    return host, port, mode
+
+
+def send_smtp(message: EmailMessage) -> None:
+    host, port, mode = smtp_settings()
     user = required_env("SMTP_USER")
     password = os.environ.get("SMTP_PASSWORD", "")
     if not password:
         raise RuntimeError("SMTP_PASSWORD is not set")
-    mode = os.environ.get("SMTP_TLS", "ssl").strip().lower() or "ssl"
     if mode == "ssl":
         client = smtplib.SMTP_SSL(host, port, timeout=20)
     else:

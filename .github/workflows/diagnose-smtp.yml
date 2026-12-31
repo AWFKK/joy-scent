@@ -7,7 +7,7 @@ jobs:
   diagnose:
     runs-on: ubuntu-latest
     steps:
-      - name: Check SMTP host secret without printing it
+      - name: Check SMTP settings without printing secrets
         env:
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}
@@ -17,29 +17,54 @@ jobs:
           python3 - <<'PY'
           import os, socket
           host = os.environ.get("SMTP_HOST", "")
+          stripped = host.strip()
           port = os.environ.get("SMTP_PORT", "")
           tls = os.environ.get("SMTP_TLS", "")
           mail_to = os.environ.get("MAIL_TO", "")
-          print("SMTP_HOST_SET", bool(host.strip()))
+          expected_host = "smtp.hostinger.com"
+          truncated_host = "smtp.hostinger.co"
+          print("WORKING_SMTP_HOST", expected_host)
+          print("WORKING_SMTP_PORT", "465")
+          print("WORKING_SMTP_TLS", "ssl")
+          print("WORKING_SMTP_FALLBACK_PORT", "587")
+          print("WORKING_SMTP_FALLBACK_TLS", "starttls")
+          print("SMTP_HOST_SET", bool(stripped))
           print("SMTP_HOST_LEN", len(host))
-          print("SMTP_HOST_STRIPPED_LEN", len(host.strip()))
-          print("SMTP_HOST_HAS_SPACE", host != host.strip() or " " in host)
+          print("SMTP_HOST_STRIPPED_LEN", len(stripped))
+          print("SMTP_HOST_HAS_SPACE", host != stripped or " " in host)
           print("SMTP_HOST_HAS_QUOTE", any(ch in host for ch in "\"'"))
           print("SMTP_HOST_HAS_SCHEME", "://" in host)
-          print("SMTP_HOST_MATCHES_EXPECTED", host.strip() == "smtp.hostinger.com")
+          print("SMTP_HOST_HAS_DOT", "." in stripped)
+          print("SMTP_HOST_STARTS_WITH_SMTP", stripped.lower().startswith("smtp."))
+          print("SMTP_HOST_ENDS_WITH_COM", stripped.lower().endswith(".com"))
+          print("SMTP_HOST_MATCHES_EXPECTED", stripped == expected_host)
+          print("SMTP_HOST_MATCHES_TRUNCATED_HOSTINGER", stripped == truncated_host)
           print("SMTP_PORT_MATCHES_465", port.strip() == "465")
           print("SMTP_TLS_MATCHES_SSL", tls.strip().lower() == "ssl")
           print("MAIL_TO_MATCHES_EXPECTED", mail_to.strip() == "info@joyscent.com.tr")
           try:
-              socket.getaddrinfo(host.strip(), 465)
+              socket.getaddrinfo(stripped, 465)
               print("SMTP_HOST_RESOLVES", True)
           except Exception as error:
               print("SMTP_HOST_RESOLVES", False)
               print("SMTP_HOST_RESOLVE_ERROR", type(error).__name__)
           try:
-              socket.getaddrinfo("smtp.hostinger.com", 465)
+              socket.getaddrinfo(expected_host, 465)
               print("EXPECTED_HOST_RESOLVES", True)
           except Exception as error:
               print("EXPECTED_HOST_RESOLVES", False)
               print("EXPECTED_HOST_RESOLVE_ERROR", type(error).__name__)
+          try:
+              socket.getaddrinfo(truncated_host, 465)
+              print("TRUNCATED_HOST_RESOLVES", True)
+          except Exception as error:
+              print("TRUNCATED_HOST_RESOLVES", False)
+              print("TRUNCATED_HOST_RESOLVE_ERROR", type(error).__name__)
+          try:
+              sock = socket.create_connection((expected_host, 465), timeout=10)
+              sock.close()
+              print("EXPECTED_HOST_PORT_465_OPEN", True)
+          except Exception as error:
+              print("EXPECTED_HOST_PORT_465_OPEN", False)
+              print("EXPECTED_HOST_PORT_465_ERROR", type(error).__name__)
           PY
