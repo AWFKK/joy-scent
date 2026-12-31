@@ -236,6 +236,160 @@ function contactDetailsMarkup(site, lang) {
   `;
 }
 
+function contactFormCopy(lang) {
+  return lang === "en"
+    ? {
+        required: "Please fill in your name, email, phone, and question.",
+        email: "Enter a valid email address.",
+        phone: "Enter a valid phone number.",
+        sending: "Sending your inquiry…",
+        thanks: "We received your query. We'll get back to you soon.",
+        failed: "Your inquiry could not be sent. Please try again.",
+        company: "Company name",
+        emailLabel: "Email",
+        phoneLabel: "Phone",
+        submit: "Send inquiry",
+      }
+    : {
+        required: "Lütfen adınızı, e-postanızı, telefonunuzu ve sorunuzu yazın.",
+        email: "Geçerli bir e-posta adresi girin.",
+        phone: "Geçerli bir telefon numarası girin.",
+        sending: "Görüşme talebiniz gönderiliyor…",
+        thanks: "Talebiniz alındı. En kısa sürede size dönüş yapacağız.",
+        failed: "Talebiniz gönderilemedi. Lütfen tekrar deneyin.",
+        company: "Firma adı",
+        emailLabel: "E-posta",
+        phoneLabel: "Telefon",
+        submit: "Görüşme iste",
+      };
+}
+
+function contactFieldLabel(site, lang, key, fallback) {
+  const fields = site.contact && site.contact.fields;
+  if (fields && fields[key]) return chromeT(fields[key], lang);
+  return fallback;
+}
+
+function contactFormMarkup(site, lang) {
+  const text = contactFormCopy(lang);
+  return `
+    <form class="contact-form site-contact-form" id="site-contact-form" novalidate>
+      <label>${contactFieldLabel(site, lang, "name", lang === "en" ? "Full name" : "Ad soyad")}<input name="name" autocomplete="name" required /></label>
+      <label>${text.company}<input name="company" autocomplete="organization" /></label>
+      <label>${contactFieldLabel(site, lang, "email", text.emailLabel)}<input name="email" type="email" autocomplete="email" required /></label>
+      <label>${contactFieldLabel(site, lang, "phone", text.phoneLabel)}<input name="phone" type="tel" autocomplete="tel" required /></label>
+      <label class="full">${contactFieldLabel(site, lang, "message", lang === "en" ? "Your question" : "Sorunuz")}<textarea name="message" rows="4" required></textarea></label>
+      <label class="hp-field" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off" /></label>
+      <button type="submit">${text.submit}</button>
+    </form>
+    <p class="form-note" id="site-contact-note" role="status"></p>
+  `;
+}
+
+function isContactEmail(value) {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+}
+
+function isContactPhone(value) {
+  const digits = value.replace(/\D/g, "");
+  return digits.length >= 7 && digits.length <= 15;
+}
+
+function setContactFormNote(message, isError) {
+  const note = document.getElementById("site-contact-note");
+  if (!note) return;
+  note.textContent = message;
+  note.classList.toggle("is-error", Boolean(isError));
+}
+
+function saveContactInquiryLocally(inquiry) {
+  let inquiries = [];
+  try {
+    const stored = JSON.parse(localStorage.getItem("joyscent-inquiries") || "[]");
+    if (Array.isArray(stored)) inquiries = stored;
+  } catch (error) {
+    inquiries = [];
+  }
+  inquiries.unshift(inquiry);
+  localStorage.setItem("joyscent-inquiries", JSON.stringify(inquiries));
+}
+
+function inquiryRecipient(site) {
+  return (site && site.contact && site.contact.email) || "info@joyscent.com.tr";
+}
+
+const LIVE_INQUIRY_MAIL_ENDPOINT = "https://joyscent.com.tr/api/inquiry.php";
+
+function inquiryMailEndpoint() {
+  return LIVE_INQUIRY_MAIL_ENDPOINT;
+}
+
+async function submitInquiryMail(site, lang, values, website, endpoint) {
+  const response = await fetch(endpoint || inquiryMailEndpoint(), {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Accept: "application/json" },
+    body: JSON.stringify({
+      ...values,
+      lang,
+      website: website || "",
+    }),
+  });
+  const type = response.headers.get("content-type") || "";
+  if (!response.ok || !type.includes("application/json")) {
+    throw new Error("The inquiry could not be emailed");
+  }
+  const payload = await response.json();
+  if (!payload || payload.ok !== true) {
+    throw new Error("The inquiry could not be emailed");
+  }
+  return payload;
+}
+
+async function submitContactForm(event, site, lang) {
+  event.preventDefault();
+  const form = event.target;
+  const text = contactFormCopy(lang);
+  const values = {
+    name: form.name.value.trim(),
+    company: form.company.value.trim(),
+    email: form.email.value.trim(),
+    phone: form.phone.value.trim(),
+    message: form.message.value.trim(),
+    kind: "contact",
+  };
+  if (!values.name || !values.email || !values.phone || !values.message) {
+    setContactFormNote(text.required, true);
+    return;
+  }
+  if (!isContactEmail(values.email)) {
+    setContactFormNote(text.email, true);
+    return;
+  }
+  if (!isContactPhone(values.phone)) {
+    setContactFormNote(text.phone, true);
+    return;
+  }
+
+  if (form.website && form.website.value.trim()) {
+    form.reset();
+    setContactFormNote(text.thanks, false);
+    return;
+  }
+
+  const submit = form.querySelector("button[type=submit]");
+  if (submit) submit.disabled = true;
+  setContactFormNote(text.sending, false);
+  try {
+    await submitInquiryMail(site, lang, values, form.website ? form.website.value : "");
+    form.reset();
+    setContactFormNote(text.thanks, false);
+  } catch (error) {
+    setContactFormNote(text.failed, true);
+  } finally {
+    if (submit) submit.disabled = false;
+  }
+}
+
 function renderMenuContactPanel(site, lang) {
   const panel = document.getElementById("menu-contact");
   if (!panel || !site.contact) return;
@@ -265,12 +419,14 @@ function ensureContactPanel() {
 function openContactPanel(site, lang) {
   const panel = ensureContactPanel();
   panel.querySelector("#site-contact-title").textContent = chromeT(site.contact.title, lang);
-  panel.querySelector(".site-contact-body").innerHTML = contactDetailsMarkup(site, lang);
+  panel.querySelector(".site-contact-body").innerHTML = `${contactDetailsMarkup(site, lang)}${contactFormMarkup(site, lang)}`;
+  const form = panel.querySelector("#site-contact-form");
+  if (form) form.addEventListener("submit", (event) => submitContactForm(event, site, lang));
   panel.querySelector("[data-contact-close]").textContent = chromeUi(site, lang, "close");
   panel.hidden = false;
   document.body.classList.add("is-contact-open");
   [...document.body.children].forEach((node) => {
-    if (node !== panel) node.inert = true;
+    if (node !== panel && !node.classList.contains("cursor-container")) node.inert = true;
   });
   panel.querySelector("[data-contact-close]").focus();
 }

@@ -1,5 +1,6 @@
 const LANG_KEY = "joyscent-lang";
 const INQUIRY_KEY = "joyscent-inquiries";
+const INQUIRY_MAIL_ENDPOINT = "https://joyscent.com.tr/api/inquiry.php";
 
 const state = { site: null, lang: "tr" };
 
@@ -28,7 +29,8 @@ function copy() {
         email: "Enter a valid email address.",
         phone: "Enter a valid phone number.",
         sending: "Sending your inquiry…",
-        thanks: "Your inquiry was received. Our team will contact you.",
+        thanks: "We received your query. We'll get back to you soon.",
+        failed: "Your inquiry could not be sent. Please try again.",
         company: "Company name",
         emailLabel: "Email",
         phoneLabel: "Phone",
@@ -41,7 +43,8 @@ function copy() {
         email: "Geçerli bir e-posta adresi girin.",
         phone: "Geçerli bir telefon numarası girin.",
         sending: "Görüşme talebiniz gönderiliyor…",
-        thanks: "Görüşme talebiniz alındı. Ekibimiz sizinle iletişime geçecek.",
+        thanks: "Talebiniz alındı. En kısa sürede size dönüş yapacağız.",
+        failed: "Talebiniz gönderilemedi. Lütfen tekrar deneyin.",
         company: "Firma adı",
         emailLabel: "E-posta",
         phoneLabel: "Telefon",
@@ -120,6 +123,7 @@ function renderForm() {
     <label>${fieldLabel("email", text.emailLabel)}<input name="email" type="email" autocomplete="email" required /></label>
     <label>${fieldLabel("phone", text.phoneLabel)}<input name="phone" type="tel" autocomplete="tel" required /></label>
     <label class="full">${fieldLabel("message", state.lang === "en" ? "Your question" : "Sorunuz")}<textarea name="message" rows="4" required></textarea></label>
+    <label class="hp-field" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off" /></label>
     <button type="submit">${text.submit}</button>
   `;
   form.onsubmit = submitInquiry;
@@ -156,34 +160,25 @@ async function submitInquiry(event) {
     return;
   }
 
-  const text = copy();
-  setNote(text.sending, false);
-
-  try {
-    const response = await fetch(siteUrl("api/inquiries"), {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(values),
-    });
-    const type = response.headers.get("content-type") || "";
-    if (response.ok && type.includes("application/json")) {
-      const inquiry = await response.json();
-      form.reset();
-      setNote(text.thanks, false);
-      return;
-    }
-  } catch (fetchError) {
-    // Static hosts have no inquiry API, so the request is kept in the browser.
+  if (form.website && form.website.value.trim()) {
+    form.reset();
+    setNote(copy().thanks, false);
+    return;
   }
 
-  const localInquiry = saveInquiryLocally({
-    id: `i-local-${Date.now().toString(36)}`,
-    createdAt: new Date().toISOString(),
-    status: "new",
-    ...values,
-  });
-  form.reset();
-  setNote(text.thanks, false);
+  const text = copy();
+  const submit = form.querySelector("button[type=submit]");
+  if (submit) submit.disabled = true;
+  setNote(text.sending, false);
+  try {
+    await submitInquiryMail(state.site, state.lang, values, form.website ? form.website.value : "", INQUIRY_MAIL_ENDPOINT);
+    form.reset();
+    setNote(text.thanks, false);
+  } catch (error) {
+    setNote(text.failed, true);
+  } finally {
+    if (submit) submit.disabled = false;
+  }
 }
 
 loadInquiry().catch((error) => {
