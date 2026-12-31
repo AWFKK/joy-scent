@@ -3,11 +3,61 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="robots" content="noindex, nofollow" />
-    <title>Joy Scent</title>
+    <title>Joy Scent Method</title>
+    <meta name="description" content="" />
     <script>
-      location.replace("./");
+      (function () {
+        var path = location.pathname;
+        var scent = path.match(/^(.*)\/scent(?:\/|$)/);
+        var root = scent ? scent[1] : path.replace(/\/[^/]*$/, "");
+        document.write('<base href="' + (root || "") + '/">');
+      })();
     </script>
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png" />
+    <link rel="preload" href="assets/fonts/InstrumentSans-Regular.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="preload" href="assets/fonts/InstrumentSans-Medium.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="stylesheet" href="css/styles.css" />
   </head>
-  <body></body>
+  <body class="method-page">
+    <a class="skip-link" href="#main" id="skip-link"></a>
+
+    <header class="site-header">
+      <a class="brand" href="./" id="brand-name"></a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul id="nav-list"></ul>
+      </nav>
+      <div class="header-tools">
+        <div class="lang-switch" role="group" id="lang-switch"></div>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" id="menu-toggle">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <ul id="mobile-nav-list"></ul>
+      <div class="menu-contact" id="menu-contact" hidden></div>
+    </div>
+
+    <main id="main" class="method-stage">
+      <div class="method-cards" id="method-cards"></div>
+      <nav class="method-rail" id="method-progress" aria-label="Joy Scent Method"></nav>
+    </main>
+
+    <div class="cursor-container" aria-hidden="true">
+      <div class="cursor" id="site-cursor">
+        <div class="cursor-ring"></div>
+        <div class="cursor-dot"></div>
+      </div>
+    </div>
+
+    <script src="js/paths.js" defer></script>
+    <script src="js/cursor.js" defer></script>
+    <script src="js/chrome.js" defer></script>
+    <script src="js/vapour.js" defer></script>
+    <script src="js/method.js" defer></script>
+  </body>
 </html>

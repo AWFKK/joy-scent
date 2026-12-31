@@ -538,6 +538,10 @@ function render() {
       <div class="notes-visual">
         <a class="notes-next" href="${nextScentHref()}" aria-label="${ui("next")}: ${t(nextScent().name)}">${ui("next")}</a>
         <figure class="story-image notes-image">${storyMedia({ image: scentImage(scent, "notes") })}</figure>
+        <a class="discover-more" href="${siteUrl("method.html")}" aria-label="${ui("discoverBrand")}">
+          <span class="discover-more-line">${(state.site.ui[state.lang].discoverHomeLines || ["Discover", "Joy Scent"])[0]}</span>
+          <span class="discover-more-line">${(state.site.ui[state.lang].discoverHomeLines || ["Discover", "Joy Scent"])[1]}</span>
+        </a>
         ${isVerticalScent() ? nextScentLink() : ""}
       </div>
     </section>
