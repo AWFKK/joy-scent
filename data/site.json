@@ -11,8 +11,8 @@
   },
   "meta": {
     "tr": {
-      "title": "Joy Scent — Kokusuyla kalıcı mekânlar.",
-      "description": "Lüks ve premium mekânlar için özel koku tasarımları ve kurumsal kokulandırma."
+      "title": "Joy Scent — Kokusuyla kalıcı mekanlar.",
+      "description": "Lüks ve premium mekanlar için özel koku tasarımları ve kurumsal kokulandırma."
     },
     "en": {
       "title": "Joy Scent — Places remembered by their scent.",
@@ -26,7 +26,7 @@
       "close": "Kapat",
       "language": "Dil",
       "discover": "Kokuları keşfedin",
-      "founderQuote": "Her mekânın bir ruhu vardır. Ben onu kokusuyla hatırlatırım.",
+      "founderQuote": "Her mekanın bir ruhu vardır. Ben onu kokusuyla hatırlatırım.",
       "founderSign": "Gamze Sayın",
       "discoverBrand": "Joy Scent'i keşfedin",
       "discoverMore": "Daha fazla keşfedin",
@@ -42,7 +42,7 @@
       "menuIndex": "İndeks",
       "aboutLabel": "Hakkında",
       "notesTitle": "Koku notaları",
-      "venueLabel": "Mekân",
+      "venueLabel": "Mekan",
       "characterLabel": "Karakter",
       "serviceLabel": "Hizmet",
       "fragranceLabel": "Koku",
@@ -59,7 +59,7 @@
       "phoneLabel": "Telefon",
       "emailLabel": "E-posta",
       "confirmOrder": "Siparişi onayla",
-      "service": "Oteller, spa, restoran, mağaza ve ofisler için mekâna özel koku tasarımı ve yerinde kokulandırma.",
+      "service": "Oteller, spa, restoran, mağaza ve ofisler için mekana özel koku tasarımı ve yerinde kokulandırma.",
       "shop": "Butik",
       "cart": "Sepet",
       "buy": "Satın al",
@@ -90,7 +90,7 @@
       ],
       "pyramidsLabel": "Koku Piramitleri",
       "sectorsLabel": "Sektörler",
-      "storyLabel": "Hikâyemiz",
+      "storyLabel": "Hikayemiz",
       "goalLabel": "Amaç",
       "pyramidBaseNotes": "Dip notalar"
     },
@@ -223,7 +223,7 @@
     {
       "id": "story",
       "href": "#story",
-      "tr": "Hikâyemiz",
+      "tr": "Hikayemiz",
       "en": "Our story"
     },
     {
@@ -250,7 +250,7 @@
       "en": "A journey into the world of scent"
     },
     "title": {
-      "tr": "Kokusuyla kalıcı mekânlar.",
+      "tr": "Kokusuyla kalıcı mekanlar.",
       "en": "Places remembered by their scent."
     },
     "mission": {
@@ -258,7 +258,7 @@
       "en": "People remember 5% of what they see, 1% of what they touch, 2% of what they hear, and 35% of what they smell."
     },
     "service": {
-      "tr": "Joy Scent, lüks ve premium mekânlar için özel koku tasarımları ve kurumsal kokulandırma sunar. Koku, markayla özdeşleşerek müşteriyle güçlü bir bağ kurar.",
+      "tr": "Joy Scent, lüks ve premium mekanlar için özel koku tasarımları ve kurumsal kokulandırma sunar. Koku, markayla özdeşleşerek müşteriyle güçlü bir bağ kurar.",
       "en": "Joy Scent creates custom scents and corporate scenting for luxury and premium spaces. A scent joins the brand and builds a lasting bond with the customer."
     }
   },
@@ -340,7 +340,7 @@
             "en": "The part that stays in memory."
           },
           "detail": {
-            "tr": "Bademi ve vanilyayı andıran bu nota kokuya yuvarlak bir bitiş verir. Mekâna sıcaklık katar, ağırlaştırmaz.",
+            "tr": "Bademi ve vanilyayı andıran bu nota kokuya yuvarlak bir bitiş verir. Mekana sıcaklık katar, ağırlaştırmaz.",
             "en": "Close to almond and vanilla, this note gives the scent a rounded finish. It warms the space without weighing on it."
           },
           "image": "assets/images/flow/swedish-note.jpg"
@@ -555,7 +555,7 @@
             "en": "Rose and iris"
           },
           "sub": {
-            "tr": "Çiçeklerin en zarif hâli.",
+            "tr": "Çiçeklerin en zarif hali.",
             "en": "Flowers at their most elegant."
           },
           "detail": {
@@ -910,7 +910,7 @@
             "en": "Rose, lily, and white flowers."
           },
           "detail": {
-            "tr": "Çiçekler ince bir pudrayla buluşur. Bambu çubuklar bu zarafeti mekâna eşit dağıtır.",
+            "tr": "Çiçekler ince bir pudrayla buluşur. Bambu çubuklar bu zarafeti mekana eşit dağıtır.",
             "en": "Flowers meet a fine powder. Bamboo reeds spread that elegance evenly through the space."
           },
           "image": "assets/images/flow/krc-frc-wide.jpg"
@@ -1027,7 +1027,7 @@
             "en": "Lily of the valley, jasmine, rose, and violet."
           },
           "detail": {
-            "tr": "Çiçekler mekâna davetkâr bir yumuşaklık verir. Bambu çubuklar kokuyu hiç yükseltmeden sürdürür.",
+            "tr": "Çiçekler mekana davetkar bir yumuşaklık verir. Bambu çubuklar kokuyu hiç yükseltmeden sürdürür.",
             "en": "Flowers give the space an inviting softness. Bamboo reeds keep the scent going without ever raising it."
           },
           "image": "assets/images/flow/vip-4-wide.jpg"
@@ -1058,7 +1058,7 @@
           "en": "Amber, sandalwood, and tonka."
         },
         "detail": {
-          "tr": "Sıcak alt notalar gün boyu mekânda kalır. Bir sonraki ziyaret bu kokuyla hatırlanır.",
+          "tr": "Sıcak alt notalar gün boyu mekanda kalır. Bir sonraki ziyaret bu kokuyla hatırlanır.",
           "en": "Warm base notes stay in the space all day. The next visit is remembered by this scent."
         },
         "image": "assets/images/flow/vip-4-closing.jpg"
@@ -1320,7 +1320,7 @@
   "method": {
     "title": "Joy Scent Method™",
     "intro": {
-      "tr": "Joy Scent, mekânın karakterini ve marka kimliğini okuyarak kokuyu seçer. İtalyan ve Fransız parfümörlerin notaları bir araya getirilir; ortaya mekâna ve markaya uygun bir koku profili çıkar.",
+      "tr": "Joy Scent, mekanın karakterini ve marka kimliğini okuyarak kokuyu seçer. İtalyan ve Fransız parfümörlerin notaları bir araya getirilir; ortaya mekana ve markaya uygun bir koku profili çıkar.",
       "en": "Joy Scent selects a scent by reading the character of the space and the identity of the brand. Notes from Italian and French perfumers are composed into a profile that fits the venue."
     },
     "steps": [
@@ -1333,15 +1333,15 @@
         },
         "image": "assets/images/method/scene-01-analyze.jpg",
         "title": {
-          "tr": "Mekân Analizi",
+          "tr": "Mekan Analizi",
           "en": "Space Analysis"
         },
         "blurb": {
-          "tr": "Her mekân farklı nefes alır. Havanın nasıl dolaştığına, misafirinizin kim olduğuna ve markanızın ne söylediğine bakarız.",
+          "tr": "Her mekan farklı nefes alır. Havanın nasıl dolaştığına, misafirinizin kim olduğuna ve markanızın ne söylediğine bakarız.",
           "en": "Every space breathes differently. We look at how the air moves, who your guests are and what your brand says."
         },
         "goal": {
-          "tr": "Mekânın karakterini anlamak.",
+          "tr": "Mekanın karakterini anlamak.",
           "en": "Understand the character of the space."
         },
         "points": {
@@ -1366,7 +1366,7 @@
         },
         "focus": 0.8,
         "lead": {
-          "tr": "Önce mekânınızı tanırız.",
+          "tr": "Önce mekanınızı tanırız.",
           "en": "First, we get to know your space."
         }
       },
@@ -1384,7 +1384,7 @@
           "en": "We choose the scent families and character, then assign them to your areas. Each smells different, all tell the same brand story."
         },
         "goal": {
-          "tr": "Mekânın koku mimarisini oluşturmak.",
+          "tr": "Mekanın koku mimarisini oluşturmak.",
           "en": "Create the scent architecture of the space."
         },
         "points": {
@@ -1419,7 +1419,7 @@
           "en": "Technology and Diffusion"
         },
         "blurb": {
-          "tr": "Mekânınıza uygun cihaz doğru noktaya yerleşir. Koku ince bir buhar olarak yükselir ve her köşeye eşit yayılır.",
+          "tr": "Mekanınıza uygun cihaz doğru noktaya yerleşir. Koku ince bir buhar olarak yükselir ve her köşeye eşit yayılır.",
           "en": "The right device goes in the right spot. The scent rises as a fine vapour and spreads evenly to every corner."
         },
         "goal": {
@@ -1614,11 +1614,11 @@
       "en": "Joy Scent Method™"
     },
     "headline": {
-      "tr": "Beş adımda, mekânınıza özel koku",
+      "tr": "Beş adımda, mekanınıza özel koku",
       "en": "A scent made for your space, in five steps"
     },
     "lead": {
-      "tr": "Mekânınızı tanırız, kokusunu tasarlarız ve havada her gün aynı güzellikte yaşatırız.",
+      "tr": "Mekanınızı tanırız, kokusunu tasarlarız ve havada her gün aynı güzellikte yaşatırız.",
       "en": "We get to know your space, design its scent and keep it just as beautiful in the air every day."
     },
     "image": "assets/images/method/scene-00-method.jpg",
@@ -1627,7 +1627,7 @@
       "en": "Explore the method"
     },
     "cta": {
-      "tr": "Mekânınız için görüşelim",
+      "tr": "Mekanınız için görüşelim",
       "en": "Let's talk about your space"
     },
     "vapour": [
@@ -1692,7 +1692,7 @@
       "en": "Eyes close, music stops. Scent is there with every breath."
     },
     "intro": {
-      "tr": "Her sektör farklı bir duygu ister. Sizinkini seçin: misafirinize ne hissettirdiğini, araştırmaların ne gösterdiğini ve mekânınızı nasıl kokulandırdığımızı görün.",
+      "tr": "Her sektör farklı bir duygu ister. Sizinkini seçin: misafirinize ne hissettirdiğini, araştırmaların ne gösterdiğini ve mekanınızı nasıl kokulandırdığımızı görün.",
       "en": "Every sector asks for a different feeling. Choose yours: see what it makes a guest feel, what the research shows, and how we scent your space."
     },
     "copy": {
@@ -1713,7 +1713,7 @@
         "en": "A scent plan, area by area"
       },
       "planIntro": {
-        "tr": "Tek bir koku her köşeye yetmez. Her alanı kendi görevine göre kokulandırırız. Aşağıdakiler başlangıç önerisidir, son plan mekân analiziyle belirlenir.",
+        "tr": "Tek bir koku her köşeye yetmez. Her alanı kendi görevine göre kokulandırırız. Aşağıdakiler başlangıç önerisidir, son plan mekan analiziyle belirlenir.",
         "en": "One scent is not enough for every corner. We scent each area according to its role. The notes below are a starting suggestion; the final plan is set by the space analysis."
       },
       "suggested": {
@@ -1721,15 +1721,15 @@
         "en": "Suggested scent"
       },
       "listen": {
-        "tr": "Mekânınızı dinleyelim",
+        "tr": "Mekanınızı dinleyelim",
         "en": "Let us listen to your space"
       },
       "listenBody": {
-        "tr": "Kısa bir görüşmeyle başlarız. Mekânı analiz eder, kokusunu tasarlar, kurar ve bakımını üstleniriz.",
+        "tr": "Kısa bir görüşmeyle başlarız. Mekanı analiz eder, kokusunu tasarlar, kurar ve bakımını üstleniriz.",
         "en": "We begin with a short conversation. We analyse the space, design its scent, install it, and take on its care."
       },
       "cta": {
-        "tr": "Mekânınız için analiz isteyin",
+        "tr": "Mekanınız için analiz isteyin",
         "en": "Request an analysis for your space"
       },
       "prev": {
@@ -1749,7 +1749,7 @@
         "en": "The right scent makes the difference"
       },
       "differenceBody": {
-        "tr": "Hoş bir ortam kokusu, müşterinin ziyaret başına harcamasını ortalama %3 artırıyor. Mekâna uyan, sade ve tanıdık bir koku seçildiğinde bu artış %23’e kadar çıkıyor.",
+        "tr": "Hoş bir ortam kokusu, müşterinin ziyaret başına harcamasını ortalama %3 artırıyor. Mekana uyan, sade ve tanıdık bir koku seçildiğinde bu artış %23’e kadar çıkıyor.",
         "en": "A pleasant ambient scent raises a customer’s spend per visit by 3% on average. When the scent fits the space and feels simple and familiar, that rise reaches up to 23%."
       },
       "differenceClose": {
@@ -1782,7 +1782,7 @@
         "en": "151 people were given scented and unscented pens. They remembered the features of the scented pen far better. The difference was still there two weeks later."
       },
       "memoryClose": {
-        "tr": "Bir kalem için geçerli olanı, mekânınız için düşünün.",
+        "tr": "Bir kalem için geçerli olanı, mekanınız için düşünün.",
         "en": "What held true for a pen, consider for your space."
       },
       "memoryCite": {
@@ -1795,11 +1795,11 @@
         "en": "A single candle burning in the dark"
       },
       "askTitle": {
-        "tr": "Sizin mekânınız ne hissettirmeli?",
+        "tr": "Sizin mekanınız ne hissettirmeli?",
         "en": "What should your space make people feel?"
       },
       "askBody": {
-        "tr": "Joy Scent Method mekânınızı dinleyerek başlar: mimari, hava akışı, misafirleriniz ve markanız. Koku bunların ardından gelir.",
+        "tr": "Joy Scent Method mekanınızı dinleyerek başlar: mimari, hava akışı, misafirleriniz ve markanız. Koku bunların ardından gelir.",
         "en": "Joy Scent Method begins by listening to your space: the architecture, the airflow, your guests, and your brand. The scent comes after that."
       }
     },
@@ -2114,7 +2114,7 @@
           "en": "The light lowers, conversation deepens, and no one looks at the clock. The right scent does not compete with the food. It softens the air around the table and lengthens the night."
         },
         "business": {
-          "tr": "Misafir masada daha uzun kalır, bir kahve daha ister, bir tatlı daha paylaşır. Mekânınız, yemeğin yanında atmosferiyle de konuşulur.",
+          "tr": "Misafir masada daha uzun kalır, bir kahve daha ister, bir tatlı daha paylaşır. Mekanınız, yemeğin yanında atmosferiyle de konuşulur.",
           "en": "Guests stay longer, order another coffee, and share another dessert. Your venue is talked about for its atmosphere as well as its food."
         },
         "finding": {
@@ -2263,7 +2263,7 @@
             "scentSlug": "eraser",
             "image": "assets/images/sectors/alan-restoran-kahve-bar.jpg",
             "imageAlt": {
-              "tr": "Bar tezgâhında espresso makinesi",
+              "tr": "Bar tezgahında espresso makinesi",
               "en": "An espresso machine on the bar counter"
             },
             "imagePos": "14% 50%",
@@ -2304,7 +2304,7 @@
             "en": "Pulse slowed, blood pressure fell"
           },
           "text": {
-            "tr": "20 gönüllüyle yapılan laboratuvar çalışmasında lavanta yağı koklayanların nabzı ve tansiyonu düştü. Katılımcılar kendilerini daha zinde ve tazelenmiş hissettiklerini söyledi. 64 çalışmayı bir araya getiren bir analiz de kokunun, spa ve restoran gibi hizmet mekânlarında ürün satılan yerlere göre daha güçlü etki yarattığını gösteriyor.",
+            "tr": "20 gönüllüyle yapılan laboratuvar çalışmasında lavanta yağı koklayanların nabzı ve tansiyonu düştü. Katılımcılar kendilerini daha zinde ve tazelenmiş hissettiklerini söyledi. 64 çalışmayı bir araya getiren bir analiz de kokunun, spa ve restoran gibi hizmet mekanlarında ürün satılan yerlere göre daha güçlü etki yarattığını gösteriyor.",
             "en": "In a laboratory study with 20 volunteers, pulse and blood pressure fell in people who smelled lavender oil. Participants said they felt more alert and refreshed. An analysis of 64 studies also shows that scent has a stronger effect in service spaces such as spas and restaurants than in places that sell products."
           },
           "source": {
@@ -2846,7 +2846,7 @@
         },
         "image": "assets/images/sectors/bar.jpg",
         "imageAlt": {
-          "tr": "Aydınlatılmış ahşap bar tezgâhı ve tabureler",
+          "tr": "Aydınlatılmış ahşap bar tezgahı ve tabureler",
           "en": "A lit wooden bar counter and stools"
         },
         "feel": {
@@ -2862,7 +2862,7 @@
           "en": "The music rises, the light changes, and the air joins the night. People stay inside the moment. The next day, songs are not the only thing they remember."
         },
         "business": {
-          "tr": "Kapalı ve kalabalık bir mekânda hava, deneyimin yarısıdır. Doğru koku istenmeyen kokuların önüne geçer, gecenin keyfini yükseltir ve mekânı diğerlerinden ayırır.",
+          "tr": "Kapalı ve kalabalık bir mekanda hava, deneyimin yarısıdır. Doğru koku istenmeyen kokuların önüne geçer, gecenin keyfini yükseltir ve mekanı diğerlerinden ayırır.",
           "en": "In a closed, crowded venue, the air is half the experience. The right scent covers unwanted smells, lifts the pleasure of the night, and sets the venue apart."
         },
         "finding": {
@@ -3187,7 +3187,7 @@
         "en": "What remains"
       },
       "topBody": {
-        "tr": "Mekâna adım atıldığı anda hissedilen, parlak ve kısa bir selam.",
+        "tr": "Mekana adım atıldığı anda hissedilen, parlak ve kısa bir selam.",
         "en": "A bright, brief greeting felt the moment you step into the space."
       },
       "heartBody": {
@@ -3195,7 +3195,7 @@
         "en": "The scent’s true identity, revealed once the first impression fades."
       },
       "baseBody": {
-        "tr": "En yavaş açılan, mekândan çıktıktan sonra bile hatırlanan derinlik.",
+        "tr": "En yavaş açılan, mekandan çıktıktan sonra bile hatırlanan derinlik.",
         "en": "The slowest to open, a depth remembered even after leaving the space."
       },
       "closing": {
@@ -7988,7 +7988,7 @@
   },
   "story": {
     "title": {
-      "tr": "Hikâyemiz",
+      "tr": "Hikayemiz",
       "en": "Our story"
     },
     "intro": {
@@ -7996,13 +7996,13 @@
       "en": "Some people enter a room and see the colour first. Others hear the sound. Gamze Sayın reads the scent."
     },
     "quote": {
-      "tr": "Her mekânın bir ruhu vardır. Ben onu kokusuyla hatırlatırım.",
+      "tr": "Her mekanın bir ruhu vardır. Ben onu kokusuyla hatırlatırım.",
       "en": "Every space has a soul. I bring it back to mind through its scent."
     },
     "portrait": "assets/images/story/gamze-portrait.jpg",
     "hero": {
       "title": {
-        "tr": "Mekânın ruhunu koklayan kadın",
+        "tr": "Mekanın ruhunu koklayan kadın",
         "en": "The woman who senses the soul of a space"
       },
       "name": "Gamze Sayın",
@@ -8018,8 +8018,8 @@
       },
       "body": {
         "tr": [
-          "Gamze Sayın, küçük yaşlardan itibaren mekânları ve insanları koku üzerinden çözümlemeye başladı. Bu doğal ilgi zamanla bitmeyen bir merağa dönüştü: koku ve kimlik üzerine okudu, denedi, öğrendi.",
-          "Koku ve mekânsal analiz konularında yurt içinde ve yurt dışında, online ve yüz yüze çok sayıda eğitime ve oturuma katıldı. Bu merakın yanına, sahadan gelen bir deneyim de eklendi."
+          "Gamze Sayın, küçük yaşlardan itibaren mekanları ve insanları koku üzerinden çözümlemeye başladı. Bu doğal ilgi zamanla bitmeyen bir merağa dönüştü: koku ve kimlik üzerine okudu, denedi, öğrendi.",
+          "Koku ve mekansal analiz konularında yurt içinde ve yurt dışında, online ve yüz yüze çok sayıda eğitime ve oturuma katıldı. Bu merakın yanına, sahadan gelen bir deneyim de eklendi."
         ],
         "en": [
           "From an early age, Gamze Sayın began to understand spaces and people through scent. That natural interest grew into a lasting curiosity: she read, tested and learned about scent and identity.",
@@ -8033,7 +8033,7 @@
           "tr": "Küçük yaşlar",
           "en": "Early years"
         },
-        "tr": "Mekânları ve insanları kokularıyla tanımaya başladı.",
+        "tr": "Mekanları ve insanları kokularıyla tanımaya başladı.",
         "en": "She began to know spaces and people by their scent."
       },
       {
@@ -8041,7 +8041,7 @@
           "tr": "11 yıl",
           "en": "11 years"
         },
-        "tr": "Turizm sektöründe çalıştı, mekân ile misafir arasındaki ilişkiyi yakından gördü.",
+        "tr": "Turizm sektöründe çalıştı, mekan ile misafir arasındaki ilişkiyi yakından gördü.",
         "en": "She worked in tourism and saw the bond between a space and its guest up close."
       },
       {
@@ -8060,7 +8060,7 @@
         "en": "Luxury is complete with a breath"
       },
       "body": {
-        "tr": "Mermeri, ışığı, kumaşı herkes görür. Kapıdan girildiği an hissedilen özen ise kokudadır. Görünmez, ama mekândan geriye en çok o kalır.",
+        "tr": "Mermeri, ışığı, kumaşı herkes görür. Kapıdan girildiği an hissedilen özen ise kokudadır. Görünmez, ama mekandan geriye en çok o kalır.",
         "en": "Everyone sees the marble, the light, the fabric. The care you feel the moment you walk in is in the scent. It cannot be seen, yet it is what stays with you."
       }
     },
@@ -8075,20 +8075,20 @@
       },
       "steps": [
         {
-          "tr": "Önce mekânın ruhunu çözer.",
+          "tr": "Önce mekanın ruhunu çözer.",
           "en": "First, she reads the soul of the space."
         },
         {
-          "tr": "Sonra mekânın karar vericisine, misafirini nereye götürmek istediğini sorar.",
+          "tr": "Sonra mekanın karar vericisine, misafirini nereye götürmek istediğini sorar.",
           "en": "Then she asks its owner where they want to take their guest."
         },
         {
-          "tr": "Cevabı aldıktan sonra, misafirin mekânda geçirdiği her dakikayı mutlulukla dolduracak kokuları tasarlar.",
+          "tr": "Cevabı aldıktan sonra, misafirin mekanda geçirdiği her dakikayı mutlulukla dolduracak kokuları tasarlar.",
           "en": "With the answer in hand, she designs the scents that fill every minute of the visit with happiness."
         }
       ],
       "close": {
-        "tr": "Bir yanda mekânın ruhu, öbür yanda misafirin mutluluğu vardır. Gamze Sayın, ikisinin arasındaki yolu çizer.",
+        "tr": "Bir yanda mekanın ruhu, öbür yanda misafirin mutluluğu vardır. Gamze Sayın, ikisinin arasındaki yolu çizer.",
         "en": "On one side is the soul of the space, on the other the happiness of the guest. Gamze Sayın draws the path between them."
       }
     },
@@ -8098,7 +8098,7 @@
         "en": "Like a painter’s palette"
       },
       "body": {
-        "tr": "Gamze Sayın’ın da bir paleti var, renkleri kokulardan oluşur. Erişebildiği koku kütüphanelerinde 5.000’e yakın koku bulunur; hepsinin notaları ve piramitleri her tasarıma kaynak olur. Bu zenginlik, mekâna hazır bir cevap değil, o mekâna özel bir cevap bulmak içindir.",
+        "tr": "Gamze Sayın’ın da bir paleti var, renkleri kokulardan oluşur. Erişebildiği koku kütüphanelerinde 5.000’e yakın koku bulunur; hepsinin notaları ve piramitleri her tasarıma kaynak olur. Bu zenginlik, mekana hazır bir cevap değil, o mekana özel bir cevap bulmak içindir.",
         "en": "Gamze Sayın has a palette too, and its colours are scents. The scent libraries within her reach hold nearly 5,000 scents, and the notes and pyramids of each one feed every design. That wealth is there to find an answer made for one space, never a ready one."
       },
       "link": {
@@ -8165,8 +8165,8 @@
       },
       "body": {
         "tr": [
-          "Onu farklı kılan, bütüne bakabilmesi. Kokuya olan ilgisini mimari deneyimiyle birleştirir, mekânı derinlemesine analiz eder. Bazen koku tasarımının yanında, mekânın dokusuna dokunan güncellemeler de yapılır. Çünkü bir mekânın kokusu, mimarisinden ve atmosferinden ayrı düşünülemez.",
-          "Birlikte çalıştığı OFB ailesiyle, Joy Scent Metodolojisi’ni kullanarak pek çok firmaya mekânsal koku tasarımı yaptı. Belirlenen strateji yılın 12 ayı mekânın hedefleri için çalışır. Sonuç bazen ciroya, bazen müşteri, bazen de çalışan memnuniyetine dönüşür."
+          "Onu farklı kılan, bütüne bakabilmesi. Kokuya olan ilgisini mimari deneyimiyle birleştirir, mekanı derinlemesine analiz eder. Bazen koku tasarımının yanında, mekanın dokusuna dokunan güncellemeler de yapılır. Çünkü bir mekanın kokusu, mimarisinden ve atmosferinden ayrı düşünülemez.",
+          "Birlikte çalıştığı OFB ailesiyle, Joy Scent Metodolojisi’ni kullanarak pek çok firmaya mekansal koku tasarımı yaptı. Belirlenen strateji yılın 12 ayı mekanın hedefleri için çalışır. Sonuç bazen ciroya, bazen müşteri, bazen de çalışan memnuniyetine dönüşür."
         ],
         "en": [
           "What sets her apart is the ability to see the whole. She joins her interest in scent with architectural experience and studies the space in depth. Sometimes the work also touches the texture of the space itself, because its scent cannot be separated from its architecture and atmosphere.",
@@ -8211,7 +8211,7 @@
       },
       "body": {
         "tr": [
-          "Gamze Sayın’a göre her mekânın olduğu gibi her bireyin de bir koku kimliği vardır. Bir kişinin seçtiği koku tek başına bir gösterge değildir; kıyafetinden aksesuarına, makyajından duruşuna kadar bir bütünün parçasıdır.",
+          "Gamze Sayın’a göre her mekanın olduğu gibi her bireyin de bir koku kimliği vardır. Bir kişinin seçtiği koku tek başına bir gösterge değildir; kıyafetinden aksesuarına, makyajından duruşuna kadar bir bütünün parçasıdır.",
           "Kendisi de tek bir kokuya bağlı değildir. Güne, havaya ve ortama göre seçer. Bazen çiçeksi bir koku ona çok güzel gelir, bazen yoğun bir misk."
         ],
         "en": [
@@ -8227,11 +8227,11 @@
         "en": "For a moment, “Joy”"
       },
       "body": {
-        "tr": "Joy Scent’in adı da buradan gelir. Her tasarımın sonunda aranan şey aynıdır: Mekânın sahibi hedefine ulaşsın, kapıdan giren herkes de bir an için “Joy” desin.",
+        "tr": "Joy Scent’in adı da buradan gelir. Her tasarımın sonunda aranan şey aynıdır: Mekanın sahibi hedefine ulaşsın, kapıdan giren herkes de bir an için “Joy” desin.",
         "en": "This is where the name Joy Scent comes from. Every design ends with the same wish: that the owner of the space reaches their goal, and that everyone who walks in says “Joy”, if only for a moment."
       },
       "cta": {
-        "tr": "Mekânınızı dinleyelim",
+        "tr": "Mekanınızı dinleyelim",
         "en": "Let us listen to your space"
       }
     }
@@ -8242,14 +8242,14 @@
       "en": "Why Joy Scent"
     },
     "body": {
-      "tr": "Koku pazarlaması yeni müşteri çeker, mekânda kalma süresini uzatır ve markaya bağlılığı artırır. Koku, markayı diğerlerinden ayırır ve müşteriyle duygusal bir bağ kurar. İnsan gördüğünün %5’ini, dokunduğunun %1’ini, duyduğunun %2’sini, kokladığının ise %35’ini hatırlar.",
+      "tr": "Koku pazarlaması yeni müşteri çeker, mekanda kalma süresini uzatır ve markaya bağlılığı artırır. Koku, markayı diğerlerinden ayırır ve müşteriyle duygusal bir bağ kurar. İnsan gördüğünün %5’ini, dokunduğunun %1’ini, duyduğunun %2’sini, kokladığının ise %35’ini hatırlar.",
       "en": "Scent marketing attracts new customers, lengthens time spent in a space, and strengthens brand loyalty. Scent sets a brand apart and builds an emotional bond with the customer. People remember 5% of what they see, 1% of what they touch, 2% of what they hear, and 35% of what they smell."
     },
     "points": {
       "tr": [
         "Marka bilinirliğine katkı",
         "Daha iyi müşteri deneyimi",
-        "Mekânda daha uzun süre",
+        "Mekanda daha uzun süre",
         "Tekrar ziyaret ve sadakat",
         "Başlangıç maliyeti ve sözleşme yok",
         "Ek ücret ödemeden koku güncellemesi",
