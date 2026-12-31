@@ -15,7 +15,16 @@ function renderBrand(site) {
   brand.innerHTML = `<img src="${imageUrl("assets/images/logo-horizontal.png")}" alt="${site.brand.name}" />`;
 }
 
-function siteNavItems(site, lang) {
+function desktopSiteNavItems(site, lang) {
+  return [
+    { id: "scents", href: siteUrl("/"), label: chromeUi(site, lang, "indexLabel") },
+    { id: "pyramids", href: siteUrl("pyramids.html"), label: chromeUi(site, lang, "pyramidsLabel") },
+    { id: "sectors", href: siteUrl("sectors.html"), label: chromeUi(site, lang, "sectorsLabel") },
+    { id: "story", href: siteUrl("story.html"), label: chromeUi(site, lang, "storyLabel") },
+  ];
+}
+
+function mobileSiteNavItems(site, lang) {
   return [
     { id: "scents", href: siteUrl("/"), label: chromeUi(site, lang, "indexLabel") },
     { id: "pyramids", href: siteUrl("pyramids.html"), label: chromeUi(site, lang, "pyramidsLabel") },
@@ -25,11 +34,12 @@ function siteNavItems(site, lang) {
 }
 
 function renderSiteNav(site, lang, activeId) {
-  const items = siteNavItems(site, lang);
+  const desktopItems = desktopSiteNavItems(site, lang);
+  const mobileItems = mobileSiteNavItems(site, lang);
   const nav = document.getElementById("nav-list");
   if (nav) {
     nav.innerHTML = `
-      ${items.map((item) => `
+      ${desktopItems.map((item) => `
       <li><a href="${item.href}" class="${item.id === activeId ? "is-active" : ""}">${item.label}</a></li>
     `).join("")}
       <li><button type="button" class="nav-contact" data-desktop-contact>${chromeT(site.contact.title, lang)}</button></li>
@@ -42,7 +52,7 @@ function renderSiteNav(site, lang, activeId) {
   const mobile = document.getElementById("mobile-nav-list");
   if (mobile) {
     mobile.innerHTML = `
-      ${items.map((item) => `<li><a href="${item.href}" class="${item.id === activeId ? "is-active" : ""}">${item.label}</a></li>`).join("")}
+      ${mobileItems.map((item) => `<li><a href="${item.href}" class="${item.id === activeId ? "is-active" : ""}">${item.label}</a></li>`).join("")}
       <li><button type="button" class="menu-contact-btn" data-menu-contact>${chromeT(site.contact.title, lang)}</button></li>
     `;
     const contactLink = mobile.querySelector("[data-menu-contact]");
