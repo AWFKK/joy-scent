@@ -23,6 +23,7 @@ jobs:
           mail_to = os.environ.get("MAIL_TO", "")
           expected_host = "smtp.hostinger.com"
           truncated_host = "smtp.hostinger.co"
+          missing_s_host = "mtp.hostinger.com"
           print("WORKING_SMTP_HOST", expected_host)
           print("WORKING_SMTP_PORT", "465")
           print("WORKING_SMTP_TLS", "ssl")
@@ -39,6 +40,7 @@ jobs:
           print("SMTP_HOST_ENDS_WITH_COM", stripped.lower().endswith(".com"))
           print("SMTP_HOST_MATCHES_EXPECTED", stripped == expected_host)
           print("SMTP_HOST_MATCHES_TRUNCATED_HOSTINGER", stripped == truncated_host)
+          print("SMTP_HOST_MATCHES_MISSING_LEADING_S", stripped == missing_s_host)
           print("SMTP_PORT_MATCHES_465", port.strip() == "465")
           print("SMTP_TLS_MATCHES_SSL", tls.strip().lower() == "ssl")
           print("MAIL_TO_MATCHES_EXPECTED", mail_to.strip() == "info@joyscent.com.tr")
@@ -60,6 +62,12 @@ jobs:
           except Exception as error:
               print("TRUNCATED_HOST_RESOLVES", False)
               print("TRUNCATED_HOST_RESOLVE_ERROR", type(error).__name__)
+          try:
+              socket.getaddrinfo(missing_s_host, 465)
+              print("MISSING_S_HOST_RESOLVES", True)
+          except Exception as error:
+              print("MISSING_S_HOST_RESOLVES", False)
+              print("MISSING_S_HOST_RESOLVE_ERROR", type(error).__name__)
           try:
               sock = socket.create_connection((expected_host, 465), timeout=10)
               sock.close()
