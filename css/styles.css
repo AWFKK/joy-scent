@@ -4489,7 +4489,8 @@ html, body { min-height: 100%; }
 .founder-hero-title h1 { margin-top: 18px; }
 .founder-hero .founder-lead { grid-area: lead; max-width: 28em; color: #fff; text-wrap: balance; }
 .founder-portrait { grid-area: portrait; align-self: center; margin: 0; animation: founder-in 1400ms var(--ease) both; }
-.founder-portrait img { width: 100%; height: auto; }
+.founder-portrait picture { display: block; width: 100%; }
+.founder-portrait img { width: 100%; height: auto; background: #1c1b1b; }
 .founder-portrait figcaption { padding-top: 18px; display: grid; gap: 2px; }
 .founder-portrait strong { font-weight: 500; color: #fff; }
 .founder-portrait span { color: rgba(255, 255, 255, 0.72); }
@@ -5054,14 +5055,23 @@ html, body { min-height: 100%; }
     inset: 0;
     width: 100%;
     margin: 0;
+    background: #1c1b1b url("../assets/images/story/gamze-portrait.jpg") 50% 18% / cover no-repeat;
   }
-  .founder-portrait img {
+  .founder-portrait picture {
+    display: block;
     width: 160%;
     max-width: none;
     height: 100%;
     margin-left: -30%;
+  }
+  .founder-portrait img {
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    margin-left: 0;
     object-fit: cover;
     object-position: 50% 18%;
+    background: transparent;
   }
   .founder-portrait::after {
     content: "";
