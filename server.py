@@ -15,6 +15,8 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlparse
 
+import subprocess
+
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
 UPLOADS = ROOT / "assets" / "uploads"
@@ -140,10 +142,8 @@ class Handler(BaseHTTPRequestHandler):
                 self.send_json(201, quote)
                 return
 
-            if path == "/api/inquiries" and method == "POST":
-                body = self.read_json_body()
-                inquiry = self.create_inquiry(body)
-                self.send_json(201, inquiry)
+            if path in {"/api/inquiry.php", "/api/inquiries"} and method == "POST":
+                self.forward_inquiry_to_php()
                 return
 
             if path == "/api/quotations/lookup" and method == "POST":
@@ -580,6 +580,34 @@ class Handler(BaseHTTPRequestHandler):
                     break
                 self.wfile.write(chunk)
                 remaining -= len(chunk)
+
+    def forward_inquiry_to_php(self) -> None:
+        length = int(self.headers.get("Content-Length", "0"))
+        raw = self.rfile.read(length) if length else b"{}"
+        php = ROOT / "api" / "inquiry.php"
+        result = subprocess.run(
+            ["php", str(php)],
+            input=raw,
+            capture_output=True,
+            cwd=str(ROOT),
+            timeout=40,
+        )
+        body = result.stdout or b'{"error":"The inquiry could not be emailed"}'
+        status = 200 if result.returncode == 0 else 502
+        try:
+            payload = json.loads(body.decode("utf-8"))
+            if isinstance(payload, dict) and payload.get("error") and result.returncode != 0:
+                status = 400 if "required" in str(payload.get("error")) or "valid" in str(payload.get("error")) else 502
+        except json.JSONDecodeError:
+            payload = {"error": "The inquiry could not be emailed"}
+            status = 502
+            body = json.dumps(payload).encode("utf-8")
+        self.send_response(status)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(body)))
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
+        self.wfile.write(body)
 
     def read_json_body(self) -> dict:
         length = int(self.headers.get("Content-Length", "0"))

@@ -3,3 +3,6 @@
 .DS_Store
 __pycache__/
 *.pyc
+.env
+api/mail-config.php
+mail-config.php

@@ -8280,8 +8280,9 @@
     "phone": "+90 532 170 57 97",
     "whatsapp": "+90 532 170 57 97",
     "email": "info@joyscent.com.tr",
-    "address": "Şirinyalı Mahallesi 1507 Sokak No: 28 Villa Dilara",
+    "address": "ŞİRİNYALI MAHALLESİ 1507 SOKAK NO: 28 VİLLA DİLARA MURATPAŞA/ ANTALYA",
     "instagram": "@joyscent",
+    "mailEndpoint": "api/inquiry.php",
     "fields": {
       "name": {
         "tr": "Ad soyad",

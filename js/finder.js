@@ -3,12 +3,12 @@ const LANG_KEY = "joyscent-lang";
 const FINDER_COPY = {
   tr: {
     title: "Koku bulucu",
-    intro: "Üç kısa soruyu yanıtlayın. Mekânınıza ve istediğiniz atmosfere en uygun kokuları, notalarıyla birlikte görün.",
-    how: "Yanıtlarınız, kütüphanedeki 46 kokunun aileleri ve nota yapısıyla karşılaştırılır. Sonuç bir başlangıç noktasıdır; mekâna özel koku için ekibimizle konuşabilirsiniz.",
+    intro: "Üç kısa soruyu yanıtlayın. Mekanınıza ve istediğiniz atmosfere en uygun kokuları, notalarıyla birlikte görün.",
+    how: "Yanıtlarınız, kütüphanedeki 46 kokunun aileleri ve nota yapısıyla karşılaştırılır. Sonuç bir başlangıç noktasıdır; mekana özel koku için ekibimizle konuşabilirsiniz.",
     step: "Soru",
     of: "/",
     placeQ: "Kokuyu nerede kullanacaksınız?",
-    moodQ: "Mekânda nasıl bir his istiyorsunuz?",
+    moodQ: "Mekanda nasıl bir his istiyorsunuz?",
     noteQ: "Hangi notalar size daha yakın?",
     noteHint: "Size daha yakın gelen notayı seçin.",
     back: "Geri",

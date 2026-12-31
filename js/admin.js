@@ -93,8 +93,8 @@ function renderContent() {
       ${area("İşletme mesajı EN", "why.body.en", site.why.body.en)}
     </div>
     <div class="grid-2">
-      ${area("Hikâye TR", "story.intro.tr", site.story.intro.tr)}
-      ${area("Hikâye EN", "story.intro.en", site.story.intro.en)}
+      ${area("Hikaye TR", "story.intro.tr", site.story.intro.tr)}
+      ${area("Hikaye EN", "story.intro.en", site.story.intro.en)}
     </div>
     <div class="grid-2">
       ${field("Alıntı TR", "story.quote.tr", site.story.quote.tr)}

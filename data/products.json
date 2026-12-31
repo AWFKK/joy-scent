@@ -29,7 +29,7 @@
       "en": "Compact device"
     },
     "description": {
-      "tr": "Butik mekânlar için kompakt JoyScent diffüzör.",
+      "tr": "Butik mekanlar için kompakt JoyScent diffüzör.",
       "en": "A compact JoyScent diffuser for boutique spaces."
     },
     "image": "assets/images/products/devices/cards/compact.jpg",
@@ -40,15 +40,15 @@
   {
     "id": "p-room-diffuser",
     "name": {
-      "tr": "Mekân diffüzörü",
+      "tr": "Mekan diffüzörü",
       "en": "Room diffuser"
     },
     "type": {
-      "tr": "Mekân cihazı",
+      "tr": "Mekan cihazı",
       "en": "Room device"
     },
     "description": {
-      "tr": "Daha geniş iç mekânlar için JoyScent diffüzör.",
+      "tr": "Daha geniş iç mekanlar için JoyScent diffüzör.",
       "en": "A JoyScent diffuser for larger interior spaces."
     },
     "image": "assets/images/products/devices/cards/room.jpg",
@@ -59,7 +59,7 @@
   {
     "id": "p-venue-service",
     "name": {
-      "tr": "Mekân kokulandırma hizmeti",
+      "tr": "Mekan kokulandırma hizmeti",
       "en": "Venue scenting service"
     },
     "type": {
