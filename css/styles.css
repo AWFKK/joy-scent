@@ -5047,9 +5047,12 @@ html, body { min-height: 100%; }
     min-height: 100svh;
     height: 100vh;
     height: 100svh;
-    padding: 0;
-    display: block;
+    padding: 0 0 calc(108px + env(safe-area-inset-bottom));
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
     overflow: hidden;
+    box-sizing: border-box;
   }
   .founder-hero.founder-wrap { padding-left: 0; padding-right: 0; }
   .founder-portrait {
@@ -5091,7 +5094,7 @@ html, body { min-height: 100%; }
     padding-left: 10vw;
     padding-right: 10vw;
   }
-  .founder-hero-title { padding-top: 42vh; }
+  .founder-hero-title { padding-top: 0; }
   .founder-label {
     color: #b9b9b9;
     font-size: 18.0481px;
@@ -5109,7 +5112,7 @@ html, body { min-height: 100%; }
     position: absolute;
     left: 0;
     right: 0;
-    bottom: 28px;
+    bottom: calc(24px + env(safe-area-inset-bottom));
     padding-top: 0;
   }
   .founder-portrait strong { color: #f9f9f9; font-weight: 500; }
