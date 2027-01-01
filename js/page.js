@@ -654,9 +654,7 @@ function renderStory() {
         <h1>${t(data.hero.title)}</h1>
       </div>
       <figure class="founder-portrait">
-        <picture>
-          <img src="${siteUrl("assets/images/story/gamze-portrait.jpg")}" width="1135" height="1409" alt="${data.hero.name}, ${t(data.hero.role)}" />
-        </picture>
+        <img src="${siteUrl("assets/images/story/gamze-portrait.jpg")}" width="1135" height="1409" alt="${data.hero.name}, ${t(data.hero.role)}" decoding="async" />
         <figcaption><strong>${data.hero.name}</strong><span>${t(data.hero.role)}</span></figcaption>
       </figure>
       <p class="founder-lead">${t(data.intro)}</p>
